@@ -438,7 +438,7 @@ This tab sets the colors of the whole mod: the theme, the text and the dark glas
 
 **You need:** Nothing else. The two shortcut keys need **Theme hotkeys switch the color theme** to be on, which it is at the start. That switch is only in Windhawk.
 
-All changes on this tab show at once, except that the time of day can take up to 20 seconds. None of them needs **RESTART EXPLORER TO APPLY**. The task manager Argus is the exception: close and reopen it to see a new theme or text color.
+All changes on this tab show at once, except that the time of day can take up to 20 seconds. Only **Classic look** can need **RESTART EXPLORER TO APPLY**. The task manager Argus is the exception: close and reopen it to see a new theme or text color.
 
 ### Set up a theme
 
@@ -508,6 +508,49 @@ The glass is the dark, see-through background of the mod. The corners give its s
 
 **Glass darkness** changes the tint on the taskbar, Start and the other themed parts, and on the themed app windows. Which apps are themed is set on the **APPS** tab. The theme picker and some small popups of the mod keep their own darkness.
 
+### Classic look
+
+The Classic look gives Windows the shine and the shapes of Windows 7 in the colors of your theme. It is not another theme: every theme and your own **Custom** colors work with it. It is off at the start.
+
+![The Classic look: a glossy right-click menu with an icon strip, a jump list, the round Start button and a taskbar button with its title](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/classic.jpg)
+
+#### Set it up
+
+1. Open the picker, click **SETTINGS**, then **COLORS**.
+2. Set **Classic look** to **ON**.
+3. If **RESTART EXPLORER TO APPLY** appears, click it. It closes your open folder windows.
+
+You can also turn it on in the first-start setup, on page **3 OF 5**.
+
+#### What each switch does
+
+**Classic look** is the main switch. While it is off, everything looks as it did before and the other Classic switches are dim. The other switches are on already and **Start menu** is set to **Glossy**, so the main switch shows the whole look at once.
+
+* **Right-click menus** (**APPS** tab): right-clicking the desktop, a file or a folder opens the full classic menu, glossy and with a neon edge. Other menus of Windows itself get the look too. Jump lists, the menus of the taskbar buttons, get a neon edge and glossy rows.
+* **Notifications** (**APPS** tab): notifications, Quick Settings and the calendar get classic corners and a bright upper edge.
+* **Start menu** (**APPS** tab): **Glossy** adds the shine and the classic corners to Start and search. **None** leaves them as they are.
+* **Classic taskbar** (**TASKBAR** tab): a glossy bar from edge to edge, with its buttons at the left and a title beside each icon.
+* **Start orb** (**DOCK** tab): a round glass Start button with a neon ring.
+* **Explorer and app windows** (**WINDOWS** tab): File Explorer, Settings and Task Manager get classic corners, glossy buttons and rows.
+
+A switch is also dim while its neon part is off. For example, **Classic taskbar** needs **Neon taskbar**, and **Start orb** needs **Dock and Start**. **Explorer and app windows** needs at least one of **File Explorer**, **Settings app** and **Task Manager**.
+
+**Right-click menus** needs **RESTART EXPLORER TO APPLY**. So does **Classic look** while that switch is on. The other Classic switches change without it.
+
+#### The short menu of Windows 11
+
+Hold **Ctrl** while you right-click to open the short Windows 11 menu.
+
+#### While the classic taskbar is on
+
+The classic taskbar has no dock. **Apps beside the dock**, the zoom of the dock icons and **Taskbar at the top** rest, and their rows are dim. Your choices are kept and come back when you turn **Classic taskbar** off. You do not have to change the taskbar settings of Windows.
+
+#### What stays unchanged
+
+* The menus that other programs draw themselves, including the menus of their icons near the clock.
+* The window frames and title bars of other programs.
+* The layout of the Windows 11 Start menu. **Glossy** changes only how it looks.
+
 ### Use the theme keys
 
 1. On the first screen of the picker, click the star on each tile you like.
@@ -543,12 +586,14 @@ The mod can use one theme for the day and another one for the night.
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Theme** | Picks the two neon colors that every part of the mod uses. Each click on this row takes the next theme in the order of the theme list above. **Custom** uses your two colors and every other choice is a ready-made pair. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (pink and blue), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold) | Custom |
+| **Classic look** | ON gives Windows the shine and shapes of Windows 7 in the colors of your theme. OFF keeps the normal look of the mod. It needs **RESTART EXPLORER TO APPLY** while **Right-click menus** is on. | ON or OFF | OFF |
 | **Custom color 1** | The first neon color of the **Custom** theme, for example the start of each neon edge. It is dim and takes no clicks while another theme is chosen. | A color such as `#b026ff` | `#b026ff` |
 | **Custom color 2** | The second neon color of the **Custom** theme, for example the end of each neon edge. It is dim and takes no clicks while another theme is chosen. | A color such as `#2f8bff` | `#2f8bff` |
 | **Text color** | The color of the mod's text. It applies to every theme, so pick a light color that reads well on your glass color. | A color such as `#f4f2ff` | `#f4f2ff` |
 | **Glass color** | The color of the dark glass behind the parts of the mod. It applies to every theme. | A color such as `#0b0616` | `#0b0616` |
 | **Glass darkness** | How strongly the glass color covers what is behind it, on the taskbar, Start and the themed app windows. 0 is clear with no tint and 100 is solid. The theme picker itself always stays almost solid. | 0 to 100, step 5 | 72 |
 | **Angled corners** | **ON** gives two small and two large corners: top left and bottom right are small, the other two are large. **OFF** rounds all four corners evenly. | ON or OFF | ON |
+| **Font** | The font of the neon taskbar, and also of the picker, the launcher wheel, the download cards and the power and uptime widget. Click the value, delete the old name with **Backspace**, type the name of an installed font and press **Enter**; **Esc** cancels. Use letters, digits, spaces and hyphens only; an empty name means Bahnschrift. | The name of an installed font | `Bahnschrift` |
 
 ### Every setting: Shortcut keys
 
@@ -577,6 +622,8 @@ The mod can use one theme for the day and another one for the night.
 
 ### If it does not work
 
+* **Menus look like normal Windows menus.** Windows draws them itself with high contrast, in a remote desktop session, or while another menu tool runs, such as StartAllBack or TranslucentFlyouts.
+* **Classic look turned itself off.** This is a safety stop: it happens when the desktop starts three times within two minutes. Turn it on again. If it happens again, leave it off.
 * **The theme changes by itself.** **Change by time** is **ON**. Turn it off, or choose other themes for the day and the night.
 * **The day or night theme does not come.** Wait 20 seconds. Check the hours: they use the 24-hour clock, and your PC's own time counts.
 
@@ -590,11 +637,11 @@ The mod can use one theme for the day and another one for the night.
 
 This tab chooses which parts of Windows get the neon look. It also holds four other things: your own Start menu size, the launcher wheel, the download watcher and the main switch for the desktop parts. Each has its own section below.
 
-![The APPS tab with the groups Neon look, Start menu size, Launcher wheel, Downloads and Desktop parts](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-apps.jpg)
+![The APPS tab with the groups Neon look, Start menu size, Launcher wheel, Downloads, Desktop parts and Classic look](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-apps.jpg)
 
 **You need:** Nothing else.
 
-To open this tab, open the picker, click **SETTINGS**, then **APPS**. Most changes show at once. Only **Start and search**, **File Explorer**, **Settings app**, **Task Manager** and **Notifications** need **RESTART EXPLORER TO APPLY**. That button appears when you click one of them. The picker cuts some long names short with dots, such as the main switch **Clock, idle screen,...** in the last column. It closes your open folder windows and the Settings app.
+To open this tab, open the picker, click **SETTINGS**, then **APPS**. Most changes show at once. Only **Start and search**, **File Explorer**, **Settings app**, **Task Manager**, **Notifications** and **Right-click menus** need **RESTART EXPLORER TO APPLY**. That button appears when you click one of them. The picker cuts some long names short with dots, such as the main switch **Clock, idle screen,...** in the last column. It closes your open folder windows and the Settings app.
 
 ### Neon look
 
@@ -621,6 +668,18 @@ The dark glass look with a neon edge, chosen app by app. The colors come from th
 | **Task Manager** | Neon look for Task Manager: side menu, search box, toolbar and a see-through background. If the task manager Argus is installed, this row reads **Task Manager (Argus)** and themes Argus too. Click **RESTART EXPLORER TO APPLY**, then close and reopen the task manager. | ON or OFF | ON |
 | **Notifications** | Gives notifications and Quick Settings (the network and volume panel) dark glass and a neon edge; off leaves them as Windows draws them. Needs **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
 | **Mouse cursors** | Recolors the blue and purple parts of your mouse cursors, animated ones too, to the theme colors; off brings your own colors back. White, black and other colors stay, and your cursor files are not changed. | ON or OFF | ON |
+
+### Classic look
+
+Which menus and windows get the Windows 7 shapes. The main switch **Classic look** is on the **COLORS** tab, and that chapter explains the whole look.
+
+#### Every setting: Classic look
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Right-click menus** | ON opens the full classic right-click menu and makes the menus and jump lists of Windows glossy; hold **Ctrl** while you right-click for the short Windows 11 menu. OFF leaves the menus as before. It needs **Classic look** and **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
+| **Notifications** | ON gives notifications, Quick Settings and the calendar classic corners and a bright upper edge. OFF leaves them as before. It needs **Classic look** and **Notifications** of the Neon look. | ON or OFF | ON |
+| **Start menu** | **Glossy** adds the shine and classic corners to Start and search; the layout stays. **None** leaves them as before. It needs **Classic look** and **Start and search**. | None, Glossy | Glossy |
 
 ### Start menu size
 
@@ -1193,7 +1252,7 @@ To turn it off, set **Visualizer** to **OFF** on the **MUSIC** tab.
 
 This tab has three tools for your windows. **Snap zones** divide a screen into columns that you drop windows into. **Drag from anywhere** moves a window without aiming at its title bar. **Window borders** put a neon edge around your windows, so you see which one is in use.
 
-![The WINDOWS tab with its three groups: Snap zones, Drag from anywhere and Window borders](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-windows.jpg)
+![The WINDOWS tab with its four groups: Snap zones, Drag from anywhere, Classic look and Window borders](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-windows.jpg)
 
 **You need:** Nothing else. The separate AltDrag mod must be off for **Drag from anywhere**. All changes on this tab show at once; no restart is needed.
 
@@ -1330,6 +1389,16 @@ A thin neon edge follows each window. The window in use has the first theme colo
 | **Seconds per beat** | How long one fade there and back takes. A low number pulses fast, a high number slowly. Needs **Pulse (RGB joins in)**. | 1 to 20 | 3 |
 | **Pulse strength %** | How far the color goes toward the second theme color. 100 reaches it fully, a low number changes only slightly. Needs **Pulse (RGB joins in)**. | 10 to 100, step 10 | 100 |
 
+### Classic look
+
+The main switch **Classic look** is on the **COLORS** tab, and that chapter explains the whole look.
+
+#### Every setting: Classic look
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Explorer and app windows** | ON gives File Explorer, Settings and Task Manager classic corners and glossy buttons and rows. OFF leaves them as before. It needs **Classic look** and the neon look of at least one of the three. | ON or OFF | ON |
+
 ### If it does not work
 
 * **No zones appear.** Check that **Snap zones** is **ON**. Press and hold **Shift** while you are already dragging. The window must be resizable.
@@ -1367,7 +1436,7 @@ The buttons appear as a small triangle: the bin on top, shut down at the lower l
 * Save your work, then click shut down or restart. With **Click twice** on, the button changes color and shows **Click again**. Click it once more within 3 seconds.
 * To cancel, wait 3 seconds or move the pointer away. A very fast double-click does not count as the second click.
 * A restart sets the uptime back to zero. With the Windows fast startup option, a shut down may not.
-* The buttons use the colors of your theme (see the **COLORS** tab) and the **Font** of the **TASKBAR** tab.
+* The buttons use the colors of your theme (see the **COLORS** tab) and the **Font** of that tab.
 
 To move them by hand:
 
@@ -1461,6 +1530,7 @@ The Windows logo on the Start button takes the color and size you choose.
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
+| **Start orb** | ON replaces the Start icon with a round glass button with a neon ring. OFF brings back the icon. It needs **Classic look** and **Dock and Start**. | ON or OFF | ON |
 | **Animate with dock** | **ON** makes the Start button grow, move and bounce with the app icons. **OFF** leaves it in place at one size, and its color and size settings still work. | ON or OFF | ON |
 | **Color** | Color of the Windows logo on the Start button. **Theme** follows the first color of the current theme, **Original** keeps the Windows color, and **Accent** follows the accent color set in Windows. **Red**, **Orange**, **Yellow**, **Green**, **Teal**, **Blue**, **Purple** and **Pink** each give that fixed color. | Theme, Original, Accent, Red, Orange, Yellow, Green, Teal, Blue, Purple, Pink | Theme |
 | **Size %** | Size of the Windows logo on the Start button, without moving the other icons. A low value such as 60 makes a small logo, 100 is normal, and a high value such as 160 makes a large one. | 50 to 200, step 5 | 100 |
@@ -1547,9 +1617,9 @@ If the menu has **End task** or **End all tasks**, the entry stands just above i
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Neon taskbar** | Gives the taskbar the neon look: a clear bar with floating buttons, glass and neon edges around the tray, clock and pop-ups, in the colors of your theme. It also styles the volume and brightness bar, Alt+Tab and the window layout picker. Needs a restart of Explorer. | ON or OFF | ON |
+| **Classic taskbar** | ON makes a glossy taskbar from edge to edge, with buttons with titles at the left. OFF brings back your taskbar. It needs **Classic look** and **Neon taskbar**, and **Apps beside the dock** and the dock zoom rest while it is on. | ON or OFF | ON |
 | **Apps beside the dock** | Lets windows left and right of the taskbar icons reach the bottom edge of the screen, and hides the tray and clock only while a window covers their corner. Needs **Neon taskbar** on. OFF keeps every window above the whole taskbar. | ON or OFF | OFF |
 | **Taskbar at the top** | Turn ON if your taskbar is at the top of the screen, so the dock effect makes icons grow and bounce downward. It does not move the taskbar. Only matters with the effect on the **DOCK** tab. | ON or OFF | OFF |
-| **Font** | The font of the neon taskbar, and also of the picker, the launcher wheel, the download cards and the power and uptime widget. Click the value, delete the old name with **Backspace**, type the name of an installed font and press **Enter**; **Esc** cancels. Use letters, digits, spaces and hyphens only; an empty name means Bahnschrift. | The name of an installed font | `Bahnschrift` |
 | **Taskbar clock size** | Size of the time in the taskbar clock; the date stays a little smaller. A higher number gives larger text, and Windows itself uses 12. Needs **Neon taskbar**. | 8 to 32 | 18 |
 | **Tray icon size** | Size of the small tray icons, such as the arrow, Wi-Fi and volume. A higher number gives larger icons, and Windows itself uses 16. Needs **Neon taskbar**. | 8 to 48 | 24 |
 | **Middle-click ends task** | ON ends a program when you click its taskbar button with the middle mouse button, instead of the Windows middle-click. Unsaved work is lost. Needs **End task** turned on in Windows under **System**, **For developers**. | ON or OFF | OFF |
@@ -2462,6 +2532,11 @@ The install kit adds these too.
 
 ## 27. What's new
 
+### 2.20.0
+
+* **Classic look:** the shine and shapes of Windows 7 in the colors of your theme: right-click menus, taskbar, Start button, Start menu, app windows and notifications. It is off at first, and each part has its own switch. See the **COLORS** tab.
+* **Font** moved from the **TASKBAR** tab to the **COLORS** tab.
+
 ### 2.19.0
 
 * **First-start setup:** a few questions the first time the mod runs. See the theme picker chapter.
@@ -2518,6 +2593,10 @@ Neon Windows Styler is by BoostdSierra. The source code is published under the G
 * The styling engines come from mods by **m417z**: Windows 11 Taskbar Styler, Windows 11 Start Menu Styler and Windows 11 File Explorer Styler, among others.
 * The taskbar size and tray icon code comes from mods by **m417z**: https://github.com/m417z/my-windhawk-mods
 * The Start menu size comes from the Start Menu Size mod by **m417z**.
+* The full classic right-click menu comes from the "Classic context menu on Windows 11" mod by **m417z** (MIT).
+* The plain menus without the shell's own drawing come from the "Disable Immersive Context Menus" mod by **ItsProfessional** (MIT).
+* Following a menu while it is open, and leaving it to Windows when needed, comes from the "Explorer Translucent Menus" mod by **alkali210** (GPL-3.0-or-later).
+* The classic taskbar buttons with titles come from the "Taskbar Labels for Windows 11" mod by **m417z** (GPL-3.0).
 * Drag from anywhere uses the idea and lessons of the AltDrag mod by **m417z**.
 * The jump list plumbing is based on "Taskbar Jump List Volume Control" by **Ara**: https://github.com/ara-hwang/windhawk-taskbar-jump-list-volume-control
 * Some window effects in the styling code are based on the Translucent Windows mod.
