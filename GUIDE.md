@@ -2611,6 +2611,10 @@ The install kit adds these too.
 
 ## 27. What's new
 
+### 2.22.1
+
+* **Taskbar at the left or right:** the line that marks running apps now stands upright beside the icon. Before, it lay half hidden behind the icon.
+
 ### 2.22.0
 
 * **Taskbar animations:** eight new switches on the **DOCK** tab. All are off at first.
