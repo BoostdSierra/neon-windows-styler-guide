@@ -21,7 +21,7 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 13. WINDOWS: snap zones, drag from anywhere, window borders.
 14. POWER: power buttons on the desktop.
 15. DOCK: growing taskbar icons and Start button.
-16. TASKBAR: taskbar look, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
+16. TASKBAR: taskbar look, style, position and monitors, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
 17. GAME: game mode.
 18. RGB: PC lights through SignalRGB.
 19. RGB FX: light effects.
@@ -42,7 +42,7 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 | Move or change the desktop clock | CLOCK |
 | Split my screen into zones | WINDOWS |
 | Move the shut down and restart buttons | POWER |
-| Change the taskbar size or show a hidden tray icon | TASKBAR |
+| Change the taskbar's shape, place or size, or hide a tray icon | TASKBAR |
 | Make my lights follow the theme | RGB |
 | Use the screen on my cooler | LCD |
 | Find out why something does not show | The HEALTH page, then Troubleshooting |
@@ -85,6 +85,8 @@ Skip this if Windhawk is new on your PC. Otherwise open Windhawk and switch thes
 | AltDrag | Drag from anywhere. This one waits while that mod is on. |
 | Download Watcher | Download watcher |
 | Middle-Click to End Task | Middle-click to end task |
+| Taskbar on top | Taskbar position |
+| Taskbar Disable Per Monitor | Taskbar monitors |
 | Any other taskbar dock animation mod | Growing taskbar icons |
 
 ### Install with the kit
@@ -176,7 +178,7 @@ Open the picker with **Ctrl+Win+Alt+P**. It stays open until you click the **X**
 | Shapes that move with the sound | **MUSIC** tab, **Visualizer** |
 | A day theme and a night theme | **COLORS** tab, **Change by time** |
 | Drag a window from any point inside it | **WINDOWS** tab, **Drag from anywhere** |
-| Windows left and right of the taskbar icons | **TASKBAR** tab, **Apps beside the dock** |
+| Windows beside the taskbar icons | **TASKBAR** tab, **Apps beside the dock** |
 | End an app with a middle click | **TASKBAR** tab, **Middle-click ends task** |
 | A neon title when you sign in | **IDLE** tab, **Boot intro** |
 
@@ -308,7 +310,7 @@ The settings are grouped under short titles. The **LCD** tab has a second row of
 | Switch, shows **ON** or **OFF** | Click the row to change it. |
 | Number, with a minus and a plus | Click minus or plus to step. Or click the number, type a new one and press **Enter**. A number outside the allowed range becomes the nearest allowed one. |
 | Choice | Each click shows the next value. After the last one it starts again. |
-| List (some rows on the **LCD** tab, and **Wheel apps**) | Opens a page. Click what you want. **BACK** returns. The mouse wheel turns the pages. |
+| List (some rows on the **LCD** tab, **Wheel apps** and **Monitors**) | Opens a page. Click what you want. **BACK** returns. The mouse wheel turns the pages. |
 | Text, color code or keys | Click the row and type. **Backspace** deletes. **Enter** keeps it. **Esc** cancels. |
 | Picture file | See the **LCD** tab. |
 
@@ -543,7 +545,7 @@ Hold **Ctrl** while you right-click to open the short Windows 11 menu.
 
 #### While the classic taskbar is on
 
-The classic taskbar has no dock. **Apps beside the dock**, the zoom of the dock icons and **Taskbar at the top** rest, and their rows are dim. Your choices are kept and come back when you turn **Classic taskbar** off. You do not have to change the taskbar settings of Windows.
+The classic taskbar has no dock. **Apps beside the dock**, the zoom of the dock icons and **Taskbar style** rest, and their rows are dim. Your choices are kept and come back when you turn **Classic taskbar** off. You do not have to change the taskbar settings of Windows.
 
 #### What stays unchanged
 
@@ -766,7 +768,7 @@ A short press of the mouse button still does its usual job, such as going back. 
 
 ### Download watcher
 
-Small cards above the taskbar clock show your downloads, and you are told when one finishes.
+Small cards above the taskbar clock show your downloads, and you are told when one finishes. With the taskbar on an edge other than the bottom, the cards stand at the bottom right of the main screen.
 
 ![Two browser download cards above the taskbar clock, each with file name, size so far and speed](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dl-cards.jpg)
 
@@ -793,7 +795,7 @@ Small cards above the taskbar clock show your downloads, and you are told when o
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Download watcher** | Shows a card above the taskbar clock for Steam and browser downloads, and tells you when Steam, Epic Games or a browser download finishes. Off, there are no cards and no notices. | ON or OFF | ON |
+| **Download watcher** | Shows a card for Steam and browser downloads, and tells you when Steam, Epic Games or a browser download finishes. Off, there are no cards and no notices. | ON or OFF | ON |
 | **Notify when done** | On, a Windows notification names each finished download. Off, only the short **DONE** card shows. Needs **Download watcher** on. | ON or OFF | ON |
 
 ### Desktop parts
@@ -1074,7 +1076,7 @@ A neon popup that shows the volume level or that the sound is muted, in your the
 | **Volume key step %** | How far one press of a volume key moves the volume: low numbers give fine steps, high numbers big jumps. It only works while **Volume popup** and **Replace Windows popup** are both ON. | 1 to 20 | 2 |
 | **Time on screen (ms)** | How long the popup stays before it fades, in thousandths of a second: 1000 is one second. It also sets the time of the lock key and sound device popups. | 300 to 5000, step 100 | 1300 |
 | **Size %** | Higher makes the popup bigger, lower smaller. It also sizes the other small popups, such as lock keys and sound device. | 40 to 200, step 5 | 75 |
-| **Position** | **Bottom** shows the popup in the middle, at the bottom of the screen above the taskbar. **Top** shows it in the middle, at the top of the screen. The other small popups follow it. | Bottom, Top | Bottom |
+| **Position** | **Bottom** shows the popup in the middle, at the bottom of the screen, clear of the taskbar. **Top** shows it in the middle, at the top of the screen. The other small popups follow it. | Bottom, Top | Bottom |
 | **Distance from edge** | The space between the popup and the edge of the free screen area (the taskbar not counted) chosen in **Position**. 0 is right at the edge, higher moves it toward the middle of the screen. | 0 to 300, step 4 | 24 |
 | **Monitor** | Which screen shows the popup. 0 is the main screen, other numbers are the numbers Windows gives your screens. A screen that is not connected means the main screen. | 0 to 4 | 0 |
 
@@ -1482,7 +1484,7 @@ This tab makes the app icons on the taskbar grow as the mouse gets near them, li
 
 ![DOCK tab: dock animation, bounce and Start button settings in three columns](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-dock.jpg)
 
-**You need:** the Windows 11 taskbar. Nothing else. If your taskbar is at the top of the screen, also turn on **Taskbar at the top**, see the **TASKBAR** tab.
+**You need:** the Windows 11 taskbar. Nothing else.
 
 Only **Dock and Start** needs **RESTART EXPLORER TO APPLY**. All other settings on this tab show at once. Restarting Explorer closes your open folder windows and the Settings app.
 
@@ -1496,7 +1498,7 @@ The app icons and the Start button swell and move apart as the mouse passes over
 4. Move the mouse along the app icons on the taskbar.
 
 ### Set up the bounce
-The icon under a resting mouse hops up and down, about once every 1.2 seconds.
+The icon under a resting mouse hops away from the edge of the screen and back, about once every 1.2 seconds.
 1. Set up the dock animation first.
 2. On the **DOCK** page, set **Bounce on open** to **ON**.
 3. Rest the mouse on an icon and keep it still. Change **Delay (ms)** to make the hopping start sooner or later.
@@ -1513,7 +1515,7 @@ The Windows logo on the Start button takes the color and size you choose.
 |---|---|---|---|
 | **Dock and Start** | Turns the whole tab on or off: the growing icons, the bounce and the Start button look. After you change it, click **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
 | **Maximum size %** | How big the icon under the mouse gets, as a percent of its normal size. A low value such as 110 is a gentle swell, and a high value such as 200 makes it twice as big. | 105 to 220, step 5 | 130 |
-| **Effect radius** | How far from the mouse, sideways, icons still grow. A low value such as 40 grows only the icon under the mouse or very near it, and a high value such as 300 makes a long wave of many icons. | 20 to 400, step 10 | 100 |
+| **Effect radius** | How far from the mouse, along the taskbar, icons still grow. A low value such as 40 grows only the icon under the mouse or very near it, and a high value such as 300 makes a long wave of many icons. | 20 to 400, step 10 | 100 |
 | **Spacing %** | How far icons move apart to make room for the big ones. At 0 they stay in place and overlap, at 100 they move far enough not to overlap, and at 200 there are clear gaps between them. | 0 to 200, step 5 | 50 |
 | **Curve** | The shape of the wave. **Smooth** is a round, soft hill, **Linear** shrinks evenly with distance from the mouse, and **Snappy** is a sharp peak where mostly the icon under the mouse grows. | Smooth, Linear, Snappy | Smooth |
 | **Responsiveness** | How quickly icons follow the mouse. A low value such as 5 makes them glide and lag behind, and a high value such as 60 makes them react almost at once. | 1 to 60, step 5 | 60 |
@@ -1544,12 +1546,11 @@ The Windows logo on the Start button takes the color and size you choose.
 * **Search, Task view or the tray icons do not grow.** This is normal. Only app icons and the Start button grow.
 * **The Start button does not grow.** Turn on **Animate with dock**.
 * **The icons do not hop.** Turn on **Bounce on open**, keep the mouse completely still near the middle of an icon, and wait for the time in **Delay (ms)**. With a very small **Effect radius** you must be closer to the middle.
-* **The icons grow from the wrong edge.** Set **Taskbar at the top** on the **TASKBAR** tab to match where your taskbar is.
 * **The Start button color looks wrong.** Set **Hue shift** to 0, and **Saturation %**, **Brightness %** and **Opacity %** to 100. Turn off any other mod that recolors the Start button.
 
 ## 16. TASKBAR
 
-This tab sets how the taskbar looks, how big it is and which tray icons it shows. The tray is the group of small icons next to the clock. It also has three extras: apps beside the dock, middle-click to end a program and **Run as administrator** in the taskbar menu.
+This tab sets how the taskbar looks, what shape it has, where it stands, how big it is and which tray icons it shows. The tray is the group of small icons next to the clock. It also has three extras: apps beside the dock, middle-click to end a program and **Run as administrator** in the taskbar menu.
 
 ![TASKBAR tab: taskbar look, size and tray icon settings in three columns](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-taskbar.jpg)
 
@@ -1567,22 +1568,64 @@ The taskbar gets floating glass buttons and neon edges.
 2. Set **Neon taskbar** to **ON**.
 3. Click **RESTART EXPLORER TO APPLY**.
 
+#### Set it up: taskbar style
+
+1. Turn on the neon look first (see above).
+2. On the **TASKBAR** tab, click **Taskbar style** until it shows the style you want. It changes at once.
+
+The styles:
+
+* **Dock:** floating glass buttons and neon edges.
+* **Islands:** the Start button, the app icons and the tray each stand on their own glass shape.
+* **Capsule:** one round-ended shape holds the Start button, the icons and the tray. Its tray never hides.
+* **Neon tube:** a glowing tube of light around the icons, and another around the tray.
+* **Blade:** each button is a slanted tile, and the tray is one slanted plate.
+* **Hex grid:** each button is a hexagon, and the tray is a long one.
+* **Ghost:** no frames. The icons float over a thin line of light at the screen edge.
+* **Glass shelf:** glass icon tiles stand on a slanted glass shelf.
+* **Cockpit:** a bar from edge to edge with a raised middle part for the icons, and the Start button at its left or top end.
+* **Edge line:** a slim bar from edge to edge with a glowing line.
+
+**Cockpit** and **Edge line** leave no free room beside the icons, so **Apps beside the dock** rests with them and its row is dim.
+
+![The taskbar styles one below the other](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/taskbar-styles.jpg)
+
+#### Set it up: position
+
+1. Turn on the neon look first.
+2. On the **TASKBAR** tab, click **Position** until it shows the edge you want. The taskbar moves at once.
+
+**As in Windows** leaves the taskbar where Windows has it. The other choices need a Windows 11 that can move its taskbar: under **Settings**, **Personalization**, **Taskbar**, **Taskbar behaviors** it then shows a position. On an older one the row does nothing.
+
+After you sign in or restart Explorer, the taskbar first shows where Windows has it. It moves to your position a few seconds later.
+
+At the left or right, the taskbar keeps the width of Windows, and **Height** does not change it. The clock is smaller there: the time is never larger than 11, whatever **Taskbar clock size** says.
+
+#### Set it up: monitors
+
+1. Turn on the neon look first.
+2. On the **TASKBAR** tab, click **Monitors**. The page lists **As in Windows**, **All monitors** and each connected monitor with its number and size.
+3. Click a monitor to switch it on or off. From **As in Windows**, your first click keeps the main monitor on too.
+4. Click **BACK**.
+
+To leave out the main monitor, switch another one on, then click the main one. If you switch every monitor off, the row goes back to **As in Windows**. A monitor without a taskbar gives that room to your windows. On a Windows version where the mod cannot do this, the row does nothing.
+
 #### Set it up: apps beside the dock
 
-Here "dock" means the group of taskbar icons. The room left and right of it can be used by your windows.
+Here "dock" means the group of taskbar icons. The room on both sides of it can be used by your windows. With the taskbar at the bottom or top, that is left and right of the icons. With the taskbar at the left or right, it is above and below them. This works on each monitor that has a taskbar.
 
 ![A window left of the taskbar icons reaches the bottom of the screen, the tray and clock show at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/apps-beside-dock.jpg)
 
 1. Turn on the neon look first (see above).
 2. On the **TASKBAR** tab, set **Apps beside the dock** to **ON**.
-3. Drag the bottom edge of a window that is left or right of the icons down to the top of the taskbar. It reaches on to the bottom of the screen. A window that already ends there does this by itself.
+3. Drag the edge of a window that is beside the icons up to the taskbar. It reaches on to the edge of the screen. A window that already ends there does this by itself.
 
 #### Use it: apps beside the dock
 
-* When you move or widen such a window so that it reaches behind the icons, it is shortened to stop above them.
-* The tray and clock show while no window covers their corner. When a window covers it, they hide. Rest the mouse in the corner to see them.
+* When you move or widen such a window so that it reaches behind the icons, it is shortened to stop short of the taskbar.
+* The tray and clock show while no window covers their corner. When a window covers it, they hide. Rest the mouse in the corner to see them. With the taskbar at the top, rest it on the lower part of that corner.
 * Clicks on the empty parts of the taskbar go to whatever is behind them.
-* It works with a taskbar at the bottom of the main screen that does not hide itself. Maximized and fullscreen windows are not changed.
+* It works with a taskbar that does not hide itself. Maximized and fullscreen windows are not changed.
 
 #### Set it up: middle-click ends a program
 
@@ -1617,14 +1660,14 @@ If the menu has **End task** or **End all tasks**, the entry stands just above i
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Neon taskbar** | Gives the taskbar the neon look: a clear bar with floating buttons, glass and neon edges around the tray, clock and pop-ups, in the colors of your theme. It also styles the volume and brightness bar, Alt+Tab and the window layout picker. Needs a restart of Explorer. | ON or OFF | ON |
-| **Classic taskbar** | ON makes a glossy taskbar from edge to edge, with buttons with titles at the left. OFF brings back your taskbar. It needs **Classic look** and **Neon taskbar**, and **Apps beside the dock** and the dock zoom rest while it is on. | ON or OFF | ON |
-| **Apps beside the dock** | Lets windows left and right of the taskbar icons reach the bottom edge of the screen, and hides the tray and clock only while a window covers their corner. Needs **Neon taskbar** on. OFF keeps every window above the whole taskbar. | ON or OFF | OFF |
-| **Taskbar at the top** | Turn ON if your taskbar is at the top of the screen, so the dock effect makes icons grow and bounce downward. It does not move the taskbar. Only matters with the effect on the **DOCK** tab. | ON or OFF | OFF |
+| **Classic taskbar** | ON makes a glossy taskbar from edge to edge, with buttons with titles at the left. OFF brings back your taskbar. It needs **Classic look** and **Neon taskbar**, and **Apps beside the dock**, the dock zoom and **Taskbar style** rest while it is on. | ON or OFF | ON |
+| **Taskbar style** | The shape of the neon taskbar. Needs **Neon taskbar**, and rests while **Classic taskbar** is on. | Dock, Islands, Capsule, Neon tube, Blade, Hex grid, Ghost, Glass shelf, Cockpit, Edge line | Dock |
+| **Position** | The edge of the screen the taskbar stands on. Your Windows setting is not changed. Needs **Neon taskbar**. | As in Windows, Bottom, Top, Left, Right | As in Windows |
+| **Monitors** | Which monitors have a taskbar. Click it, then switch each monitor on or off. If none of the chosen monitors is connected, the main monitor keeps its taskbar. Needs **Neon taskbar**. | As in Windows, All, or monitor numbers | As in Windows |
+| **Apps beside the dock** | Lets windows beside the taskbar icons reach the edge of the screen, and hides the tray and clock only while a window covers their corner. Needs **Neon taskbar** on. OFF keeps every window clear of the whole taskbar. | ON or OFF | OFF |
 | **Taskbar clock size** | Size of the time in the taskbar clock; the date stays a little smaller. A higher number gives larger text, and Windows itself uses 12. Needs **Neon taskbar**. | 8 to 32 | 18 |
-| **Tray icon size** | Size of the small tray icons, such as the arrow, Wi-Fi and volume. A higher number gives larger icons, and Windows itself uses 16. Needs **Neon taskbar**. | 8 to 48 | 24 |
 | **Middle-click ends task** | ON ends a program when you click its taskbar button with the middle mouse button, instead of the Windows middle-click. Unsaved work is lost. Needs **End task** turned on in Windows under **System**, **For developers**. | ON or OFF | OFF |
 | **Admin in jump lists** | Adds **Run as administrator** to the menu you get when you right-click an app's taskbar button. OFF removes it. Needs a restart of Explorer. | ON or OFF | ON |
-| **Show desktop width** | Width of the Show desktop strip at the far end of the taskbar. A higher number gives a wider strip that is easier to hit, and 0 hides it. Needs **Custom size**. | 0 to 64, step 2 | 12 |
 
 ### Size and tray icons
 
@@ -1643,7 +1686,7 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Custom size** | Turns on your own taskbar size and the tray icon options. OFF leaves size and tray icons as Windows has them, and every setting in **Size**, **Tray extras**, **Tray icons** and **Show desktop width** does nothing. Needs a restart of Explorer. | ON or OFF | ON |
+| **Custom size** | Turns on your own taskbar size and the tray icon options. OFF leaves size and tray icons as Windows has them, and every setting in **Size**, **Tray extras** and **Tray icons** does nothing, except **Tray icon size**. Needs a restart of Explorer. | ON or OFF | ON |
 | **Height** | Height of the taskbar. A higher number makes a taller bar and leaves less room for windows; Windows itself uses 48. Needs **Custom size**. | 24 to 120, step 2 | 48 |
 | **Icon size** | Size of the app icons on the taskbar. A higher number gives larger icons; Windows itself uses 24. Needs **Custom size**. | 16 to 64, step 2 | 24 |
 | **Button width** | Width of each app button. A higher number puts more space between the icons; Windows itself uses 44. Needs **Custom size**. | 24 to 120, step 2 | 44 |
@@ -1656,11 +1699,13 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 |---|---|---|---|
 | **Hide bell** | When to hide the notification bell. **Never** keeps it. **No new ones** hides it while there are no new notifications. **None and no DND** does the same, but keeps it while Do not disturb (DND) is on. **Always** hides it. Needs **Custom size**. | Never, No new ones, None and no DND, Always | Never |
 | **Gray battery icon** | ON shows the battery icon in the text color instead of green or yellow. Needs **Custom size**. | ON or OFF | OFF |
+| **Show desktop width** | Width of the Show desktop strip at the far end of the taskbar. A higher number gives a wider strip that is easier to hit, and 0 hides it. Needs **Custom size**. | 0 to 64, step 2 | 12 |
 
 #### Every setting: Tray icons
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
+| **Tray icon size** | Size of the small tray icons, such as the arrow, Wi-Fi and volume. A higher number gives larger icons, and Windows itself uses 16. Needs **Neon taskbar**. | 8 to 48 | 24 |
 | **Hide volume icon** | ON hides the speaker icon in the tray. Needs **Custom size**. | ON or OFF | OFF |
 | **Hide network icon** | ON hides the Wi-Fi or network icon in the tray. Needs **Custom size**. | ON or OFF | OFF |
 | **Hide battery icon** | ON hides the battery icon in the tray. Needs **Custom size**. | ON or OFF | OFF |
@@ -1673,10 +1718,14 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 
 ### If it does not work
 
+* **The taskbar did not move.** Turn on **Neon taskbar**. Check that Windows shows a taskbar position under **Settings**, **Personalization**, **Taskbar**, **Taskbar behaviors**.
+* **The taskbar is missing on a monitor.** Open **Monitors** and switch that monitor on, or click **As in Windows**.
+* **You lost the taskbar.** Press **Ctrl+Win+Alt+P** (or your own picker keys) on any screen. Click **SETTINGS**, then **TASKBAR**, and set **Position** and **Monitors** to **As in Windows**.
+* **The clock text does not fit after you moved the taskbar in Windows.** Change any setting in the picker.
 * **The size or a tray icon does not change.** Check that **Custom size** is **ON**, click **RESTART EXPLORER TO APPLY**, and turn off other mods that change the taskbar size.
 * **Clock size or tray icon size does nothing.** Turn on **Neon taskbar**.
-* **Windows do not reach the bottom.** Turn on **Neon taskbar**. Turn off automatic hiding of the taskbar in Windows. Restore a maximized window before you try.
-* **A window stays too tall after you turn Apps beside the dock off.** This can happen to a window that was minimized or maximized at that moment. Drag its bottom edge up.
+* **Windows do not reach the edge of the screen.** Turn on **Neon taskbar**. Turn off automatic hiding of the taskbar in Windows. Restore a maximized window before you try.
+* **A window stays too tall after you turn Apps beside the dock off.** This can happen to a window that was minimized or maximized at that moment. Drag its edge back to the taskbar.
 * **The tray does not show when you press Win+B.** It stays hidden while a window covers it. Rest the mouse in the corner.
 * **Middle-click only flashes a menu, or does nothing.** Turn on **End task** in Windows, and click an app's button, not an empty part of the taskbar.
 
@@ -2532,6 +2581,15 @@ The install kit adds these too.
 
 ## 27. What's new
 
+### 2.21.0
+
+* **Taskbar style:** nine new shapes for the neon taskbar.
+* **Position** and **Monitors:** put the taskbar on any edge, and choose which monitors have one.
+* **Apps beside the dock** now works on every edge and every monitor.
+* **Taskbar at the top** is gone. The dock effect finds the edge itself.
+
+See the **TASKBAR** tab.
+
 ### 2.20.0
 
 * **Classic look:** the shine and shapes of Windows 7 in the colors of your theme: right-click menus, taskbar, Start button, Start menu, app windows and notifications. It is off at first, and each part has its own switch. See the **COLORS** tab.
@@ -2597,6 +2655,8 @@ Neon Windows Styler is by BoostdSierra. The source code is published under the G
 * The plain menus without the shell's own drawing come from the "Disable Immersive Context Menus" mod by **ItsProfessional** (MIT).
 * Following a menu while it is open, and leaving it to Windows when needed, comes from the "Explorer Translucent Menus" mod by **alkali210** (GPL-3.0-or-later).
 * The classic taskbar buttons with titles come from the "Taskbar Labels for Windows 11" mod by **m417z** (GPL-3.0).
+* Moving the taskbar to another edge comes from the "Taskbar on top" mod by **m417z** (GPL-3.0).
+* Taking the taskbar off single monitors comes from the "Taskbar Disable Per Monitor" mod by **eprilx** (GPL-3.0).
 * Drag from anywhere uses the idea and lessons of the AltDrag mod by **m417z**.
 * The jump list plumbing is based on "Taskbar Jump List Volume Control" by **Ara**: https://github.com/ara-hwang/windhawk-taskbar-jump-list-volume-control
 * Some window effects in the styling code are based on the Translucent Windows mod.
