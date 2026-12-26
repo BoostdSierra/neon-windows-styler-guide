@@ -1501,7 +1501,7 @@ The app icons and the Start button swell and move apart as the mouse passes over
 4. Move the mouse along the app icons on the taskbar.
 
 ### Set up the bounce
-The icon under a resting mouse hops away from the edge of the screen and back, about once every 1.2 seconds.
+The icon under a resting mouse hops away from the edge of the screen and back, about once every 1.2 seconds. On a taskbar at the left or right it hops up.
 1. Set up the dock animation first.
 2. On the **DOCK** page, set **Bounce on open** to **ON**.
 3. Rest the mouse on an icon and keep it still. Change **Delay (ms)** to make the hopping start sooner or later.
@@ -2610,6 +2610,14 @@ The install kit adds these too.
 | Cursor scheme **Boostd Neon** | Open the folder `Cursors\BoostdNeon` in your user folder. Double-click `cursors-backup.reg`. Then pick your old scheme in Windows' mouse settings, on the **Pointers** tab. After that you can delete the folder. |
 
 ## 27. What's new
+
+### 2.22.3
+
+* **Taskbar at the left or right:** an icon that grows under the mouse stays whole inside the taskbar. Its hop, **Launch jump** and **Dance to music** now go up instead of sideways.
+* **Position in the Windows settings:** when you pick one there and then set **Position** to **As in Windows**, the taskbar no longer comes up empty.
+* **Full taskbar:** the running light and the glow now go around the **...** button, Search and Task view as well.
+* **Clock at the left or right:** a time such as 10:05 stays on one line.
+* **Taskbar clock:** on a low taskbar, such as at the default height of 48, the clock is no longer cut off. It gets smaller to fit.
 
 ### 2.22.2
 
