@@ -98,11 +98,15 @@ The installer replaces your mouse cursors with the neon set. It saves your old c
 1. Install **Windhawk 1.7.3**.
 2. If you want the lights or the cooler screen, install **SignalRGB** and open it once.
 3. Copy the whole `neon-share-kit` folder to your PC. If you got it as a zip file, extract it first.
-4. Open the kit folder in File Explorer. Click its address bar, type `powershell` and press **Enter**.
-5. Type `powershell -ExecutionPolicy Bypass -File install.ps1` and press **Enter**. Without SignalRGB, add ` -NoSignalRgb` at the end.
+4. Open the kit folder and double-click **Neon Setup**. Its icon is a green arrow.
+5. If Windows says **Windows protected your PC**, click **More info**, then **Run anyway**. Windows shows this for programs that are not signed, and these are not signed yet.
 6. Windows asks for permission to run as administrator. Choose **Yes**.
 7. Wait for the line `Done. Sign out and back in (or restart the PC) to finish.`
 8. Restart the PC.
+
+Without SignalRGB, do this instead of step 4: click the address bar of the kit folder, type `powershell` and press **Enter**. Then type `powershell -ExecutionPolicy Bypass -File install.ps1 -NoSignalRgb` and press **Enter**.
+
+If **Smart App Control** blocks Neon Setup, there is no **Run anyway** button. This was not tested yet.
 
 If you see `Install Windhawk first (windhawk.net), then run this again.`, do step 1 and run the installer again.
 
@@ -2672,7 +2676,7 @@ From version 2.24.0 the mod updates itself: see the UPDATES page chapter.
 Versions before 2.24.0 need the newer install kit once. The kit also brings new cursors, pictures and SignalRGB helper files, which the update in the picker leaves alone.
 
 1. Open the picker, click **HEALTH**, then **BACKUP**.
-2. Run `install.ps1` from the new kit, as in the install chapter.
+2. Run **Neon Setup** from the new kit, as in the install chapter.
 3. Restart the PC.
 4. If you use SignalRGB, close and open it once.
 
@@ -2680,34 +2684,24 @@ The installer keeps your settings and your theme. It adds only the settings that
 
 ### Remove
 
-1. If you use a cooler screen, turn off **Neon face on the screen** on the **LCD** tab.
-2. If you use SignalRGB, turn off **Follow the theme** on the **RGB** tab.
-3. In Windhawk, turn off the mod, or remove it.
-4. Restart the PC.
+1. Close the **Windhawk** window.
+2. Open the kit folder and double-click **Neon Uninstall**. Its icon is a red cross. If you installed without the kit, or your kit has no Neon Uninstall, get the newest kit first.
+3. If Windows says **Windows protected your PC**, click **More info**, then **Run anyway**.
+4. Choose **Yes**, type **Y** and press **Enter**.
+5. Wait for the line that starts with `Done.`, then restart the PC.
+6. Delete the kit folder and its zip file.
 
-These stay behind. Delete what you do not want.
+Do not install again before the restart.
 
-| What | Where |
+| What | What happens to it |
 |---|---|
-| Your settings backups | `Neon Windows Styler backup.txt`, and the ones ending in `(before restore)` and `(before profile)`, in **Documents** |
-| Your profiles | `Neon Windows Styler profile 1.txt` to `profile 4.txt` in **Documents** |
-| Your cooler pictures and videos | `Pictures\Neon Windows Styler` |
-| SignalRGB effect | `Documents\WhirlwindFX\Effects\Neon Theme.html` |
-| SignalRGB macro | `Documents\WhirlwindFX\Macroscripts\Actions\Neon Theme Colors.js` |
-| Cooler face | `Documents\WhirlwindFX\LCDFaces\Neon Windows Styler.html` |
-| Small registry entry of the download watcher | `HKEY_CURRENT_USER\Software\Windhawk\DownloadWatcher` |
-| Copy of the source of the version before | `C:\ProgramData\Windhawk\Engine\Mods\local@neon-windows-styler-v2.previous.cpp` |
-| Notes of the updater | `HKEY_LOCAL_MACHINE\SOFTWARE\NeonWindowsStyler` in Registry Editor |
-| Folder for downloaded updates | `%LOCALAPPDATA%\Neon Windows Styler` |
+| The mod, its settings, the updater's notes and the downloaded updates | Removed |
+| The neon cursors | Removed. The pointer you had before comes back. |
+| The lights effect, its macros, the cooler face and the helper task | Removed. SignalRGB goes back to the effect you used before. |
+| Your own pictures and videos for the cooler, your settings backups and your profiles | Moved to the folder **Neon Windows Styler - your files** on your desktop |
+| Windhawk, your other mods, SignalRGB and your other effects | They stay as they are. SignalRGB closes until you restart. |
 
-The install kit adds these too.
-
-| What | How to undo it |
-|---|---|
-| Task **Neon Theme RGB sync** | Delete it in Windows Task Scheduler, then restart the PC. |
-| Folder `NeonThemeSync` in your user folder | Delete the folder, after you delete the task. |
-| Registry key `HKEY_CURRENT_USER\Software\NeonThemeSync` | Delete it in Registry Editor. |
-| Cursor scheme **Boostd Neon** | Open the folder `Cursors\BoostdNeon` in your user folder. Double-click `cursors-backup.reg`. Then pick your old scheme in Windows' mouse settings, on the **Pointers** tab. After that you can delete the folder. |
+Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
 ## 28. What's new
 
