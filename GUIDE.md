@@ -226,6 +226,7 @@ If the picker does not open:
 | **PROFILES** | Saves your whole setup, or brings a saved one back. |
 | **SEARCH** | Finds a setting by its name. |
 | **SETTINGS** | Opens the tabs with all settings. |
+| **RANDOM THEME** | Picks another theme for you, never **CUSTOM** and never the one you have now. |
 | **VERSION** at the bottom right | Opens the UPDATES page. It says **UPDATE TO** when a newer version is ready. |
 | **X** | Closes the picker. |
 
@@ -951,6 +952,37 @@ To put the clock back to its starting place:
 
 The place is remembered as a distance from the middle of the screen chosen with **Monitor**. If you choose another screen, the clock takes the same place on that screen.
 
+### Pick a clock style
+
+The desktop clock and the idle screen's clock share one style, in your theme's colors.
+
+![The eight clock styles besides Neon: Analog, Rings, Stacked, Neon tube, Digital, Flip cards, One line and Words](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/clock-styles.jpg)
+
+1. On the **CLOCK** tab, find **Clock style** under **Desktop and idle clock**.
+2. Click it until you see the style you want.
+
+| Style | What it looks like | Its seconds |
+|---|---|---|
+| **Neon** | The weekday above the date and a large time. | A bar under the time. |
+| **Analog** | A round clock with hands and the date inside. | A thin hand. |
+| **Rings** | Three rings for hours, minutes and seconds around the time. | The outer ring. |
+| **Stacked** | Large hours above large minutes, with the date at the right. | The upright line. |
+| **Neon tube** | Hollow numbers, like a neon sign. | A line under the time. |
+| **Digital** | Numbers made of glowing bars. | A line under the time. |
+| **Flip cards** | Each number on its own card. | A line under the cards. |
+| **One line** | The time with the weekday and date next to it. | The upright line. |
+| **Words** | The time in English words, such as TWENTY-FOUR PAST TEN. | A line under the words. |
+
+The settings on this tab are described for **Neon**. The other styles use them like this:
+
+* **Time size %** and **Overall size %** both size the whole clock.
+* **Weekday size** and **Date size** size the weekday and the date compared with the rest of the clock.
+* **Analog** and **Rings** make the weekday and date smaller when they do not fit inside, and do not use **Space below weekday**.
+* **Analog**, **Rings**, **Stacked**, **Digital** and **Words** shorten the weekday, such as SAT.
+* **Neon tube** draws the weekday in the second theme color, or faded with **Gradient**.
+* **Analog** and **Words** do not change with **24-hour clock**.
+* **Seconds bar** turns the seconds of every style on or off.
+
 ### Set up the idle screen's clock
 
 The idle screen shows its own copy of the clock, with its own sizes.
@@ -979,6 +1011,7 @@ The idle screen's clock does not use **Weekday color**, **Space below weekday**,
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
+| **Clock style** | The look of the desktop clock and the idle screen's clock. See "Pick a clock style" above. | Neon, Analog, Rings, Stacked, Neon tube, Digital, Flip cards, One line, Words | Neon |
 | **24-hour clock** | **ON** shows 14:00. **OFF** shows 2:00 with PM. Changes the desktop clock and the idle screen's clock. | ON or OFF | OFF |
 | **Seconds bar** | A bar under the time that fills up once a minute, on the desktop clock and the idle screen's clock. **OFF** removes the moving bar and its dot; the thin line and slanted marks stay. | ON or OFF | ON |
 | **Show weekday** | Shows or hides the weekday name, on the desktop clock and the idle screen's clock. | ON or OFF | ON |
@@ -1040,7 +1073,7 @@ The idle screen shows the time over a dark, softly glowing background in the the
 
 * It appears by itself. Move the mouse, click or press a key to leave it.
 * To preview it, change one of its settings on this tab while **Idle screen** is **ON**. It shows for about 5 seconds. On the main screen it covers the picker, so wait before you click again. Turning **Ignition startup** on previews the ignition instead.
-* The clock's sizes are on the **CLOCK** tab. The weekday, date, 24-hour and seconds bar settings of the desktop clock there also apply to this clock.
+* The clock's sizes are on the **CLOCK** tab. The clock style, weekday, date, 24-hour and seconds bar settings of the desktop clock there also apply to this clock.
 
 #### Every setting: Idle screen
 
@@ -2677,6 +2710,11 @@ The install kit adds these too.
 | Cursor scheme **Boostd Neon** | Open the folder `Cursors\BoostdNeon` in your user folder. Double-click `cursors-backup.reg`. Then pick your old scheme in Windows' mouse settings, on the **Pointers** tab. After that you can delete the folder. |
 
 ## 28. What's new
+
+### 2.25.0
+
+* **Eight new clock styles:** Analog, Rings, Stacked, Neon tube, Digital, Flip cards, One line and Words, for the desktop clock and the idle screen. See **Clock style** in the CLOCK chapter.
+* **Random theme:** a tile in the theme grid picks a theme for you.
 
 ### 2.24.0
 
