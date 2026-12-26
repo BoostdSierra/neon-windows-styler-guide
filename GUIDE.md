@@ -12,28 +12,29 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 4. Your first ten minutes: what to check and turn on first.
 5. The theme picker: the window where you change things.
 6. The HEALTH page: what is running, and what each message means.
-7. COLORS: theme colors, glass and picker keys.
-8. APPS: which Windows apps get the look, Start menu size, launcher wheel, download watcher, and the main switch for the desktop parts.
-9. CLOCK: desktop clock.
-10. IDLE: idle screen and boot intro.
-11. SOUND: volume popup and sound device switching.
-12. MUSIC: now-playing card and desktop visualizer.
-13. WINDOWS: snap zones, drag from anywhere, window borders.
-14. POWER: power buttons on the desktop.
-15. DOCK: growing taskbar icons, taskbar animations and Start button.
-16. TASKBAR: taskbar look, style, position and monitors, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
-17. GAME: game mode.
-18. RGB: PC lights through SignalRGB.
-19. RGB FX: light effects.
-20. LCD: the screen on a liquid cooler.
-21. Things without a setting: parts that have no switch of their own.
-22. The setting that is only in Windhawk.
-23. All hotkeys and mouse actions.
-24. Troubleshooting: general problems.
-25. Questions and answers.
-26. Back up, update and remove.
-27. What's new.
-28. Credits.
+7. The UPDATES page: your version, what is new, and how to install it.
+8. COLORS: theme colors, glass and picker keys.
+9. APPS: which Windows apps get the look, Start menu size, launcher wheel, download watcher, and the main switch for the desktop parts.
+10. CLOCK: desktop clock.
+11. IDLE: idle screen and boot intro.
+12. SOUND: volume popup and sound device switching.
+13. MUSIC: now-playing card and desktop visualizer.
+14. WINDOWS: snap zones, drag from anywhere, window borders.
+15. POWER: power buttons on the desktop.
+16. DOCK: growing taskbar icons, taskbar animations and Start button.
+17. TASKBAR: taskbar look, style, position and monitors, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
+18. GAME: game mode.
+19. RGB: PC lights through SignalRGB.
+20. RGB FX: light effects.
+21. LCD: the screen on a liquid cooler.
+22. Things without a setting: parts that have no switch of their own.
+23. The setting that is only in Windhawk.
+24. All hotkeys and mouse actions.
+25. Troubleshooting: general problems.
+26. Questions and answers.
+27. Back up, update and remove.
+28. What's new.
+29. Credits.
 
 | I want to ... | Go to |
 |---|---|
@@ -46,6 +47,7 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 | Make my lights follow the theme | RGB |
 | Use the screen on my cooler | LCD |
 | Find out why something does not show | The HEALTH page, then Troubleshooting |
+| Install a newer version | The UPDATES page |
 | Save my settings or remove the mod | Back up, update and remove |
 
 ## 3. Install
@@ -224,6 +226,7 @@ If the picker does not open:
 | **PROFILES** | Saves your whole setup, or brings a saved one back. |
 | **SEARCH** | Finds a setting by its name. |
 | **SETTINGS** | Opens the tabs with all settings. |
+| **VERSION** at the bottom right | Opens the UPDATES page. It says **UPDATE TO** when a newer version is ready. |
 | **X** | Closes the picker. |
 
 ### The first-start setup
@@ -275,7 +278,7 @@ A profile is your whole setup under one name, for example one for work and one f
 * **Names:** click a name, type a new one of up to 20 letters and press **Enter**. An empty name brings the first name back.
 * **SURE?** shows for 3 seconds when a click would replace something: when you load, and when you save over a profile that is not empty.
 * **LAST LOADED** marks the profile you loaded last. It stays there when you change settings afterwards.
-* A profile leaves out the picker tools, the themes by time of day, all shortcut keys and the **Back to start** switches. These stay as they are. It does hold the theme, your own two colors and your favorites.
+* A profile leaves out the picker tools, the switches for updates, the themes by time of day, all shortcut keys and the **Back to start** switches. These stay as they are. It does hold the theme, your own two colors and your favorites.
 * Before it loads, the mod saves your current settings to `Neon Windows Styler backup (before profile).txt` in **Documents**.
 * The profiles are files in your **Documents** folder: `Neon Windows Styler profile 1.txt` to `profile 4.txt`. You can copy them to another PC.
 
@@ -432,7 +435,69 @@ Before it restores, the mod saves your current settings to `Neon Windows Styler 
 
 The backup does not hold your picture files, the places you dragged things to, the Windhawk-only setting or the picker's position.
 
-## 7. COLORS
+## 7. The UPDATES page
+The UPDATES page shows your version, tells you what is new, and installs a newer version for you.
+
+![The UPDATES page: your version, the list of what is new, the button UPDATE TO, and the buttons REPORT A PROBLEM and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/updates.jpg)
+
+### Open it
+1. Open the picker.
+2. Click the version at the bottom right of the grid.
+
+When a newer version is ready, that place glows and shows **UPDATE TO** and the number. Windows also shows one message for each new version. A click on the message opens this page.
+
+### Install an update
+1. Save your work.
+2. Read the list of what is new.
+3. Click **UPDATE TO** and the number. The mod downloads the files.
+4. Windows asks for permission for **Windhawk**. Click **Yes**.
+5. The picker closes, and the taskbar can look plain for a few seconds.
+6. A message says that the new version is installed. This takes up to two minutes.
+
+* **What stays:** your themes, choices, profiles and pictures. The update replaces only the mod and adds the settings that are new.
+* **If the new version does not start:** the mod puts your version back by itself and tells you. If Windows Explorer crashed, a small window **Windhawk toolkit** can appear as well. Click **Close toolkit** there.
+* **If you click No:** nothing is changed. You can click the button again at any time.
+
+### Go back to the version before
+After an update, the button at the bottom left says **BACK TO** and the number of the version before.
+
+1. Click it.
+2. Click **Yes** when Windows asks.
+
+The version you left is not announced again. You can still install it from this page. Only the last version before yours is kept.
+
+### Every setting: New versions
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Look for updates** | ON makes the mod look for a newer version a minute after it starts, and then once a day. OFF makes it look only when you click **CHECK NOW**. | ON or OFF | ON |
+
+### Every setting: For testers
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Also test versions** | ON also offers versions that are still being tested. They can have mistakes. OFF offers only finished versions. | ON or OFF | OFF |
+
+### What the messages mean
+
+| Message | Meaning | What to do |
+|---|---|---|
+| **YOU HAVE THE NEWEST VERSION** | There is nothing newer. | Nothing. |
+| **NOT REACHED. CHECK YOUR INTERNET CONNECTION** | GitHub did not answer, or the download stopped. | Check your connection and click the button again. By itself the mod tries again after an hour. |
+| **THE UPDATE IS DAMAGED OR NOT GENUINE** | A file is not exactly as it was published. Nothing was installed. | Try again later. If it stays, report it. |
+| **WINDOWS WAS NOT ALLOWED TO INSTALL** | You clicked **No**, or did not answer Windows in time. | Click the button again if you want the update. |
+| **THE OTHER VERSION DID NOT START** | Your version from before is back. | Click **REPORT A PROBLEM**. |
+| **A PORTABLE WINDHAWK NEEDS THE NEW KIT** | The update works only with an installed Windhawk. | Install the newer kit. See "Back up, update and remove". |
+
+### Report a problem
+**REPORT A PROBLEM** opens a page on GitHub in your browser. The version of the mod and of Windows are filled in already. You write what happened, read everything, and send it yourself. You need a free GitHub account. The page is public, so do not write anything private.
+
+### Safety and privacy
+* The mod asks GitHub for a small file with the newest version number. It sends nothing about you or your PC. GitHub sees your internet address, as every website does.
+* Every update is signed by the author. The mod checks the signature before it shows an update, and again before it installs one.
+* An older version is refused, except the one you go back to with the button.
+
+## 8. COLORS
 
 This tab sets the colors of the whole mod: the theme, the text and the dark glass behind it. A theme is a pair of neon colors that all parts use together. The tab also sets the corner shape, the two shortcut keys for themes, the tools of the picker, and a day and a night theme.
 
@@ -635,7 +700,7 @@ The mod can use one theme for the day and another one for the night.
 * **Custom color 1 and Custom color 2 are dim.** Choose the **Custom** theme first.
 * **A color you typed does not show.** It must be six characters from `0` to `9` and `a` to `f`. Otherwise the start color of that row is used.
 
-## 8. APPS
+## 9. APPS
 
 This tab chooses which parts of Windows get the neon look. It also holds four other things: your own Start menu size, the launcher wheel, the download watcher and the main switch for the desktop parts. Each has its own section below.
 
@@ -831,7 +896,7 @@ The popup uses the size, screen position and time of the volume popup, which you
 * **No notification shows.** Set **Notify when done** to **ON**, and check that Windows notifications are not turned off.
 * **No lock key popup.** Both switches of **Desktop parts** must be **ON**.
 
-## 9. CLOCK
+## 10. CLOCK
 
 This tab sets up a large clock on your desktop, with the weekday, the date and the time. Part of it also sets the clock of the idle screen, the screen saver of this mod. The colors of both clocks come from your theme, see the **COLORS** tab.
 
@@ -948,7 +1013,7 @@ The idle screen's clock does not use **Weekday color**, **Space below weekday**,
 * **The clock is gone while you play a game.** Game mode hides it, see the **GAME** tab.
 * **The weekday is in a different font than you typed.** Check that the font is installed in Windows and that its name is spelled right.
 
-## 10. IDLE
+## 11. IDLE
 
 This tab has two separate features. The **idle screen** is a large clock that covers one screen when you leave the PC alone. The **boot intro** is a neon title that greets you when you sign in. You can use either one without the other.
 
@@ -1041,7 +1106,7 @@ The boot intro fills one screen with your title and a smaller line under it, the
 * **The boot intro makes no sound.** Set **Sound** to **ON**. Check the path in **Sound file**, or clear it to use the Windows sign-in sound. If Windows has no sign-in sound set, an empty path is silent.
 * **It shows on the wrong screen.** Change **Monitor** in the group of that feature, and try the next number.
 
-## 11. SOUND
+## 12. SOUND
 
 This tab is about what you hear. It gives you a neon volume popup and a shortcut that switches between sound devices, for example headset and speakers. What moves with your music is on the **MUSIC** tab. Every change on this tab shows at once; you do not need to restart Explorer.
 
@@ -1116,7 +1181,7 @@ One shortcut makes the next sound device the one Windows uses, and a popup names
 * **A device is skipped.** It is not connected, or its name is not in **Sound devices**.
 * **The popup says Windows couldn't switch.** Windows refused the change. Choose the device in the Windows sound settings.
 
-## 12. MUSIC
+## 13. MUSIC
 
 This tab is about what you see while music plays. It has a card that shows the song, and a visualizer that moves with the sound. You can use either one without the other. Every change on this tab shows at once.
 
@@ -1253,7 +1318,7 @@ To turn it off, set **Visualizer** to **OFF** on the **MUSIC** tab.
 * **The visualizer cannot be dragged.** Set **Drag to move** to **ON** and **Back to start** to **OFF**.
 * **Desktop icons under the visualizer do not react.** Set its **Drag to move** to **OFF**.
 
-## 13. WINDOWS
+## 14. WINDOWS
 
 This tab has three tools for your windows. **Snap zones** divide a screen into columns that you drop windows into. **Drag from anywhere** moves a window without aiming at its title bar. **Window borders** put a neon edge around your windows, so you see which one is in use.
 
@@ -1416,7 +1481,7 @@ The main switch **Classic look** is on the **COLORS** tab, and that chapter expl
 * **An edge shows on top of an administrator window that covers its window.** This is a known limit.
 * **All edges turned red.** This is the heat warning, **Red when hot** on the **RGB FX** tab.
 
-## 14. POWER
+## 15. POWER
 
 Three round buttons on the desktop: **Recycle Bin**, **Shut down** and **Restart**, with a line that shows how long the PC has been running. Use it to shut down, restart or clean out deleted files without opening Start.
 
@@ -1482,7 +1547,7 @@ All changes on this tab show at once.
 * **A click does nothing.** Set **Drag to move** to **OFF**. With **Click twice** on, shut down and restart need the second click.
 * **A button shows that it failed or did not open.** Windows refused the action. Use the Start menu instead.
 
-## 15. DOCK
+## 16. DOCK
 This tab makes the app icons on the taskbar grow as the mouse gets near them, like the dock on a Mac. It can also make an icon hop while the mouse rests on it, and it changes the color and size of the Start button. It also has eight taskbar animations, which work without the dock. Use it to make the taskbar livelier and to match the Start button to your theme.
 
 ![DOCK tab: dock animation, taskbar animations and Start button settings in three columns](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-dock.jpg)
@@ -1575,7 +1640,7 @@ The four under **Always on** stop while you play, if **Game mode** on the **GAME
 * **The Start button color looks wrong.** Set **Hue shift** to 0, and **Saturation %**, **Brightness %** and **Opacity %** to 100. Turn off any other mod that recolors the Start button.
 * **Dance to music** does not move the icons. They rest in silence. Play a sound on the PC.
 
-## 16. TASKBAR
+## 17. TASKBAR
 
 This tab sets how the taskbar looks, what shape it has, where it stands, how big it is and which tray icons it shows. The tray is the group of small icons next to the clock. It also has three extras: apps beside the dock, middle-click to end a program and **Run as administrator** in the taskbar menu.
 
@@ -1626,7 +1691,7 @@ The styles:
 
 After you sign in or restart Explorer, the taskbar first shows where Windows has it. It moves to your position a few seconds later.
 
-At the left or right, **Height** sets the width of the taskbar, from 48 up. With titles beside the icons, as in **Classic taskbar**, Windows makes it 160 wide, and **Height** sets only the size of the icons and the clock. The clock is a little smaller there, so that it fits beside the edge.
+At the left or right, **Height** sets the width of the taskbar, from 48 up. The clock is a little smaller there, so that it fits beside the edge.
 
 #### Set it up: monitors
 
@@ -1754,7 +1819,7 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 * **The tray does not show when you press Win+B.** It stays hidden while a window covers it. Rest the mouse in the corner.
 * **Middle-click only flashes a menu, or does nothing.** Turn on **End task** in Windows, and click an app's button, not an empty part of the taskbar.
 
-## 17. GAME
+## 18. GAME
 
 Game mode notices when you play and hides the mod's desktop extras, then brings them back afterwards. Use it so that nothing from the mod sits over your game or on a second screen while you play.
 
@@ -1836,7 +1901,7 @@ All changes on this tab show at once.
 * **The visualizer still disappears with its switch off.** Unless it is set to stay on top, it also stops drawing when a fullscreen program covers its screen. See the **MUSIC** tab.
 * **The items do not hide.** Check that **Game mode** and the switch for that item are **ON**.
 
-## 18. RGB
+## 19. RGB
 
 This tab makes the colored lights of your PC follow your theme, through the program SignalRGB. SignalRGB is a separate program that controls the lights in keyboards, fans, strips and other parts. Here you choose the moving pattern, its colors and its glow.
 
@@ -1978,7 +2043,7 @@ The **Neon Theme** effect, the macro action and the macro stay in SignalRGB. The
 * **You want another SignalRGB effect.** Turn **Follow the theme** off first.
 * **A setting does nothing.** Some settings work only in some looks. The table above says which.
 
-## 19. RGB FX
+## 20. RGB FX
 
 This tab adds extra effects to your computer's lights: they can move with your Spotify music, show the volume, warn you when the computer is hot and blink when a window wants you. The five features are separate, so use only the ones you like. The colors and the basic look of the lights are on the **RGB** tab. All changes here show at once, and you never need to restart Explorer. The Spotify beat, visualizer bar and blink settings are also on the page of the **Neon Theme** effect in SignalRGB. The volume and heat alert settings are only in the picker.
 
@@ -2119,7 +2184,7 @@ The lights blink when a window wants you, for example when its taskbar button fl
 * **The heat warning is not fully red.** A third color stays as it is, and **Rainbow drift** turns the red into other colors. Switch off **Third color on** and set **Rainbow drift** to 0 on the **RGB** tab.
 * **The lights do not blink.** Check both switches on the **WINDOWS** tab: **Window borders** and **Blink on attention**.
 
-## 20. LCD
+## 21. LCD
 
 Many liquid coolers have a small screen that SignalRGB can control. This tab puts a neon face on it: a clock, two round gauges, a wide box with more readings, and your own photo, GIF or video. It uses your theme colors.
 
@@ -2411,7 +2476,7 @@ The line at the bottom of the tab says what is going on.
 * **A gauge shows two dashes.** Its sensor is **None** or does not exist. Choose another one.
 * **A small value is missing.** Its sensor does not exist on your PC. Choose another one.
 
-## 21. Things without a setting
+## 22. Things without a setting
 These things happen by themselves and have no switch of their own.
 
 * **Theme name:** when you change the theme with the keys, a tile or the color wheel, its name shows for about 1.5 seconds near the bottom of the main screen.
@@ -2419,7 +2484,7 @@ These things happen by themselves and have no switch of their own.
 * **Retry:** a part on the HEALTH page that failed to start is tried again each time a setting changes.
 * **The picker remembers:** its place on the screen, and while the mod keeps running, the last tab you opened. After a visit to HEALTH, **SETTINGS** starts at **COLORS**.
 
-## 22. The setting that is only in Windhawk
+## 23. The setting that is only in Windhawk
 One switch is not in the picker: **Theme hotkeys switch the color theme**. It is on at the start.
 
 | Value | What happens |
@@ -2438,7 +2503,7 @@ While it is off, your other settings stay as they are. You change them on Windha
 4. Find **Theme hotkeys switch the color theme** in the color settings at the top.
 5. Change it and click **Save settings**.
 
-## 23. All hotkeys and mouse actions
+## 24. All hotkeys and mouse actions
 
 The keys below are the ones the mod starts with. A feature must be on for its keys and mouse actions to work. **None** in the last column means you cannot change it.
 
@@ -2520,7 +2585,7 @@ If you swapped your mouse buttons in Windows, drag from anywhere uses the right 
 | Turn the mouse wheel in a long list or in the search results | Goes to the next or previous page. |
 | Click or drag on the color wheel and the bar | Picks your own color. |
 
-## 24. Troubleshooting
+## 25. Troubleshooting
 
 Problems with one feature are at the end of that tab's chapter. Start with the **HEALTH** page: open the picker and click **HEALTH**. The chapter about that page explains every row.
 
@@ -2538,7 +2603,7 @@ Problems with one feature are at the end of that tab's chapter. Start with the *
 | The lights or the cooler screen do not follow. | SignalRGB is not running, or has not loaded the mod's files yet. | Start SignalRGB, or close and open it once. |
 | SignalRGB restarts by itself every few hours. | The install kit adds a script that restarts it every 3 hours and when it stops answering. | This is expected. To stop it, delete the task **Neon Theme RGB sync** in Windows Task Scheduler and restart the PC. The script also rebuilds blank cooler faces, so that stops too. |
 
-## 25. Questions and answers
+## 26. Questions and answers
 
 **Does it slow the PC down?**
 The mod does some work all the time, such as drawing the desktop parts you turn on. A desktop part that is off is not started. If your PC feels slower, turn off what you do not use. The visualizer, glow and light effects are good ones to try first.
@@ -2550,7 +2615,7 @@ Game mode can hide the desktop clock, power buttons, window borders, visualizer 
 Yes. The desktop clock, idle screen, volume popup, visualizer, now-playing card and boot intro each have a **Monitor** setting. Snap zones can have different columns per monitor. Download cards are on the main screen.
 
 **Does it send data anywhere?**
-The mod's own network requests go only to SignalRGB on your own PC. It sends nothing to the internet. Windhawk itself downloads Windows symbols from the internet.
+The mod's own network requests go only to SignalRGB on your own PC. Once a day it also asks GitHub for the newest version number, and it sends nothing about you or your PC. **Look for updates** on the UPDATES page turns that off. Windhawk itself downloads Windows symbols from the internet.
 
 **Does it change Windows files?**
 No. It changes Windows' programs only while they run, and it keeps its settings in Windhawk. Turn the mod off and restart the PC to get the normal look back. The install kit also adds a cursor scheme, listed under **Remove** below.
@@ -2561,7 +2626,7 @@ Only Windows' own parts, Windhawk's window and the task manager Argus, if you ha
 **Do I need SignalRGB or a cooler with a screen?**
 No. Only the **RGB**, **RGB FX** and **LCD** tabs need them.
 
-## 26. Back up, update and remove
+## 27. Back up, update and remove
 
 ### Back up and restore
 
@@ -2569,7 +2634,9 @@ No. Only the **RGB**, **RGB FX** and **LCD** tabs need them.
 
 ### Update
 
-The mod is not in Windhawk's catalogue, so Windhawk does not update it. Use the newer install kit.
+From version 2.24.0 the mod updates itself: see the UPDATES page chapter.
+
+Versions before 2.24.0 need the newer install kit once. The kit also brings new cursors, pictures and SignalRGB helper files, which the update in the picker leaves alone.
 
 1. Open the picker, click **HEALTH**, then **BACKUP**.
 2. Run `install.ps1` from the new kit, as in the install chapter.
@@ -2596,6 +2663,9 @@ These stay behind. Delete what you do not want.
 | SignalRGB macro | `Documents\WhirlwindFX\Macroscripts\Actions\Neon Theme Colors.js` |
 | Cooler face | `Documents\WhirlwindFX\LCDFaces\Neon Windows Styler.html` |
 | Small registry entry of the download watcher | `HKEY_CURRENT_USER\Software\Windhawk\DownloadWatcher` |
+| Copy of the source of the version before | `C:\ProgramData\Windhawk\Engine\Mods\local@neon-windows-styler-v2.previous.cpp` |
+| Notes of the updater | `HKEY_LOCAL_MACHINE\SOFTWARE\NeonWindowsStyler` in Registry Editor |
+| Folder for downloaded updates | `%LOCALAPPDATA%\Neon Windows Styler` |
 
 The install kit adds these too.
 
@@ -2606,7 +2676,13 @@ The install kit adds these too.
 | Registry key `HKEY_CURRENT_USER\Software\NeonThemeSync` | Delete it in Registry Editor. |
 | Cursor scheme **Boostd Neon** | Open the folder `Cursors\BoostdNeon` in your user folder. Double-click `cursors-backup.reg`. Then pick your old scheme in Windows' mouse settings, on the **Pointers** tab. After that you can delete the folder. |
 
-## 27. What's new
+## 28. What's new
+
+### 2.24.0
+
+* **Updates in the picker:** the grid shows your version at the bottom right. When a newer one is ready, the mod tells you what is new and installs it after one click. See the UPDATES page chapter.
+* **Go back:** one button brings back the version before, and the mod does it by itself when a new version does not start.
+* **Report a problem:** opens a page on GitHub with your version filled in.
 
 ### 2.23.0
 
@@ -2700,7 +2776,7 @@ See the **TASKBAR** tab.
 * **2.4.0:** light brightness follows the volume, and a boot intro.
 * **2.3.0:** the theme picker, the launcher wheel, game mode, the **HEALTH** page, and backup and restore.
 
-## 28. Credits
+## 29. Credits
 
 Neon Windows Styler is by BoostdSierra. The source code is published under the GNU General Public License v3.0.
 
