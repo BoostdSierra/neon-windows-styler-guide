@@ -20,7 +20,7 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 12. MUSIC: now-playing card and desktop visualizer.
 13. WINDOWS: snap zones, drag from anywhere, window borders.
 14. POWER: power buttons on the desktop.
-15. DOCK: growing taskbar icons and Start button.
+15. DOCK: growing taskbar icons, taskbar animations and Start button.
 16. TASKBAR: taskbar look, style, position and monitors, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
 17. GAME: game mode.
 18. RGB: PC lights through SignalRGB.
@@ -861,25 +861,25 @@ The desktop clock shows the weekday, the date and the time on your wallpaper.
 
 ### Use the desktop clock
 
-The clock starts locked: **Lock position** and **Back to start** are both **ON**.
+At the start the clock cannot be moved: **Drag to move** is **OFF** and **Back to start** is **ON**.
 
 To move the clock:
 
 1. On the **CLOCK** tab, set **Back to start** to **OFF**. If you moved the clock before, it jumps back to that place.
-2. Set **Lock position** to **OFF**.
+2. Set **Drag to move** to **ON**. A faint dark box shows the area to drag.
 3. Close the picker, so it does not cover the clock.
 4. If other windows cover the clock, press **Windows+D** to show the desktop.
 5. Hold the left mouse button on the clock, drag it and let go. The new place is saved.
 
-To lock the clock again:
+To keep the clock there:
 
 1. Open the picker and go to the **CLOCK** tab.
-2. Set **Lock position** to **ON**. The clock stays where it is, and clicks go through it.
+2. Set **Drag to move** to **OFF**. The clock stays where it is, and clicks go through it.
 3. Leave **Back to start** at **OFF**. Setting it to **ON** would send the clock to its starting place.
 
 To put the clock back to its starting place:
 
-1. On the **CLOCK** tab, set **Back to start** to **ON**. The clock goes to the starting place at once, also if it is locked.
+1. On the **CLOCK** tab, set **Back to start** to **ON**. The clock goes to the starting place at once, also while **Drag to move** is **OFF**.
 2. Leave it **ON** to keep the clock there.
 
 **Back to start** does not erase the place you dragged the clock to. If you set it to **OFF** again, the clock returns to that place. To replace the saved place, drag the clock somewhere else.
@@ -928,7 +928,7 @@ The idle screen's clock does not use **Weekday color**, **Space below weekday**,
 |---|---|---|---|
 | **Monitor** | The screen the desktop clock is placed on. 0 is the main screen and 1 to 4 are the display numbers Windows uses; a screen that is not connected means the main screen. | 0 to 4 | 0 |
 | **Layer** | **Desktop** keeps the clock on the desktop, behind your program windows. **On top** keeps it above your windows. | Desktop, On top | Desktop |
-| **Lock position** | **ON** stops dragging, and mouse clicks go through the clock to what is behind it. **OFF** lets you drag it, if **Back to start** is also **OFF**. | ON or OFF | ON |
+| **Drag to move** | ON lets you drag the clock with the mouse, if **Back to start** is OFF. A faint dark box shows the area to drag. OFF keeps it in place, and mouse clicks go through it. | ON or OFF | OFF |
 | **Back to start** | **ON** holds the desktop clock at its starting place and it cannot be dragged. **OFF** returns it to the place you last dragged it to, which is remembered. | ON or OFF | ON |
 
 ### Every setting: Idle clock size
@@ -942,7 +942,7 @@ The idle screen's clock does not use **Weekday color**, **Space below weekday**,
 ### If it does not work
 
 * **There is no clock on the desktop.** Set **Clock, idle screen, popups** on the **APPS** tab and **Desktop clock** on the **CLOCK** tab to **ON**.
-* **The clock cannot be dragged.** Set both **Lock position** and **Back to start** to **OFF**.
+* **The clock cannot be dragged.** Set **Drag to move** to **ON** and **Back to start** to **OFF**.
 * **The clock is hidden behind windows.** Press **Windows+D**, or set **Layer** to **On top**.
 * **The clock is on the wrong screen.** Change **Monitor**. If it is still not where you expect, set **Back to start** to **ON**.
 * **The clock is gone while you play a game.** Game mode hides it, see the **GAME** tab.
@@ -1146,10 +1146,10 @@ A small glass card on the desktop with the song, the artist and the cover. It wo
 
 To move it:
 
-1. Set **Lock position** and **Back to start** to **OFF**.
+1. Set **Drag to move** to **ON** and **Back to start** to **OFF**.
 2. Play a song, so that the card shows.
 3. Drag it with the left mouse button, anywhere but on its three buttons. It remembers the spot.
-4. Set **Lock position** to **ON**. The three buttons still work.
+4. Set **Drag to move** to **OFF**. The three buttons still work.
 
 **The song on a cooler screen:** set **Song on the cooler** to **ON**. While a song plays, the neon face shows its title and artist in place of your own text under the picture. Your text comes back when the music stops. The cover does not show there.
 
@@ -1174,7 +1174,7 @@ To turn the card off, set **Now-playing card** to **OFF**. **Now-playing card** 
 |---|---|---|---|
 | **Monitor** | Which screen it starts on. 0 is the main screen, other numbers are the numbers Windows gives your screens. A screen that is not connected means the main screen. | 0 to 4 | 0 |
 | **Layer** | **Desktop** draws it on the desktop, behind your windows. **On top** draws it in front of all windows. | Desktop, On top | Desktop |
-| **Lock position** | ON keeps it where it is; its three buttons still work. OFF lets you drag it. | ON or OFF | OFF |
+| **Drag to move** | ON lets you drag the card by any place but its three buttons, if **Back to start** is OFF. OFF keeps it in place. The buttons work either way. | ON or OFF | OFF |
 | **Back to start** | ON puts it at the bottom left of the screen, and it cannot be dragged. OFF returns it to the spot you last dragged it to, if there is one. | ON or OFF | OFF |
 
 ### Desktop visualizer
@@ -1187,7 +1187,7 @@ Moving shapes on the desktop that follow everything your PC plays, in your theme
 
 1. Open the picker, click **SETTINGS**, then the **MUSIC** tab.
 2. Set **Visualizer** to **ON**.
-3. Play any sound. The shapes appear under the desktop clock. Without the desktop clock they appear near the middle of the screen.
+3. The visualizer appears under the desktop clock. Without the desktop clock it appears near the middle of the screen. Play any sound to see it move.
 4. Click **Style** to step through the styles.
 
 #### Use it
@@ -1206,15 +1206,16 @@ The styles:
 How it behaves:
 
 * It listens to the default output device of Windows. It follows when you switch devices.
-* It fades out after 3 seconds of silence.
+* In silence it rests on the desktop. **Wave** and **Reflection** keep moving. Only game mode takes it away.
 * A full screen program on the same screen stops the drawing, unless **Layer** is **On top**. **Audio visualizer** on the **GAME** tab hides it in games.
 
 To move it:
 
-1. Set **Lock position** and **Back to start** to **OFF**.
-2. Play sound, so that it is visible.
-3. Drag it with the left mouse button. It remembers the spot. While it is faded out, clicks go through it.
-4. Set **Lock position** to **ON**, so that you cannot move it by accident.
+1. Set **Drag to move** to **ON** and **Back to start** to **OFF**. A faint dark box shows the area to drag.
+2. Drag it with the left mouse button. It remembers the spot.
+3. Set **Drag to move** to **OFF**.
+
+While **Drag to move** is **ON**, that area takes the mouse clicks meant for desktop icons under it.
 
 To turn it off, set **Visualizer** to **OFF** on the **MUSIC** tab.
 
@@ -1238,17 +1239,19 @@ To turn it off, set **Visualizer** to **OFF** on the **MUSIC** tab.
 |---|---|---|---|
 | **Monitor** | Which screen it starts on. 0 is the main screen, other numbers are the numbers Windows gives your screens. A screen that is not connected means the main screen. | 0 to 4 | 0 |
 | **Layer** | **Desktop** draws it on the desktop, behind your windows. **On top** draws it in front of all windows. | Desktop, On top | Desktop |
-| **Lock position** | ON keeps it where it is, and mouse clicks go through it to whatever is behind. OFF lets you drag it while it is visible. | ON or OFF | OFF |
+| **Drag to move** | ON lets you drag it, if **Back to start** is OFF. A faint dark box shows the area to drag, and that area takes the clicks meant for desktop icons under it. OFF keeps it in place, and mouse clicks go through it. | ON or OFF | OFF |
 | **Back to start** | ON puts it under the desktop clock, or around the clock for **Ring**, and it cannot be dragged. OFF returns it to the spot you last dragged it to, if there is one. | ON or OFF | OFF |
 
 ### If it does not work
 
 * **The card does not show.** Check that **Now-playing card** is **ON** and that a song plays. Open the Windows volume and media panel: if the song is not there either, its program does not tell Windows about it.
 * **The card shows a video or another program.** It shows what Windows takes for the current player. Pause the other one.
-* **The card cannot be dragged.** Set **Lock position** and **Back to start** to **OFF**.
+* **The card cannot be dragged.** Set **Drag to move** to **ON** and **Back to start** to **OFF**.
 * **The song does not show on the cooler.** Check **Follow the theme**, **Neon face on the screen** and **Song on the cooler**. After an update of the mod, close SignalRGB and open it once.
-* **The visualizer does not show.** Check that **Visualizer** is **ON** and that sound plays on the default output device. A program that takes the device for itself blocks the visualizer.
-* **The visualizer cannot be dragged.** Set **Lock position** and **Back to start** to **OFF**, and drag while sound plays.
+* **The visualizer does not show.** Check that **Visualizer** is **ON**.
+* **The visualizer does not move.** Check that sound plays on the default output device. A program that takes the device for itself blocks the visualizer.
+* **The visualizer cannot be dragged.** Set **Drag to move** to **ON** and **Back to start** to **OFF**.
+* **Desktop icons under the visualizer do not react.** Set its **Drag to move** to **OFF**.
 
 ## 13. WINDOWS
 
@@ -1480,9 +1483,9 @@ All changes on this tab show at once.
 * **A button shows that it failed or did not open.** Windows refused the action. Use the Start menu instead.
 
 ## 15. DOCK
-This tab makes the app icons on the taskbar grow as the mouse gets near them, like the dock on a Mac. It can also make an icon hop while the mouse rests on it, and it changes the color and size of the Start button. Use it to make the taskbar livelier and to match the Start button to your theme.
+This tab makes the app icons on the taskbar grow as the mouse gets near them, like the dock on a Mac. It can also make an icon hop while the mouse rests on it, and it changes the color and size of the Start button. It also has eight taskbar animations, which work without the dock. Use it to make the taskbar livelier and to match the Start button to your theme.
 
-![DOCK tab: dock animation, bounce and Start button settings in three columns](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-dock.jpg)
+![DOCK tab: dock animation, taskbar animations and Start button settings in three columns](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-dock.jpg)
 
 **You need:** the Windows 11 taskbar. Nothing else.
 
@@ -1509,24 +1512,47 @@ The Windows logo on the Start button takes the color and size you choose.
 2. On the **DOCK** page, click **Color** until you see the choice you want.
 3. Change **Size %** with **-** and **+**. Use **Hue shift**, **Saturation %**, **Brightness %** and **Opacity %** to fine-tune the color.
 
+### Set up the taskbar animations
+
+![The taskbar with the running light, the click ripple, the jump, the attention ring and the slide-in](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/taskbar-animations.jpg)
+All eight are off at the start. Each works on its own, also while **Dock and Start** is **OFF**.
+
+1. Open the picker and click **SETTINGS**, then **DOCK**.
+2. Under **Taskbar animations** or **Always on**, set the animations you want to **ON**.
+
+The four under **Always on** stop while you play, if **Game mode** on the **GAME** tab is **ON**. They come back after the game.
+
 ### Every setting: Dock animation
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Dock and Start** | Turns the whole tab on or off: the growing icons, the bounce and the Start button look. After you change it, click **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
+| **Dock and Start** | Turns on or off the growing icons, the bounce and the Start button look. After you change it, click **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
 | **Maximum size %** | How big the icon under the mouse gets, as a percent of its normal size. A low value such as 110 is a gentle swell, and a high value such as 200 makes it twice as big. | 105 to 220, step 5 | 130 |
 | **Effect radius** | How far from the mouse, along the taskbar, icons still grow. A low value such as 40 grows only the icon under the mouse or very near it, and a high value such as 300 makes a long wave of many icons. | 20 to 400, step 10 | 100 |
 | **Spacing %** | How far icons move apart to make room for the big ones. At 0 they stay in place and overlap, at 100 they move far enough not to overlap, and at 200 there are clear gaps between them. | 0 to 200, step 5 | 50 |
 | **Curve** | The shape of the wave. **Smooth** is a round, soft hill, **Linear** shrinks evenly with distance from the mouse, and **Snappy** is a sharp peak where mostly the icon under the mouse grows. | Smooth, Linear, Snappy | Smooth |
 | **Responsiveness** | How quickly icons follow the mouse. A low value such as 5 makes them glide and lag behind, and a high value such as 60 makes them react almost at once. | 1 to 60, step 5 | 60 |
 | **Fade (ms)** | How long, in milliseconds (1000 is one second), the effect takes to fade in when the mouse reaches the icons and to fade out when it leaves. A low value such as 0 switches it at once, and a high value such as 800 eases it in and out slowly. | 0 to 1000, step 10 | 150 |
+| **Bounce on open** | When the mouse rests still on an icon, that icon keeps hopping until you move the mouse. It does not wait for a program to open, despite the name. **OFF** keeps the icon still. | ON or OFF | ON |
+| **Delay (ms)** | How long, in milliseconds (1000 is one second), the mouse must rest before the hopping starts. A low value such as 0 starts it as soon as you stop, and a high value such as 2000 waits two seconds. Needs **Bounce on open**. | 0 to 3000, step 50 | 500 |
 
-### Every setting: Bounce
+### Every setting: Taskbar animations
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Bounce on open** | When the mouse rests still on an icon, that icon keeps hopping until you move the mouse. It does not wait for a program to open, despite the name. **OFF** keeps the icon still. | ON or OFF | ON |
-| **Delay (ms)** | How long, in milliseconds (1000 is one second), the mouse must rest before the hopping starts. A low value such as 0 starts it as soon as you stop, and a high value such as 2000 waits two seconds. Needs **Bounce on open**. | 0 to 3000, step 50 | 500 |
+| **Click ripple** | ON spreads a neon ring from the icon you click. | ON or OFF | OFF |
+| **Launch jump** | ON makes an icon hop while its program opens. It lands when the window appears. | ON or OFF | OFF |
+| **Attention shake** | ON makes an icon that wants your attention shake and glow until you open it. It needs **Show flashing on taskbar apps** in Windows Settings: Personalization, Taskbar, Taskbar behaviors. | ON or OFF | OFF |
+| **Slide-in** | ON lets the icons rise into place one after another when Explorer starts or the taskbar changes edge. | ON or OFF | OFF |
+
+### Every setting: Always on
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Running light** | ON sends a bright spot along the neon edge, from the first theme color to the second. | ON or OFF | OFF |
+| **Breathing glow** | ON makes the neon edges slowly brighter and dimmer. | ON or OFF | OFF |
+| **Dance to music** | ON makes the icons bob with the beat of whatever the PC plays. They rest in silence. | ON or OFF | OFF |
+| **Sparks** | ON lets a few small neon particles drift up from the icons. | ON or OFF | OFF |
 
 ### Every setting: Start button
 
@@ -1547,6 +1573,7 @@ The Windows logo on the Start button takes the color and size you choose.
 * **The Start button does not grow.** Turn on **Animate with dock**.
 * **The icons do not hop.** Turn on **Bounce on open**, keep the mouse completely still near the middle of an icon, and wait for the time in **Delay (ms)**. With a very small **Effect radius** you must be closer to the middle.
 * **The Start button color looks wrong.** Set **Hue shift** to 0, and **Saturation %**, **Brightness %** and **Opacity %** to 100. Turn off any other mod that recolors the Start button.
+* **Dance to music** does not move the icons. They rest in silence. Play a sound on the PC.
 
 ## 16. TASKBAR
 
@@ -1666,6 +1693,7 @@ If the menu has **End task** or **End all tasks**, the entry stands just above i
 | **Monitors** | Which monitors have a taskbar. Click it, then switch each monitor on or off. If none of the chosen monitors is connected, the main monitor keeps its taskbar. Needs **Neon taskbar**. | As in Windows, All, or monitor numbers | As in Windows |
 | **Apps beside the dock** | Lets windows beside the taskbar icons reach the edge of the screen, and hides the tray and clock only while a window covers their corner. Needs **Neon taskbar** on. OFF keeps every window clear of the whole taskbar. | ON or OFF | OFF |
 | **Taskbar clock size** | Size of the time in the taskbar clock; the date stays a little smaller. A higher number gives larger text, and Windows itself uses 12. Needs **Neon taskbar**. | 8 to 32 | 18 |
+| **Show desktop width** | Width of the Show desktop strip at the far end of the taskbar. A higher number gives a wider strip that is easier to hit, and 0 hides it. Needs **Custom size**. | 0 to 64, step 2 | 12 |
 | **Middle-click ends task** | ON ends a program when you click its taskbar button with the middle mouse button, instead of the Windows middle-click. Unsaved work is lost. Needs **End task** turned on in Windows under **System**, **For developers**. | ON or OFF | OFF |
 | **Admin in jump lists** | Adds **Run as administrator** to the menu you get when you right-click an app's taskbar button. OFF removes it. Needs a restart of Explorer. | ON or OFF | ON |
 
@@ -1686,7 +1714,7 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Custom size** | Turns on your own taskbar size and the tray icon options. OFF leaves size and tray icons as Windows has them, and every setting in **Size**, **Tray extras** and **Tray icons** does nothing, except **Tray icon size**. Needs a restart of Explorer. | ON or OFF | ON |
+| **Custom size** | Turns on your own taskbar size and the tray icon options. OFF leaves size and tray icons as Windows has them, and every setting in **Size**, **Tray extras** and **Tray icons** does nothing, except **Tray icon size** and **Hidden icon size**. **Show desktop width** needs it too. Needs a restart of Explorer. | ON or OFF | ON |
 | **Height** | Height of the taskbar. A higher number makes a taller bar and leaves less room for windows; Windows itself uses 48. Needs **Custom size**. | 24 to 120, step 2 | 48 |
 | **Icon size** | Size of the app icons on the taskbar. A higher number gives larger icons; Windows itself uses 24. Needs **Custom size**. | 16 to 64, step 2 | 24 |
 | **Button width** | Width of each app button. A higher number puts more space between the icons; Windows itself uses 44. Needs **Custom size**. | 24 to 120, step 2 | 44 |
@@ -1697,15 +1725,15 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Hide bell** | When to hide the notification bell. **Never** keeps it. **No new ones** hides it while there are no new notifications. **None and no DND** does the same, but keeps it while Do not disturb (DND) is on. **Always** hides it. Needs **Custom size**. | Never, No new ones, None and no DND, Always | Never |
+| **Tray icon size** | Size of the small tray icons, such as the arrow, Wi-Fi and volume. A higher number gives larger icons, and Windows itself uses 16. Needs **Neon taskbar**. | 8 to 48 | 24 |
+| **Hidden icon size** | Size of the icons in the popup of hidden tray icons, which the tray arrow opens. A higher number gives larger icons. At 16 the popup stays as Windows has it. | 8 to 48 | 16 |
 | **Gray battery icon** | ON shows the battery icon in the text color instead of green or yellow. Needs **Custom size**. | ON or OFF | OFF |
-| **Show desktop width** | Width of the Show desktop strip at the far end of the taskbar. A higher number gives a wider strip that is easier to hit, and 0 hides it. Needs **Custom size**. | 0 to 64, step 2 | 12 |
 
 #### Every setting: Tray icons
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Tray icon size** | Size of the small tray icons, such as the arrow, Wi-Fi and volume. A higher number gives larger icons, and Windows itself uses 16. Needs **Neon taskbar**. | 8 to 48 | 24 |
+| **Hide bell** | When to hide the notification bell. **Never** keeps it. **No new ones** hides it while there are no new notifications. **None and no DND** does the same, but keeps it while Do not disturb (DND) is on. **Always** hides it. Needs **Custom size**. | Never, No new ones, None and no DND, Always | Never |
 | **Hide volume icon** | ON hides the speaker icon in the tray. Needs **Custom size**. | ON or OFF | OFF |
 | **Hide network icon** | ON hides the Wi-Fi or network icon in the tray. Needs **Custom size**. | ON or OFF | OFF |
 | **Hide battery icon** | ON hides the battery icon in the tray. Needs **Custom size**. | ON or OFF | OFF |
@@ -1776,6 +1804,8 @@ The items are hidden on every screen.
 * **Window borders**: the neon borders around windows.
 * **Audio visualizer**: the visualizer's bars.
 * **Now-playing card**: the card with the song.
+
+**Running light**, **Breathing glow**, **Dance to music** and **Sparks** on the **DOCK** tab also stop while a game runs. They have no switch here.
 
 While a game runs, the launcher wheel does not open from its mouse button, and dragging from anywhere does not move the window you are using. See the **APPS** and **WINDOWS** tabs.
 
@@ -2464,10 +2494,10 @@ If you swapped your mouse buttons in Windows, drag from anywhere uses the right 
 
 | Do this | What happens | Changed on |
 |---|---|---|
-| Drag the desktop clock | Moves it. **Lock position** and **Back to start** must be off. | **CLOCK** tab |
-| Drag the now-playing card | Moves it. **Lock position** and **Back to start** must be off. | **MUSIC** tab |
+| Drag the desktop clock | Moves it. **Drag to move** must be on and **Back to start** off. | **CLOCK** tab |
+| Drag the now-playing card | Moves it. **Drag to move** must be on and **Back to start** off. | **MUSIC** tab |
 | Click a button of the now-playing card | Previous song, play or pause, next song. | **MUSIC** tab |
-| Drag the visualizer while sound plays | Moves it. **Lock position** and **Back to start** must be off. | **MUSIC** tab |
+| Drag the visualizer | Moves it. **Drag to move** must be on and **Back to start** off. | **MUSIC** tab |
 | Click the Recycle Bin button | Opens the Recycle Bin. | **POWER** tab |
 | Right-click the Recycle Bin button | Empties the bin after Windows asks you. | **POWER** tab |
 | Click shut down or restart | Shuts down or restarts. With **Click twice** on, click a second time after a short pause, within 3 seconds. | **POWER** tab |
@@ -2580,6 +2610,13 @@ The install kit adds these too.
 | Cursor scheme **Boostd Neon** | Open the folder `Cursors\BoostdNeon` in your user folder. Double-click `cursors-backup.reg`. Then pick your old scheme in Windows' mouse settings, on the **Pointers** tab. After that you can delete the folder. |
 
 ## 27. What's new
+
+### 2.22.0
+
+* **Taskbar animations:** eight new switches on the **DOCK** tab. All are off at first.
+* **Desktop visualizer:** it now rests on the desktop in silence. Only game mode takes it away.
+* **Drag to move** replaces **Lock position** for the desktop clock, visualizer and now-playing card. It is off at first, so turn it on to move them.
+* **Hidden icon size:** the size of the icons in the popup of hidden tray icons. See the **TASKBAR** tab.
 
 ### 2.21.0
 
