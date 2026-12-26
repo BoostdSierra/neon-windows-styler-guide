@@ -1626,7 +1626,7 @@ The styles:
 
 After you sign in or restart Explorer, the taskbar first shows where Windows has it. It moves to your position a few seconds later.
 
-At the left or right, the taskbar keeps the width of Windows, and **Height** does not change it. The clock is smaller there: the time is never larger than 11, whatever **Taskbar clock size** says.
+At the left or right, **Height** sets the width of the taskbar, from 48 up. With titles beside the icons, as in **Classic taskbar**, Windows makes it 160 wide, and **Height** sets only the size of the icons and the clock. The clock is a little smaller there, so that it fits beside the edge.
 
 #### Set it up: monitors
 
@@ -1692,8 +1692,8 @@ If the menu has **End task** or **End all tasks**, the entry stands just above i
 | **Position** | The edge of the screen the taskbar stands on. Your Windows setting is not changed. Needs **Neon taskbar**. | As in Windows, Bottom, Top, Left, Right | As in Windows |
 | **Monitors** | Which monitors have a taskbar. Click it, then switch each monitor on or off. If none of the chosen monitors is connected, the main monitor keeps its taskbar. Needs **Neon taskbar**. | As in Windows, All, or monitor numbers | As in Windows |
 | **Apps beside the dock** | Lets windows beside the taskbar icons reach the edge of the screen, and hides the tray and clock only while a window covers their corner. Needs **Neon taskbar** on. OFF keeps every window clear of the whole taskbar. | ON or OFF | OFF |
-| **Taskbar clock size** | Size of the time in the taskbar clock; the date stays a little smaller. A higher number gives larger text, and Windows itself uses 12. Needs **Neon taskbar**. | 8 to 32 | 18 |
 | **Show desktop width** | Width of the Show desktop strip at the far end of the taskbar. A higher number gives a wider strip that is easier to hit, and 0 hides it. Needs **Custom size**. | 0 to 64, step 2 | 12 |
+| **Gray battery icon** | ON shows the battery icon in the text color instead of green or yellow. Needs **Custom size**. | ON or OFF | OFF |
 | **Middle-click ends task** | ON ends a program when you click its taskbar button with the middle mouse button, instead of the Windows middle-click. Unsaved work is lost. Needs **End task** turned on in Windows under **System**, **For developers**. | ON or OFF | OFF |
 | **Admin in jump lists** | Adds **Run as administrator** to the menu you get when you right-click an app's taskbar button. OFF removes it. Needs a restart of Explorer. | ON or OFF | ON |
 
@@ -1705,8 +1705,9 @@ You choose the height of the taskbar, the size of its icons and which tray icons
 
 1. On the **TASKBAR** tab, set **Custom size** to **ON**.
 2. Click **RESTART EXPLORER TO APPLY** if it shows.
-3. Change **Height**, **Icon size** and **Button width** with **-** and **+**. The taskbar changes at once.
-4. Set the **Hide** switches to **ON** for the icons you do not want. For the bell, click **Hide bell** until it shows your choice.
+3. Change **Height** with **-** and **+**. With **Scale together** on **ON**, the app icons, the tray icons and the clock follow at once.
+4. To choose each size yourself, set **Scale together** to **OFF** and change **Icon size**, **Tray icon size** and **Taskbar clock size**.
+5. Set the **Hide** switches to **ON** for the icons you do not want. For the bell, click **Hide bell** until it shows your choice.
 
 The **Small** settings count only while Windows shows smaller taskbar buttons. You choose that in Windows under **Settings**, **Personalization**, **Taskbar**, **Taskbar behaviors**.
 
@@ -1714,20 +1715,16 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Custom size** | Turns on your own taskbar size and the tray icon options. OFF leaves size and tray icons as Windows has them, and every setting in **Size**, **Tray extras** and **Tray icons** does nothing, except **Tray icon size** and **Hidden icon size**. **Show desktop width** needs it too. Needs a restart of Explorer. | ON or OFF | ON |
-| **Height** | Height of the taskbar. A higher number makes a taller bar and leaves less room for windows; Windows itself uses 48. Needs **Custom size**. | 24 to 120, step 2 | 48 |
-| **Icon size** | Size of the app icons on the taskbar. A higher number gives larger icons; Windows itself uses 24. Needs **Custom size**. | 16 to 64, step 2 | 24 |
-| **Button width** | Width of each app button. A higher number puts more space between the icons; Windows itself uses 44. Needs **Custom size**. | 24 to 120, step 2 | 44 |
-| **Small icon size** | Size of the app icons while Windows shows smaller taskbar buttons. A higher number gives larger icons; Windows itself uses 16. Needs **Custom size**. | 8 to 48, step 2 | 16 |
-| **Small button** | Width of each app button while Windows shows smaller taskbar buttons. A higher number puts more space between the icons; Windows itself uses 32. Needs **Custom size**. | 16 to 96, step 2 | 32 |
-
-#### Every setting: Tray extras
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Tray icon size** | Size of the small tray icons, such as the arrow, Wi-Fi and volume. A higher number gives larger icons, and Windows itself uses 16. Needs **Neon taskbar**. | 8 to 48 | 24 |
+| **Custom size** | Turns on your own taskbar size and the tray icon options. OFF leaves size and tray icons as Windows has them, and every setting in **Size** and **Tray icons** does nothing, except **Scale together**, **Tray icon size**, **Taskbar clock size** and **Hidden icon size**. **Show desktop width** and **Gray battery icon** need it too. Needs a restart of Explorer. | ON or OFF | ON |
+| **Scale together** | ON makes the app icons, the tray icons and the clock grow and shrink with **Height**, in the proportions of Windows, in every taskbar style and at every edge. **Icon size**, **Tray icon size**, **Taskbar clock size** and **Small icon size** rest meanwhile. OFF lets you set each one yourself. | ON or OFF | ON |
+| **Height** | Height of the taskbar, or its width at the left and right. With **Scale together** it also sets the app icons, tray icons and clock. A higher number makes a taller bar and leaves less room for windows; Windows itself uses 48. Below 30 the clock shows no date. Needs **Custom size**. | 24 to 120, step 2 | 48 |
+| **Icon size** | Size of the app icons on the taskbar. A higher number gives larger icons; Windows itself uses 24. Works while **Scale together** is OFF. Needs **Custom size**. | 16 to 64, step 2 | 24 |
+| **Tray icon size** | Size of the small tray icons, such as the arrow, Wi-Fi and volume. A higher number gives larger icons, and Windows itself uses 16. Works while **Scale together** is OFF. Needs **Neon taskbar**. | 8 to 48 | 24 |
 | **Hidden icon size** | Size of the icons in the popup of hidden tray icons, which the tray arrow opens. A higher number gives larger icons. At 16 the popup stays as Windows has it. | 8 to 48 | 16 |
-| **Gray battery icon** | ON shows the battery icon in the text color instead of green or yellow. Needs **Custom size**. | ON or OFF | OFF |
+| **Taskbar clock size** | Size of the time in the taskbar clock; the date stays a little smaller. A higher number gives larger text, and Windows itself uses 12. Works while **Scale together** is OFF. Needs **Neon taskbar**. | 8 to 32 | 18 |
+| **Button width** | Width of each app button. A higher number puts more space between the icons; Windows itself uses 44. Needs **Custom size**. | 24 to 120, step 2 | 44 |
+| **Small icon size** | Size of the app icons while Windows shows smaller taskbar buttons. A higher number gives larger icons; Windows itself uses 16. Works while **Scale together** is OFF. Needs **Custom size**. | 8 to 48, step 2 | 16 |
+| **Small button** | Width of each app button while Windows shows smaller taskbar buttons. A higher number puts more space between the icons; Windows itself uses 32. Needs **Custom size**. | 16 to 96, step 2 | 32 |
 
 #### Every setting: Tray icons
 
@@ -2610,6 +2607,12 @@ The install kit adds these too.
 | Cursor scheme **Boostd Neon** | Open the folder `Cursors\BoostdNeon` in your user folder. Double-click `cursors-backup.reg`. Then pick your old scheme in Windows' mouse settings, on the **Pointers** tab. After that you can delete the folder. |
 
 ## 27. What's new
+
+### 2.23.0
+
+* **Scale together:** **Height** now sets the app icons, the tray icons and the clock as well, in the same proportions in every taskbar style. It is **ON** at first. To choose the sizes yourself again, set **Scale together** to **OFF** on the **TASKBAR** tab under **Size**.
+* **Taskbar at the left or right:** **Height** now sets its width, from 48 up. Before, Windows kept it at 48 and cut off larger icons.
+* **TASKBAR tab:** the clock size and the tray icon sizes now stand under **Size**, with the other sizes.
 
 ### 2.22.3
 
