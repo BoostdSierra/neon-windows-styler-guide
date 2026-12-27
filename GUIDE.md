@@ -490,11 +490,11 @@ The version you left is not announced again. You can still install it from this 
 |---|---|---|---|
 | **Look for updates** | ON makes the mod look for a newer version a minute after it starts, and then once a day. OFF makes it look only when you click **CHECK NOW**. | ON or OFF | ON |
 
-### Every setting: For testers
+### Every setting: Beta versions
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Also test versions** | ON also offers versions that are still being tested. They can have mistakes. OFF offers only finished versions. | ON or OFF | OFF |
+| **Get beta versions (may be unstable)** | ON also offers beta versions. They are still being tested and may be unstable. OFF offers only finished versions. | ON or OFF | OFF |
 
 ### What the messages mean
 
@@ -2748,8 +2748,11 @@ Windows, Windhawk and SignalRGB keep their own history, such as recently opened 
 
 ## 28. What's new
 
-### 2.26.8
+### 2.26.9
+- **Updates:** the switch **Also test versions** is now called **Get beta versions (may be unstable)**. Your choice stays.
+- **Windhawk:** the mod's own settings page in Windhawk reads its list of settings again.
 
+### 2.26.8
 - **Taskbar styles:** the tile of the active app is whole again. In Capsule, Tube, Hexagon and Shelf its right side was cut off on a larger taskbar.
 - **Taskbar styles:** the faint line beside an app with several windows is gone.
 
