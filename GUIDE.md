@@ -101,7 +101,7 @@ The installer replaces your mouse cursors with the neon set. It saves your old c
 4. If Windows says **Windows protected your PC**, click **More info**, then **Run anyway**. Windows shows this for programs that are not signed, and these are not signed yet.
 5. Windows asks for permission to run as administrator. Choose **Yes**.
 6. Wait for the line that starts with `Done.`
-7. Restart the PC.
+7. Go through the setup window that opens by itself, then restart the PC.
 
 If Windhawk is missing, Neon Setup installs Windhawk 1.7.3 itself, from Windhawk's official release. This needs internet and takes a minute or two. If Windhawk is there already, it and your other mods stay as they are. If Neon Setup cannot install Windhawk, it says so and opens windhawk.net. Install Windhawk by hand (the normal installation, not the portable one), then run Neon Setup again.
 
@@ -175,7 +175,7 @@ Open the picker with **Ctrl+Win+Alt+P**. It stays open until you click the **X**
 1. **Volume popup:** the neon popup takes the place of the Windows one. To get the Windows popup back, set **Replace Windows popup** to **OFF** on the **SOUND** tab.
 2. **Idle screen:** when you do not touch the PC for a while, a dark screen with a clock covers the main screen. A key or the mouse closes it. Change it on the **IDLE** tab.
 3. **Power buttons:** round buttons for the bin, shut down and restart stand at the bottom right of the desktop. **Click twice** is on, so one click by accident does nothing. Keep it on.
-4. **Snap zones:** hold **Shift** while you drag a window by its title bar, and three equal zones show on the main screen. Change them on the **WINDOWS** tab.
+4. **Snap zones:** hold **Shift** while you drag a window by its title bar, and three equal zones show on the main screen. Change them on the **SNAP ZONES** page, which you open from the **WINDOWS** tab.
 5. **Launcher wheel:** the **Back** side button of the mouse opens it when you hold it. Change the button on the **APPS** tab.
 
 **Good things that are off at first.** Turn them on when you want them.
@@ -239,21 +239,27 @@ If the picker does not open:
 | **X** | Closes the picker. |
 
 ### The first-start setup
-The first time the mod runs, it asks a few questions. It opens by itself a few seconds after you sign in. It waits while a fullscreen program or the boot intro is on the screen.
+The first time the mod runs, it asks a few questions. It opens by itself a few seconds after the install or after you sign in. After a new install, answer the questions first and then restart the PC. It waits while a fullscreen program or the boot intro is on the screen.
 
 ![The first-start setup: a page with switches, and the buttons BACK, SKIP and NEXT](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/setup.jpg)
 
 | Page | What you choose |
 |---|---|
 | 1 Choose a theme | One of the 25 ready themes. It shows at once. |
-| 2 The desktop | Desktop clock, 24-hour clock, visualizer, now-playing card, idle screen. |
-| 3 Taskbar and windows | Neon taskbar, dock animation, apps beside the dock, snap zones, drag from anywhere, window borders. |
-| 4 Looks and safety | The look of Start, File Explorer, Settings, Task Manager and notifications, and **Click twice** for the power buttons. |
-| 5 Lights and finish | Lights that follow the theme, and the neon face on a cooler screen. |
+| 2 The desktop | Desktop clock and its style, the weekday and its font, the date and how it is written, 24-hour clock, visualizer and its style, now-playing card, idle screen. |
+| 3 Taskbar and windows | Neon taskbar with its style and position, dock animation and its curve, apps beside the dock, classic look, window borders, snap zones, drag from anywhere and its key. The button **SET UP ZONES** opens the **SNAP ZONES** page. |
+| 4 Font and windows | The font of the names, the look of Start, File Explorer, Settings, Task Manager and notifications, and the color of the Start button. |
+| 5 Lights, popups and power | Lights that follow the theme and their look, the neon face on a cooler screen, boot intro and its style, volume popup and its position, the power buttons and their corner, and **Click twice** for them. |
 
-1. Click a row to turn it **ON** or **OFF**. Every row already shows what is set now. Nothing changes unless you click.
-2. Click **NEXT**, and **DONE** on the last page. **BACK** goes one page back. **SKIP** ends the setup and keeps what you chose so far.
-3. If **RESTART EXPLORER TO APPLY** shows on the last page, click it.
+1. Click **ON** or **OFF** beside a name to change it. Click a name at the right to choose that look; this also turns the part on. For a font, click **CHANGE**, try the fonts and click **BACK**. Every row already shows what is set now. Nothing changes unless you click.
+2. Click **NEXT**, and **DONE** on the last page. **BACK** goes one page back. **SKIP** leaves the other pages out and keeps what you chose so far.
+3. Save your open work and click **RESTART NOW**. The PC restarts at once. **LATER** closes the setup without a restart; restart the PC yourself when it suits you.
+
+The clock and the visualizer come to the front on page 2, so that you see each choice. Without music the visualizer shows sample bars there. If the picker covers them, drag it by its title.
+
+On page 5 a live picture under the picker shows what your lights do. Click a name beside **Look of the lights** and the picture and the lights change. It needs SignalRGB and **Follow the theme** on **ON**.
+
+![Page 5 of the setup with the look Rings chosen, and the live picture of the lights under it](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/setup-lights.jpg)
 
 All of these are normal settings. You can change them later on their own tabs. To run the setup again, click **HEALTH**, then **RUN SETUP**. To turn it off, set **First-start setup** to **OFF** on the **COLORS** tab.
 
@@ -313,16 +319,16 @@ The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the 
 3. Change a row.
 4. Click **BACK** to return to the grid.
 
-The settings are grouped under short titles. The **LCD** tab has a second row of page names. On the **RGB**, **RGB FX** and **LCD** tabs a live picture can show under the picker, or above it when there is no room below. Those chapters explain it.
+The settings are grouped under short titles. The **LCD** tab has a second row of page names. On the **RGB**, **RGB FX** and **LCD** tabs, and on the last page of the setup, a live picture can show under the picker, or above it when there is no room below. Those chapters explain it.
 
 ### How each kind of row works
 
 | Row | How you use it |
 |---|---|
 | Switch, shows **ON** or **OFF** | Click the row to change it. |
-| Number, with a minus and a plus | Click minus or plus to step. Or click the number, type a new one and press **Enter**. A number outside the allowed range becomes the nearest allowed one. |
+| Number, with a minus and a plus | Click minus or plus to step. Or click the number, type a new one. It takes effect one second after you stop typing. **Enter** takes it at once, and **Esc** puts the old number back. A number outside the allowed range becomes the nearest allowed one. |
 | Choice | Each click shows the next value. After the last one it starts again. |
-| List (some rows on the **LCD** tab, **Wheel apps** and **Monitors**) | Opens a page. Click what you want. **BACK** returns. The mouse wheel turns the pages. |
+| List (some rows on the **LCD** tab, **Wheel apps**, **Monitors** and the fonts) | Opens a page. Click what you want. **BACK** returns. The mouse wheel turns the pages. Each font is written in its own letters and shows at once when you click it. |
 | Text, color code or keys | Click the row and type. **Backspace** deletes. **Enter** keeps it. **Esc** cancels. |
 | Picture file | See the **LCD** tab. |
 
@@ -669,7 +675,7 @@ The mod can use one theme for the day and another one for the night.
 | **Glass color** | The color of the dark glass behind the parts of the mod. It applies to every theme. | A color such as `#0b0616` | `#0b0616` |
 | **Glass darkness** | How strongly the glass color covers what is behind it, on the taskbar, Start and the themed app windows. 0 is clear with no tint and 100 is solid. The theme picker itself always stays almost solid. | 0 to 100, step 5 | 72 |
 | **Angled corners** | **ON** gives two small and two large corners: top left and bottom right are small, the other two are large. **OFF** rounds all four corners evenly. | ON or OFF | ON |
-| **Font** | The font of the neon taskbar, and also of the picker, the launcher wheel, the download cards and the power and uptime widget. Click the value, delete the old name with **Backspace**, type the name of an installed font and press **Enter**; **Esc** cancels. Use letters, digits, spaces and hyphens only; an empty name means Bahnschrift. | The name of an installed font | `Bahnschrift` |
+| **Font** | The font of the neon taskbar, and also of the picker, the launcher wheel, the download cards and the power and uptime widget. Click the value and choose from the list. | A list of the installed fonts | `Bahnschrift` |
 
 ### Every setting: Shortcut keys
 
@@ -766,7 +772,7 @@ Makes Start and search larger or smaller, and sets how many pinned apps you see.
 #### Set it up
 
 1. Set **Custom size** to **ON**.
-2. Set **Start width** and **Start height**. Click **-** or **+**, or click the number, type it and press **Enter**. The numbers are pixels at 100% screen scaling. At 150% scaling, 1000 is 1500 dots of the screen.
+2. Set **Start width** and **Start height**. Click **-** or **+**, or click the number and type it. The numbers are pixels at 100% screen scaling. At 150% scaling, 1000 is 1500 dots of the screen.
 3. Open Start to see the result.
 
 The separate Windhawk mod **Start Menu Size** does the same job. While it is on, these settings do nothing.
@@ -798,14 +804,14 @@ A ring of your apps that opens around the mouse, to start an app or switch to it
 The wheel starts with the desktop apps pinned on your taskbar. Pinned Microsoft Store apps are not among them. To choose your own apps:
 
 1. Click the value next to **Wheel apps**.
-2. Click an app to add it. Click it again to remove it. The number is its place, counted clockwise from the top. If you remove every app, the pinned apps come back.
+2. Click an app to add it. Click it again to remove it. The number is its place, counted clockwise from the top. If you remove every app, the list stays empty and no wheel opens.
 3. Type to search. **Backspace** deletes a letter and **Esc** clears the search.
 4. Use **EARLIER**, **MORE** or the mouse wheel to turn the pages.
 5. Click **BACK** when you are done.
 
 **USE MY PINNED APPS** goes back to the pinned apps. While they are in use, the button reads **SHOWS YOUR PINNED APPS**. When the wheel is full, the list says **FULL**: remove an app first.
 
-![The list of installed apps, the chosen ones numbered, with EARLIER, MORE, BACK and USE MY PINNED APPS below](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-apps-list.jpg)
+![The list of installed apps after typing win: only the apps with these letters in their name are left](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-apps-list.jpg)
 
 #### Use it
 
@@ -977,7 +983,7 @@ The desktop clock and the idle screen's clock share one style, in your theme's c
 | **Stacked** | Large hours above large minutes, with the date at the right. | The upright line. |
 | **Neon tube** | Hollow numbers, like a neon sign. | A line under the time. |
 | **Digital** | Numbers made of glowing bars. | A line under the time. |
-| **Flip cards** | Each number on its own card. | A line under the cards. |
+| **Flip cards** | Each number on its own card. A card whose number changes flips over. | A line under the cards. |
 | **One line** | The time with the weekday and date next to it. | The upright line. |
 | **Words** | The time in English words, such as TWENTY-FOUR PAST TEN. | A line under the words. |
 
@@ -1023,7 +1029,7 @@ The idle screen's clock does not use **Weekday color**, **Space below weekday**,
 | **24-hour clock** | **ON** shows 14:00. **OFF** shows 2:00 with PM. Changes the desktop clock and the idle screen's clock. | ON or OFF | OFF |
 | **Seconds bar** | A bar under the time that fills up once a minute, on the desktop clock and the idle screen's clock. **OFF** removes the moving bar and its dot; the thin line and slanted marks stay. | ON or OFF | ON |
 | **Show weekday** | Shows or hides the weekday name, on the desktop clock and the idle screen's clock. | ON or OFF | ON |
-| **Weekday font** | The font of the weekday on both clocks. Click the box, type the name of a font installed in Windows and press **Enter**; an empty box means Bahnschrift. The pictures in this guide show the font Anurati, which is not part of the kit. | The name of an installed font | `Bahnschrift` |
+| **Weekday font** | The font of the weekday on both clocks. Click the value and choose from the list of installed fonts. The pictures in this guide show the font Anurati, which is not part of the kit. | The name of an installed font | `Bahnschrift` |
 | **Letter spacing** | Room between the letters of the weekday, on both clocks. 0 is normal spacing and a higher number spreads the letters out. | 0 to 100, step 5 | 40 |
 | **Show date** | Shows or hides the date, on the desktop clock and the idle screen's clock. | ON or OFF | ON |
 | **Date style** | How both clocks write the date, shown in the picker with today's date. The choices are short month and day (DEC 25), full month, day and year (DECEMBER 25, 2026), or numbers as month/day/year (12/25/2026). | like DEC 25, like DECEMBER 25, 2026, like 12/25/2026 | like DECEMBER 25, 2026 |
@@ -1361,7 +1367,7 @@ To turn it off, set **Visualizer** to **OFF** on the **MUSIC** tab.
 
 ## 14. WINDOWS
 
-This tab has three tools for your windows. **Snap zones** divide a screen into columns that you drop windows into. **Drag from anywhere** moves a window without aiming at its title bar. **Window borders** put a neon edge around your windows, so you see which one is in use.
+This tab has three tools for your windows. **Snap zones** divide a screen into zones that you drop windows into. **Drag from anywhere** moves a window without aiming at its title bar. **Window borders** put a neon edge around your windows, so you see which one is in use.
 
 ![The WINDOWS tab with its four groups: Snap zones, Drag from anywhere, Classic look and Window borders](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-windows.jpg)
 
@@ -1377,13 +1383,44 @@ A zone is a marked part of the screen. Drop a window into it and the window take
 
 1. Open the theme picker, click **SETTINGS**, then the **WINDOWS** tab.
 2. Set **Snap zones** to **ON**.
-3. Click the value of **Zone set 1 columns**, delete the old text with **Backspace**, type the widths, such as `1, 2, 1`, and press **Enter**. **Esc** cancels the typing.
-4. For another screen, fill in **Zone set 2 monitor** and **Zone set 2 columns**, then set 3.
-5. Drag any resizable window and hold **Shift** to see the result.
+3. Click **SET UP** beside **Zones of each screen**. The **SNAP ZONES** page opens. You can also open it in the first-start setup: page 3, button **SET UP ZONES**.
+4. At the top, click the screen you want to set up. There is one button for each connected screen, from left to right as the screens stand. Each shows its size, and the main screen says **MAIN**.
+5. Click one of the eight small pictures for a ready layout: one zone; 2, 3 or 4 equal zones; a wide middle; a wide left; a wide right; or two narrow zones and one wide zone at the right.
+6. Below the pictures you see the zones of that screen, with their size in percent and in pixels. Change them if you like:
+   * Drag a line to make a zone wider or narrower. The line catches at even parts.
+   * Click a zone to split it in two.
+   * Drag a line onto the next line to remove a zone.
+7. Click **BACK** or press **Esc** to go back.
 
-**The columns text**
+![The SNAP ZONES page: three screens, eight ready layouts, and three zones with their size](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/snap-zones.jpg)
 
-Each number is the width of one column compared to the others. The columns stand side by side, and each is as high as the screen without the taskbar.
+Every change counts at once. While you work, the real zones glow on the chosen screen, behind the picker. A screen can have up to 12 zones, and three screens can have zones of their own.
+
+#### Use it
+
+1. Start to drag a window by its title bar.
+2. Hold **Shift**. The zones of the screen under the mouse appear, and the one under the mouse is lit.
+3. Move the mouse into a zone and let go of the mouse button while you still hold **Shift**.
+4. To cover two neighbouring zones, drop on the line between them. Both light up.
+
+* **Shift let go first:** the zones disappear, and the window stays where you drop it, without snapping. Press **Shift** again during the drag to bring them back.
+* **Esc:** nothing snaps. While you drag by the title bar, Windows itself also cancels the move.
+* A maximized window that you drop into a zone leaves the maximized state and takes the zone's size.
+* Only windows that you can resize snap.
+* Windows of programs that run as administrator do not snap, with a few exceptions. See **Programs that run as administrator** in the Troubleshooting chapter.
+
+#### Every setting: Snap zones
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Snap zones** | Turns snap zones on or off. When on, hold **Shift** while you drag a window and glowing zones appear to drop it into. | ON or OFF | ON |
+| **Zones of each screen** | Opens the **SNAP ZONES** page, where you choose the zones of each screen. | SET UP | Three equal zones on the main screen |
+
+#### Exact numbers in Windhawk
+
+You do not need this part if the **SNAP ZONES** page does what you want. To type exact numbers, open the mod's **Settings** tab in Windhawk (see **The setting that is only in Windhawk**). Find **Neon snap zones**, then **Zones**. It has three entries, each with a **Monitor** and a **Columns** box. Click **Save settings** after a change.
+
+**Columns** holds one number for each zone, from left to right. Each number is the width of that zone compared to the others. The zones stand side by side, and each is as high as the screen without the taskbar.
 
 | You type | You get, from left to right |
 |---|---|
@@ -1398,37 +1435,16 @@ Each number is the width of one column compared to the others. The columns stand
 
 * Only the proportion counts: `25, 50, 25` is the same as `1, 2, 1`.
 * Separate the numbers with commas. Write decimals with a point, such as `1.5, 1`.
-* Zero is ignored. A screen can have up to 12 columns.
+* Zero is ignored. A screen can have up to 12 zones.
+* The first entry starts as monitor `0` with `1, 1, 1`. The other two start empty.
+* An empty **Columns** box ends the list, so the entries after it are not used.
 
-**Monitor numbers**
+**Monitor** says which screen the entry is for:
 
 * `0` is always the main screen.
-* `1` to `4` is the number Windows gives a screen internally. To find which is which, give a set a number and the columns `1, 1`, then drag a window with **Shift** on each screen and see which one splits in two.
-* A screen that no set names has one zone, the whole screen.
-
-#### Use it
-
-1. Start to drag a window by its title bar.
-2. Hold **Shift**. The zones of the screen under the mouse appear, and the one under the mouse is lit.
-3. Move the mouse into a zone and let go of the mouse button while you still hold **Shift**.
-4. To cover two neighbouring zones, drop on the line between them. Both light up.
-
-* **Shift let go first:** the zones disappear, and the window stays where you drop it, without snapping. Press **Shift** again during the drag to bring them back.
-* **Esc:** nothing snaps. While you drag by the title bar, Windows itself also cancels the move.
-* A maximized window that you drop into a zone leaves the maximized state and takes the zone's size.
-* Only windows that you can resize snap.
-
-#### Every setting: Snap zones
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Snap zones** | Turns snap zones on or off. When on, hold **Shift** while you drag a window and glowing zones appear to drop it into. | ON or OFF | ON |
-| **Zone set 1 monitor** | The screen that the first columns text is for. 0 is the main screen; 1 to 4 is the number Windows gives a screen internally. It can differ from the number in the Windows display settings. If two sets name the same screen, the first one wins. | 0 to 4 | 0 |
-| **Zone set 1 columns** | The zones of that screen, from left to right, as widths compared to each other: `1, 2, 1` is a quarter, a half and a quarter. An empty text ends the list, so sets 2 and 3 are then not used either. | Numbers with commas, such as `1, 2, 1` | `1, 1, 1` |
-| **Zone set 2 monitor** | The screen for the second columns text (0 is the main screen). Change it from the screen of set 1, or set 2 has no effect. | 0 to 4 | 0 |
-| **Zone set 2 columns** | The zones of the second screen, written like set 1. Leave it empty if you do not need it; set 3 is then not used either. | Numbers with commas | Empty |
-| **Zone set 3 monitor** | The screen for the third columns text (0 is the main screen). Use a screen that sets 1 and 2 do not name. | 0 to 4 | 0 |
-| **Zone set 3 columns** | The zones of the third screen, written like set 1. It only counts when sets 1 and 2 are filled in. | Numbers with commas | Empty |
+* `1` to `4` is the number Windows gives a screen internally. It can differ from the number in the Windows display settings. To find which is which, give an entry a number and the columns `1, 1`, then drag a window with **Shift** on each screen and see which one splits in two.
+* If two entries name the same screen, the first one wins.
+* A screen that no entry names has one zone, the whole screen.
 
 ### Drag from anywhere
 
@@ -1460,7 +1476,7 @@ Hold a key and drag a window from a point inside it, not only from the title bar
 * A fullscreen window without a title bar, and, with game mode on and a game running, the window you are using, even one on another screen (see the **GAME** tab).
 * A window with neither a title bar nor a resizable edge, a window that is blocked by its own open dialog, and a window that is not responding.
 * Programs in **Programs left alone**.
-* Windows of programs that run as administrator. **Argus** (a task manager) and Windhawk's own window are the exceptions: they work.
+* Windows of programs that run as administrator, with a few exceptions. See **Programs that run as administrator** in the Troubleshooting chapter.
 
 A window with a fixed size can be moved, but it does not snap. On a title bar, a window edge or a button of the window frame, Windows does its usual job.
 
@@ -1513,9 +1529,9 @@ The main switch **Classic look** is on the **COLORS** tab, and that chapter expl
 ### If it does not work
 
 * **No zones appear.** Check that **Snap zones** is **ON**. Press and hold **Shift** while you are already dragging. The window must be resizable.
-* **The columns of a second or third screen do nothing.** Change that set's monitor number; all sets start at `0`, and the first set for a screen wins. Also check that no set before it has empty columns.
-* **The zones are on the wrong screen.** Try another monitor number.
-* **A window of a program that runs as administrator does not snap or drag from anywhere.** This is expected. Only **Argus** and Windhawk's own window are exceptions. Its title bar still moves it as usual.
+* **A screen shows only one zone.** Choose a layout for it on the **SNAP ZONES** page. Only three screens can have zones.
+* **Numbers typed in Windhawk do nothing, or show on the wrong screen.** Check the **Monitor** and **Columns** rules in **Exact numbers in Windhawk**, above.
+* **A window of a program that runs as administrator does not snap or drag from anywhere.** See **Programs that run as administrator** in the Troubleshooting chapter.
 * **Drag from anywhere does nothing.** Turn off the AltDrag mod. Hold only the chosen key. Check the list of windows that are not moved, above.
 * **A window keeps following the mouse** after you let go over an administrator window. Click once.
 * **No edges during a game or in fullscreen.** That is on purpose.
@@ -1755,6 +1771,7 @@ Here "dock" means the group of taskbar icons. The room on both sides of it can b
 
 #### Use it: apps beside the dock
 
+* Windows of programs that run as administrator do not use the free space, with a few exceptions. See **Programs that run as administrator** in the Troubleshooting chapter.
 * When you move or widen such a window so that it reaches behind the icons, it is shortened to stop short of the taskbar.
 * The tray and clock show while no window covers their corner. When a window covers it, they hide. Rest the mouse in the corner to see them. With the taskbar at the top, rest it on the lower part of that corner.
 * Clicks on the empty parts of the taskbar go to whatever is behind them.
@@ -2237,7 +2254,7 @@ The tab has seven pages: **PICTURES**, **LAYOUT**, **GLOW**, **CLOCK**, **GAUGES
 
 A dim setting has nothing to change at the moment, usually because its switch is off. While **Neon face on the screen** is **OFF**, all the settings on the other six pages are dim.
 
-To change a number, click the minus or plus, or click the number, type a new one and press **Enter**. To change a text, click it, type and press **Enter**; **Esc** cancels.
+To change a number, click the minus or plus, or click the number and type a new one. To change a text, click it, type and press **Enter**; **Esc** cancels.
 
 ### PICTURES page
 
@@ -2249,7 +2266,7 @@ This page turns the face on and chooses the picture.
 
 1. Open the picker, open the **RGB** tab and set **Follow the theme** to **ON**.
 2. Open the **LCD** tab. On the **PICTURES** page, set **Neon face on the screen** to **ON**.
-3. Wait for **THE NEON FACE IS ON** at the bottom of the tab. If SignalRGB has just started, this can take up to a minute and a half. If the line says **RESTART SIGNALRGB ONCE**, close SignalRGB completely and start it again.
+3. Wait for **THE NEON FACE IS ON** at the bottom of the tab. If SignalRGB has just started, the line counts down from 90 seconds. Leave SignalRGB open: each restart begins the count again. If the line says **RESTART SIGNALRGB ONCE**, close SignalRGB completely and start it again.
 
 In SignalRGB the face is called **Neon Windows Styler**. The settings of the **LAYOUT**, **GLOW**, **CLOCK**, **GAUGES**, **BOTTOM PANEL** and **ALERTS** pages can be changed there too, and the picker and SignalRGB stay the same. The picture is chosen only in the picker.
 
@@ -2504,8 +2521,9 @@ The line at the bottom of the tab says what is going on.
 * **THE NEON FACE IS ON.** All is well.
 * **TURN ON THE NEON FACE TO USE THESE.** Set **Neon face on the screen** to **ON** on the **PICTURES** page.
 * **TURN ON FOLLOW THE THEME ON THE RGB TAB.** Set **Follow the theme** to **ON** there.
-* **SIGNALRGB IS NOT RUNNING.** Start SignalRGB and wait about half a minute.
-* **WAITING FOR SIGNALRGB.** SignalRGB has just started. Wait; this takes up to a minute and a half.
+* **SIGNALRGB IS NOT RUNNING.** Start SignalRGB.
+* **SIGNALRGB IS STARTING, LEAVE IT OPEN.** SignalRGB has just started. The number is the seconds left. A restart of SignalRGB begins the wait again.
+* **WAITING FOR SIGNALRGB.** The face shows in a few seconds.
 * **SIGNALRGB NOT REACHED.** The mod could not talk to SignalRGB or change the screen. It tries again by itself; if the line stays, close SignalRGB completely and start it again.
 * **RESTART SIGNALRGB ONCE.** SignalRGB finds a new face only when it starts. Close it completely and start it again.
 * **NO COOLER SCREEN FOUND.** SignalRGB reports no usable screen. Check that SignalRGB shows your cooler's screen and that the screen is turned on there.
@@ -2620,7 +2638,7 @@ If you swapped your mouse buttons in Windows, drag from anywhere uses the right 
 | Drag the top of the picker | Moves it. It opens there next time. |
 | Click the **X** in the corner | Closes it. |
 | Press **Esc** | Goes one page back. While you type, it cancels the typing. |
-| Click a number, type, press **Enter** | Sets that number. |
+| Click a number and type | Sets that number after a short pause, or at once with **Enter**. |
 | Type in the list of wheel apps | Searches. **Backspace** deletes a letter. **Esc** clears the search. |
 | Type on the **SEARCH** page | Finds settings. **Enter** opens the first one. **Esc** empties the text. |
 | Turn the mouse wheel in a long list or in the search results | Goes to the next or previous page. |
@@ -2644,6 +2662,24 @@ Problems with one feature are at the end of that tab's chapter. Start with the *
 | The lights or the cooler screen do not follow. | SignalRGB is not running, or has not loaded the mod's files yet. | Start SignalRGB, or close and open it once. |
 | SignalRGB restarts by itself every few hours. | The install kit adds a script that restarts it every 3 hours and when it stops answering. | This is expected. To stop it, delete the task **Neon Theme RGB sync** in Windows Task Scheduler and restart the PC. The script also rebuilds blank cooler faces, so that stops too. |
 
+### Programs that run as administrator
+
+Windows does not let the mod touch the windows of a program that was started as administrator. So snap zones, **Drag from anywhere** and the free space beside the taskbar icons (**Apps beside the dock**) ignore these windows. The title bar still moves them as usual.
+
+They do work in **Argus** (a task manager) and in Windhawk's own window.
+
+To add another program:
+
+1. Open **Windhawk** and open this mod with **Details**.
+2. Click the **Advanced** tab.
+3. In **Custom process inclusion list**, add the file name of the program, such as `program.exe`.
+4. Save, then close the program and start it again.
+
+Or start the program without administrator rights. A few programs, such as the Claude app, do not let Windhawk in. For them this is the only way.
+
+* The mod is then also loaded inside that program. If the program misbehaves, take its name off the list.
+* Do not add games that have anti-cheat protection.
+
 ## 26. Questions and answers
 
 **Does it slow the PC down?**
@@ -2653,7 +2689,7 @@ The mod does some work all the time, such as drawing the desktop parts you turn 
 Game mode can hide the desktop clock, power buttons, window borders, visualizer and now-playing card. See the **GAME** tab. Download cards hide over fullscreen games and videos. The mouse button of the launcher wheel keeps its own job in fullscreen, but the wheel's hotkey still opens the wheel. Drag from anywhere leaves a window that fills the screen alone. The mod's code is not loaded into games.
 
 **Does it work with several monitors?**
-Yes. The desktop clock, idle screen, volume popup, visualizer, now-playing card and boot intro each have a **Monitor** setting. Snap zones can have different columns per monitor. Download cards are on the main screen.
+Yes. The desktop clock, idle screen, volume popup, visualizer, now-playing card and boot intro each have a **Monitor** setting. Snap zones can be different on each of up to three screens. Download cards are on the main screen.
 
 **Does it send data anywhere?**
 The mod's own network requests go only to SignalRGB on your own PC. Once a day it also asks GitHub for the newest version number, and it sends nothing about you or your PC. **Look for updates** on the UPDATES page turns that off. Windhawk itself downloads Windows symbols from the internet.
@@ -2662,7 +2698,7 @@ The mod's own network requests go only to SignalRGB on your own PC. Once a day i
 No. It changes Windows' programs only while they run, and it keeps its settings in Windhawk. Turn the mod off and restart the PC to get the normal look back. The install kit also adds a cursor scheme, listed under **Remove** below.
 
 **Which other programs does it change?**
-Only Windows' own parts, Windhawk's window and the task manager Argus, if you have it. It can also control SignalRGB, when you turn that on.
+Only Windows' own parts, Windhawk's window, the task manager Argus, if you have it, and any program that you add yourself (see **Programs that run as administrator**). It can also control SignalRGB, when you turn that on.
 
 **Do I need SignalRGB or a cooler with a screen?**
 No. Only the **RGB**, **RGB FX** and **LCD** tabs need them.
@@ -2710,6 +2746,19 @@ Do not install again before the restart.
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
 ## 28. What's new
+
+### 2.26.0
+
+* **First-start setup:** choose the styles, positions and fonts right there, and see the clock and the visualizer change. At the end it offers to restart the PC. See the theme picker chapter.
+* **Flip cards** really flip when the time changes.
+* **Font lists:** **Font** and **Weekday font** open a list of your installed fonts.
+* **Wheel apps** can be emptied; the pinned apps no longer come back by themselves.
+* The **LCD** tab counts down while SignalRGB starts.
+* **Snap zones** have their own page: pick a ready layout for each screen, or drag, split and remove zones. See the **WINDOWS** tab.
+* **Administrator windows:** snap zones, drag from anywhere and the space beside the dock can now work in programs that run as administrator. You add such a program yourself. See Troubleshooting.
+* A number that you type takes effect one second after you stop typing.
+* The cooler screen no longer stays black after SignalRGB starts.
+* The icons and the clock in the tray have the two theme colors. Icons that a program draws itself keep their own colors.
 
 ### 2.25.1
 
