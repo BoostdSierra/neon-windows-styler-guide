@@ -251,7 +251,7 @@ The first time the mod runs, it asks a few questions. It opens by itself a few s
 | 4 Font and windows | The font of the names, the look of Start, File Explorer, Settings, Task Manager and notifications, and the color of the Start button. |
 | 5 Lights, popups and power | Lights that follow the theme and their look, the neon face on a cooler screen, boot intro and its style, volume popup and its position, the power buttons and their corner, and **Click twice** for them. |
 
-1. Click **ON** or **OFF** beside a name to change it. Click a name at the right to choose that look; this also turns the part on. For a font, click **CHANGE**, try the fonts and click **BACK**. Every row already shows what is set now. Nothing changes unless you click.
+1. Click **ON** or **OFF** beside a name to change it. Click a name at the right to choose that look; this also turns the part on. For a font or a style, click **CHANGE**: it opens the list of fonts, where you try them and click **BACK**, or a picture of each style, where one click chooses. Every row already shows what is set now. Nothing changes unless you click.
 2. Click **NEXT**, and **DONE** on the last page. **BACK** goes one page back. **SKIP** leaves the other pages out and keeps what you chose so far.
 3. Save your open work and click **RESTART NOW**. The PC restarts at once. **LATER** closes the setup without a restart; restart the PC yourself when it suits you.
 
@@ -417,6 +417,7 @@ Each row is one part of the mod.
 | **Themes by time** | **COLORS** tab, **Change by time** |
 | **Drag from anywhere** | **WINDOWS** tab, **Drag from anywhere** |
 | **Apps beside the dock** | **TASKBAR** tab, **Apps beside the dock** |
+| **Wallpaper** | **COLORS** tab, **Mod wallpaper** |
 | **Snap zones** | **WINDOWS** tab, **Snap zones** |
 | **Window borders** | **WINDOWS** tab, **Window borders** |
 | **Power and uptime** | **POWER** tab, **Power buttons** |
@@ -711,6 +712,27 @@ The mod can use one theme for the day and another one for the night.
 * **Custom color 1 and Custom color 2 are dim.** Choose the **Custom** theme first.
 * **A color you typed does not show.** It must be six characters from `0` to `9` and `a` to `f`. Otherwise the start color of that row is used.
 
+### Wallpaper
+
+The mod can show a picture on each screen, between the Windows background and the desktop icons. Your Windows wallpaper setting stays as it is. When you turn **Mod wallpaper** off, your Windows background shows again.
+
+1. On the **COLORS** tab, click **SET UP** beside **Pictures**.
+2. Click the screen at the top. The main screen is open at first.
+3. Click **WINDOWS BACKGROUND**, **THEME PICTURE** or one of your own pictures. It shows at once.
+
+* **OPEN FOLDER** opens `Pictures\Neon Windows Styler\Wallpapers`. Put your PNG, JPG, JPEG, BMP or WebP pictures there.
+* The theme pictures are in its folder `Themes`. That folder belongs to the mod, and the uninstaller deletes it: put your own pictures beside it, not in it. Each has the name of its theme, such as `neon.png` or `nightVision.jpg`.
+* To give a theme your own picture, choose that theme, open this page, click your picture and then **USE FOR** at the bottom right. Every screen on **THEME PICTURE** then shows it with that theme. **RESET** at the same place brings the mod's picture back. Your file is not changed.
+* **THEME PICTURE** changes with the theme. The **Custom** theme and a theme without a picture show the Windows background, unless you gave them your own.
+* A picture fills the screen. What does not fit is cut off at the sides or at the top and bottom.
+
+### Every setting: Wallpaper
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Mod wallpaper** | ON shows the chosen pictures. OFF shows your Windows background. A click on a picture on the page also turns it on. | ON or OFF | OFF |
+| **Pictures** | Opens the page where you choose the picture of each screen. | SET UP | The theme's picture on every screen |
+
 ## 9. APPS
 
 This tab chooses which parts of Windows get the neon look. It also holds four other things: your own Start menu size, the launcher wheel, the download watcher and the main switch for the desktop parts. Each has its own section below.
@@ -969,7 +991,7 @@ The desktop clock and the idle screen's clock share one style, in your theme's c
 ![The eight clock styles besides Neon: Analog, Rings, Stacked, Neon tube, Digital, Flip cards, One line and Words](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/clock-styles.jpg)
 
 1. On the **CLOCK** tab, find **Clock style** under **Desktop and idle clock**.
-2. Click it until you see the style you want.
+2. Click it. A page shows a picture of each style, drawn with your theme, your clock options and the time now. Click the one you want. **BACK** keeps the old one.
 
 | Style | What it looks like | Its seconds |
 |---|---|---|
@@ -1114,7 +1136,7 @@ The boot intro fills one screen with your title and a smaller line under it, the
 
 1. Open the theme picker and go to the **IDLE** tab.
 2. Set **Boot intro** to **ON**.
-3. Change **Title**, **Subtitle** and **Style** as you like.
+3. Change **Title** and **Subtitle** as you like. Click **Style** and pick one of the pictures.
 4. Click **PLAY INTRO** at the bottom of the tab to see the result.
 
 #### Use it
@@ -1298,7 +1320,7 @@ Moving shapes on the desktop that follow everything your PC plays, in your theme
 1. Open the picker, click **SETTINGS**, then the **MUSIC** tab.
 2. Set **Visualizer** to **ON**.
 3. The visualizer appears under the desktop clock. Without the desktop clock it appears near the middle of the screen. Play any sound to see it move.
-4. Click **Style** to step through the styles.
+4. Click **Style** and pick one of the pictures.
 
 #### Use it
 
@@ -1718,7 +1740,7 @@ The taskbar gets floating glass buttons and neon edges.
 #### Set it up: taskbar style
 
 1. Turn on the neon look first (see above).
-2. On the **TASKBAR** tab, click **Taskbar style** until it shows the style you want. It changes at once.
+2. On the **TASKBAR** tab, click **Taskbar style** and pick one of the sketches. The taskbar changes at once.
 
 The styles:
 
@@ -2747,6 +2769,18 @@ Do not install again before the restart.
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
 ## 28. What's new
+
+### 2.26.12
+* **Wallpaper:** the **WINDOWS BACKGROUND** tile shows your real background instead of an empty page.
+* **First-start setup:** a part that you only looked at stays off, also when you close the picker with the X.
+
+### 2.26.11
+* **Styles:** a click on the clock style, the boot intro style, the visualizer style or the taskbar style opens a page with a picture of each one, in your theme's colors. One click chooses it.
+* **Wallpaper:** you can give each theme your own picture, with **USE FOR** on the wallpaper page.
+* **Wallpaper:** the page shows your real Windows background, and the screens are in order.
+
+### 2.26.10
+* **Wallpaper:** each screen can show one of your own pictures or the picture of the theme. The switch is on the **COLORS** tab, under **Wallpaper**. Your Windows background is not changed, and it shows while a theme has no picture yet.
 
 ### 2.26.9
 - **Updates:** the switch **Also test versions** is now called **Get beta versions (may be unstable)**. Your choice stays.
