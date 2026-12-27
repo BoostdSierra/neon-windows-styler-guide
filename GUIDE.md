@@ -311,7 +311,7 @@ The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the 
 
 ![The Custom colors page: a color wheel, a brightness bar, the first and second color, APPLY and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/color-wheel.jpg)
 
-**BACK** or **Esc** leaves without saving. To type exact color codes instead, see the **COLORS** tab.
+**BACK** or **Esc** leaves without saving. You can also type a color code for the chosen color; it counts at its sixth character.
 
 ### The settings tabs
 1. Click **SETTINGS**.
@@ -328,9 +328,12 @@ The settings are grouped under short titles. The **LCD** tab has a second row of
 | Switch, shows **ON** or **OFF** | Click the row to change it. |
 | Number, with a minus and a plus | Click minus or plus to step. Or click the number, type a new one. It takes effect one second after you stop typing. **Enter** takes it at once, and **Esc** puts the old number back. A number outside the allowed range becomes the nearest allowed one. |
 | Choice | Each click shows the next value. After the last one it starts again. |
-| List (some rows on the **LCD** tab, **Wheel apps**, **Monitors** and the fonts) | Opens a page. Click what you want. **BACK** returns. The mouse wheel turns the pages. Each font is written in its own letters and shows at once when you click it. |
-| Text, color code or keys | Click the row and type. **Backspace** deletes. **Enter** keeps it. **Esc** cancels. |
+| List (some rows on the **LCD** tab, **Wheel apps**, **Monitors**, **Sound devices**, the program lists and the fonts) | Opens a page. Click what you want; rows with **ON** or **OFF** switch one by one. **BACK** returns. The mouse wheel turns the pages. Each font is written in its own letters and shows at once when you click it. |
+| Color | Opens the color wheel. Choose a color or type its code, then click **APPLY**. **BACK** or **Esc** leaves it as it was. |
+| Text or keys | Click the row and type. **Backspace** deletes. **Enter** keeps it. **Esc** cancels. |
 | Picture file | See the **LCD** tab. |
+| Sound file | Opens a page of sounds. Click one to choose it and hear it. The X at the right of the row takes it away. |
+| Dim row | It can't do anything now. Often it says which switch it needs. |
 
 * Pasting does not work in the picker. Type the text.
 * If you click somewhere else in the picker while typing, the text is kept. If you close the picker while typing, it is not.
@@ -563,22 +566,15 @@ The themes, in order, each with its first and second color:
 
 ### Set up your own two colors
 
-The **Custom** theme uses two colors that you choose. The **Custom** tile on the first screen opens a color wheel, see the theme picker chapter. You can also type the colors:
+The **Custom** theme uses two colors that you choose. The **Custom** tile on the first screen opens a color wheel, see the theme picker chapter. While **Theme** is **Custom**, the rows **Custom color 1** and **Custom color 2** on the **COLORS** tab open the same wheel.
 
-1. On the **COLORS** tab, click **Theme** until it shows **Custom**.
-2. Click the value of **Custom color 1**. Delete the old text with **Backspace** and type the new color.
-3. Press **Enter**. **Esc** cancels.
-4. Do the same for **Custom color 2**.
-
-How to write a color:
+How to type a color on the wheel:
 
 * A color is written as six characters after a `#`, for example `#b026ff`. This is called a hex code. Many websites and drawing programs show it for any color.
 * The first two characters are the amount of red, the next two green, the last two blue. Each pair goes from `00` (none) to `ff` (full). `#ff0000` is red and `#ffffff` is white.
-* Use the digits `0` to `9` and the letters `a` to `f`. The `#` can be left out. Short forms such as `#fff` do not work.
+* Use the digits `0` to `9` and the letters `a` to `f`. You can leave out the `#`. The wheel shows the color at the sixth character. Then click **APPLY** or press **Enter**.
 * Type the code. Pasting does not work.
-* **Text color** and **Glass color** are typed the same way.
-
-If you chose your colors with the wheel and then type one of the two rows, check the other row too. It goes back to the value it had before you used the wheel.
+* **Text color** and **Glass color** open a wheel of their own.
 
 ### Set up the glass and corners
 
@@ -669,10 +665,10 @@ The mod can use one theme for the day and another one for the night.
 |---|---|---|---|
 | **Theme** | Picks the two neon colors that every part of the mod uses. Each click on this row takes the next theme in the order of the theme list above. **Custom** uses your two colors and every other choice is a ready-made pair. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (pink and blue), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold) | Custom |
 | **Classic look** | ON gives Windows the shine and shapes of Windows 7 in the colors of your theme. OFF keeps the normal look of the mod. It needs **RESTART EXPLORER TO APPLY** while **Right-click menus** is on. | ON or OFF | OFF |
-| **Custom color 1** | The first neon color of the **Custom** theme, for example the start of each neon edge. It is dim and takes no clicks while another theme is chosen. | A color such as `#b026ff` | `#b026ff` |
-| **Custom color 2** | The second neon color of the **Custom** theme, for example the end of each neon edge. It is dim and takes no clicks while another theme is chosen. | A color such as `#2f8bff` | `#2f8bff` |
-| **Text color** | The color of the mod's text. It applies to every theme, so pick a light color that reads well on your glass color. | A color such as `#f4f2ff` | `#f4f2ff` |
-| **Glass color** | The color of the dark glass behind the parts of the mod. It applies to every theme. | A color such as `#0b0616` | `#0b0616` |
+| **Custom color 1** | The first neon color of the **Custom** theme, for example the start of each neon edge. A click opens the color wheel for both colors. It is dim and takes no clicks while another theme is chosen. | A color such as `#b026ff` | `#b026ff` |
+| **Custom color 2** | The second neon color of the **Custom** theme, for example the end of each neon edge. A click opens the color wheel for both colors. It is dim and takes no clicks while another theme is chosen. | A color such as `#2f8bff` | `#2f8bff` |
+| **Text color** | The color of the mod's text. Click it to choose it on the color wheel, or type its code there. It applies to every theme, so pick a light color that reads well on your glass color. | A color such as `#f4f2ff` | `#f4f2ff` |
+| **Glass color** | The color of the dark glass behind the parts of the mod. Click it to choose it on the color wheel, or type its code there. It applies to every theme. | A color such as `#0b0616` | `#0b0616` |
 | **Glass darkness** | How strongly the glass color covers what is behind it, on the taskbar, Start and the themed app windows. 0 is clear with no tint and 100 is solid. The theme picker itself always stays almost solid. | 0 to 100, step 5 | 72 |
 | **Angled corners** | **ON** gives two small and two large corners: top left and bottom right are small, the other two are large. **OFF** rounds all four corners evenly. | ON or OFF | ON |
 | **Font** | The font of the neon taskbar, and also of the picker, the launcher wheel, the download cards and the power and uptime widget. Click the value and choose from the list. | A list of the installed fonts | `Bahnschrift` |
@@ -1139,8 +1135,10 @@ The boot intro fills one screen with your title and a smaller line under it, the
 | **Style** | The animation behind the words. Ignition: a two-color line opens across under the title. Scanline: a beam moves down the screen and leaves a grid. Pulse: rings spread from the middle. | Ignition, Scanline, Pulse | Ignition |
 | **Seconds** | How long the intro stays before it fades out. A low number is a quick flash, a high number holds the title longer. | 2 to 20 | 5 |
 | **Sound** | ON plays a sound when the intro starts; the sound stops when the intro ends or is skipped. Windows may play its own sign-in sound as well. | ON or OFF | OFF |
-| **Sound file** | Full path of a .wav file for the intro, for use with **Sound** ON. Type it without quotes, as pasting does not work. Empty plays the Windows sign-in sound, and a wrong path plays nothing. | A file path | Empty |
+| **Sound file** | The .wav file that plays with the intro, for use with **Sound** ON. Click it to open the sounds; a click on one chooses it and plays it. **ADD A SOUND FILE** copies a file of yours into the folder `Music\Neon Windows Styler`. The page shows every .wav file in that folder. The X at the row's right goes back to the Windows sign-in sound. **Not found** means that the file was moved or deleted, and then nothing plays. | A .wav file | Windows sign-in sound |
 | **Monitor** | Which screen shows the intro. 0 is the main screen, another number is the Windows display with that number, and a number that is not connected uses the main screen. | 0 to 4 | 0 |
+
+The mod brings eight sounds: Neon Arcade, Drop, Glass, Ignition, Pulse, Rise, Scan and Welcome. It makes them when you first open the page of sounds. A sound that you delete from the folder stays away. Delete the whole folder to get all eight back.
 
 ### If it does not work
 
@@ -1201,8 +1199,8 @@ One shortcut makes the next sound device the one Windows uses, and a popup names
 #### Set it up
 
 1. Open the picker, click **SETTINGS**, then the **APPS** tab. Set **Clock, idle screen, popups** to **ON**. **Volume popup** can be on or off.
-2. Open the **SOUND** tab. Click **Sound devices**, delete all its text with **Backspace** and press **Enter**. Then press **Ctrl+Alt+S** a few times. The popup shows the name of each device.
-3. To use only some devices, click **Sound devices**, type part of each name as the popup showed it, with commas between them, and press **Enter**.
+2. Open the **SOUND** tab. Click **Sound devices**, then **All devices**, then **BACK**. Then press **Ctrl+Alt+S** a few times. The popup shows the name of each device.
+3. To use only some devices, click **Sound devices** and turn **ON** the ones you want.
 4. **Switch keys** starts as `S`, which means **Ctrl+Alt+S**. To change it, click it, delete the old text, type the new keys and press **Enter**.
 
 #### Use it
@@ -1214,7 +1212,7 @@ One shortcut makes the next sound device the one Windows uses, and a popup names
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Sound devices** | The sound devices the shortcut goes through, in the order written. Type names or parts of names with commas between them. The name is that of the sound hardware, as the popup shows it, not always the word Windows shows first, such as Speakers. When two outputs share the same hardware, the popup shows the full name, such as Speakers (USB Audio), and you can type that name to use only one of them. Empty means every connected output device. | Text | Empty |
+| **Sound devices** | The sound devices the shortcut goes through, in the order you turned them on. Click it and turn devices on or off in the list. The names are those of the sound hardware, as the popup shows them. A device that is on but not connected stays in the list and is skipped. **All devices** means every connected output device. | Any of your devices | All devices |
 | **Switch keys** | The shortcut that switches to the next device. One letter or digit means Ctrl+Alt and that key; you can also type keys such as Ctrl+F9. Empty turns switching off. | A letter such as `S`, or keys | `S` |
 
 ### If it does not work
@@ -1486,7 +1484,7 @@ A window with a fixed size can be moved, but it does not snap. On a title bar, a
 |---|---|---|---|
 | **Drag from anywhere** | Lets you move a window by holding a key and dragging from a point inside it. It waits while the separate AltDrag mod is on. | ON or OFF | OFF |
 | **Key to hold** | The key to hold, on its own. **Shift**: snap zones show during the whole drag. **Alt**, **Ctrl** or **Win**: start the drag with that key, then add **Shift** if you want the zones. | Shift, Alt, Ctrl, Win | Shift |
-| **Programs left alone** | Programs whose windows are not dragged this way, as file names separated by commas, such as `photoshop.exe, blender`. Capitals and the `.exe` ending do not matter. Snap zones still work for them. | Program names | Empty |
+| **Programs left alone** | Programs whose windows are not dragged this way. Click it to open your apps, with the chosen and the open programs first. Type to search, and click a program to turn it on or off. **FIND IN FILE EXPLORER** adds a program that is not in the list. Snap zones still work for them. It needs **Drag from anywhere**. | Any programs | None |
 
 ### Window borders
 
@@ -1582,7 +1580,7 @@ All changes on this tab show at once.
 | **Power buttons** | The master switch for this tab. ON puts the three round buttons on the desktop. OFF removes them. | ON or OFF | ON |
 | **Show uptime** | Shows a line under the buttons with the time since Windows started, such as Up 5h 33m, with days added after 24 hours. OFF leaves only the buttons. | ON or OFF | ON |
 | **Click twice** | ON: shut down and restart need a second click on the same button within 3 seconds, so one stray click does nothing. OFF: one click shuts down or restarts at once. It does not change the Recycle Bin button. | ON or OFF | ON |
-| **Confirm color** | The color of a button, and its label, while it waits for the second click, and of the message when an action fails. Click the value, delete the old text with **Backspace**, and type red, green, blue numbers from 0 to 255, such as 255,90,110, or a code such as #ff5a6e. Text that is neither gives the start color. | Red, green, blue as in `255,90,110` | `255,90,110` |
+| **Confirm color** | The color of a button, and its label, while it waits for the second click, and of the message when an action fails. Click it to choose it on the color wheel, or type its code there. | Any color | `#ff5a6e` |
 | **Size %** | Size of the buttons and their text. 100 is the normal size, lower is smaller, higher is bigger. | 50 to 300, step 10 | 100 |
 | **Opacity %** | How solid the buttons and text are. 100 is fully solid. Lower numbers let the wallpaper show through. | 10 to 100, step 5 | 100 |
 
@@ -1898,8 +1896,8 @@ Game mode works by itself once it is on.
 
 The mod looks at the window you are using, twice a second. It counts as a game when the window is visible, is not minimized and is not the desktop, and one of these is true:
 
-* Its program is in **Always a game (a.exe, b)**. It may be in a window.
-* It covers a whole screen, has no title bar, and its program is in neither the built-in list nor **Never a game (a.exe, b)**. A title bar is the strip at the top with the window's name and close button. A maximized window with a title bar does not count.
+* Its program is in **Always a game**. It may be in a window.
+* It covers a whole screen, has no title bar, and its program is in neither the built-in list nor **Never a game**. A title bar is the strip at the top with the window's name and close button. A maximized window with a title bar does not count.
 
 The mod does not check whether the program really is a game. Any other program that fills the screen without a title bar counts too.
 
@@ -1907,7 +1905,7 @@ Once a game is found, the items stay hidden while its window stays open and stil
 
 ### Programs that are never a game by default
 
-A program on this list counts only if you add it to **Always a game (a.exe, b)**.
+A program on this list counts only if you add it to **Always a game**.
 
 * Web browsers: `chrome.exe`, `msedge.exe`, `firefox.exe`, `opera.exe`, `brave.exe`, `vivaldi.exe`
 * Video and music players: `vlc.exe`, `mpv.exe`, `mpc-hc64.exe`, `mpc-hc.exe`, `mpc-be64.exe`, `wmplayer.exe`, `microsoft.media.player.exe`, `video.ui.exe`, `potplayermini64.exe`, `spotify.exe`
@@ -1938,8 +1936,10 @@ All changes on this tab show at once.
 | **Game mode** | The master switch for this tab. ON watches for games and hides the items chosen under Hide in games. OFF stops watching and brings back anything it had hidden. | ON or OFF | ON |
 | **Seconds before hiding** | How long a game must stay in front before the items hide. 0 hides them almost at once. A higher number ignores programs that are fullscreen only for a moment. | 0 to 60 | 2 |
 | **Seconds before showing** | How long after the game is closed, minimized or no longer fullscreen before the items come back. 0 brings them back almost at once. A higher number stops them flashing while a game changes screens. | 0 to 60 | 2 |
-| **Always a game (a.exe, b)** | Programs that count as a game even in a window. Type file names separated by commas or semicolons, such as game.exe. Capitals do not matter. .exe is added if you leave it out, but a name that ends in .scr stays as it is. A name here wins over every never list. The program must be the window you are using to start game mode. | Program names with commas | Empty |
-| **Never a game (a.exe, b)** | Programs that never count as a game, even in fullscreen. Type file names in the same way. They are added to the built-in list shown in this chapter. | Program names with commas | Empty |
+| **Always a game** | Programs that count as a game even in a window. Click it to open your apps, with the chosen and the open programs first. Type to search, and click a program to turn it on or off. **FIND IN FILE EXPLORER** adds a program that is not in the list. A program here wins over every never list. The program must be the window you are using to start game mode. It needs **Game mode**. | Any programs | None |
+| **Never a game** | Programs that never count as a game, even in fullscreen. You choose them in the same way. They are added to the built-in list shown in this chapter. It needs **Game mode**. | Any programs | None |
+
+A program found with **FIND IN FILE EXPLORER** gets a shortcut in the folder `Documents\Neon Windows Styler`, and so stays in all three program lists. Delete the shortcut to take it off again. You can also put shortcuts of your own there. Windows apps such as Calculator share one program, `applicationframehost.exe`. It is in the list while one of them is open.
 
 ### Every setting: Hide in games
 
@@ -1953,8 +1953,8 @@ All changes on this tab show at once.
 
 ### If it does not work
 
-* **A game is not found.** Add its program name, such as `game.exe`, to **Always a game (a.exe, b)**. You can see the name on the **Details** page of Task Manager. Then click into the game.
-* **A program is taken for a game.** Add its name to **Never a game (a.exe, b)**, and check that it is not in **Always a game (a.exe, b)**.
+* **A game is not found.** Add its program name, such as `game.exe`, to **Always a game**. You can see the name on the **Details** page of Task Manager. Then click into the game.
+* **A program is taken for a game.** Add its name to **Never a game**, and check that it is not in **Always a game**.
 * **The items stay hidden after you switch away.** The game is still open and fullscreen, for example on another screen. Minimize or close it.
 * **The visualizer still disappears with its switch off.** Unless it is set to stay on top, it also stops drawing when a fullscreen program covers its screen. See the **MUSIC** tab.
 * **The items do not hide.** Check that **Game mode** and the switch for that item are **ON**.
@@ -2074,10 +2074,10 @@ The **Neon Theme** effect, the macro action and the macro stay in SignalRGB. The
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Third color on** | ON mixes a third color of your own with the two theme colors. OFF uses only the two theme colors. | ON or OFF | OFF |
-| **Third color** | The third color, written as a code such as `#ff2fa0` (# and six digits or letters A to F). Click it, type the new code and press **Enter**; a wrong code shows as black. It is used when **Third color on** is ON, or when **Halo color** is Third. | A color such as `#ff2fa0` | `#ff2fa0` |
+| **Third color** | The third color. Click it to choose it on the color wheel, or type its code there. It is dim while nothing uses it: turn **Third color on** ON or set **Halo color** to Third. | Any color | `#ff2fa0` |
 | **Blending** | How one color fades into another. Smooth mixes them directly, which can look gray or brown between opposite colors, and Vivid goes around the color wheel so the middle stays colorful. You see it in Slime, Sweep, Plasma, Fire and Spotify visualizer, and while the colors pulse or swap. | Smooth, Vivid | Smooth |
 | **Rainbow drift** | Slowly moves your colors through the rainbow. 0 is off, 1 is very slow and 10 is fastest. The background, black, white and gray do not change. | 0 to 10 | 0 |
-| **Background** | The color behind the shapes, written as a code such as `#000000` for black. Click it, type the code and press **Enter**; a wrong code shows as black. Sweep covers the whole picture, so you do not see it there. | A color such as `#000000` | `#000000` |
+| **Background** | The color behind the shapes. Click it to choose it on the color wheel, or type its code there. Sweep covers the whole picture, so you do not see it there. | Any color | `#000000` |
 
 ### Every setting: Glow
 
@@ -2739,13 +2739,50 @@ Do not install again before the restart.
 | The mod, its settings, the updater's notes and the downloaded updates | Removed |
 | The neon cursors | Removed. The pointer you had before comes back. |
 | The lights effect, its macros, the cooler face and the helper task | Removed. SignalRGB goes back to the effect you used before. |
-| Your own pictures and videos for the cooler, your settings backups and your profiles | Moved to the folder **Neon Windows Styler - your files** on your desktop |
+| The eight sounds of the mod and the shortcuts in `Documents\Neon Windows Styler` | Removed |
+| Your own pictures and videos for the cooler, your own sounds, your settings backups and your profiles | Moved to the folder **Neon Windows Styler - your files** on your desktop |
 | Windhawk | Removed only if Neon Setup installed it and no other mod is in it. Otherwise it stays. |
 | Your other mods, SignalRGB and your other effects | They stay as they are. SignalRGB closes until you restart. |
 
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
 ## 28. What's new
+
+### 2.26.8
+
+- **Taskbar styles:** the tile of the active app is whole again. In Capsule, Tube, Hexagon and Shelf its right side was cut off on a larger taskbar.
+- **Taskbar styles:** the faint line beside an app with several windows is gone.
+
+### 2.26.6
+
+* **Capsule taskbar:** closing a program no longer moves the bar to the right.
+
+### 2.26.5
+
+* The lists of apps show the right icon for every app. Some, such as 7-Zip, had a blank one.
+* A sound that you add twice is no longer copied twice.
+
+### 2.26.4
+
+* **Sounds for the boot intro:** eight sounds come with the mod. **Sound file** opens a page where a click plays one, and your own sounds go into `Music\Neon Windows Styler`.
+* **Programs left alone**, **Always a game** and **Never a game** show all your apps with icons and a search, as **Wheel apps** does.
+* **FIND IN FILE EXPLORER** adds a program that is not in the list and keeps a shortcut to it in `Documents\Neon Windows Styler`.
+
+### 2.26.3
+
+* **Lists instead of typing:** **Sound devices** shows your devices, and **Programs left alone**, **Always a game** and **Never a game** show your open programs. Turn each one on or off.
+* **Sound file** opens a window to choose the file, and says when the file is gone.
+* **Colors** open the color wheel. You can still type a code there, and a wrong one is no longer taken.
+* A dim row says which switch it needs, and the **Classic look** parts no longer say ON while **Classic look** is OFF.
+
+### 2.26.2
+
+* The taskbar no longer flickers when you change a setting that has nothing to do with its look.
+* **Slide-in** no longer cuts off the end of the taskbar when you switch it on.
+
+### 2.26.1
+
+* The sensor list for the cooler screen shows pump and fan speeds in RPM, no longer in °C.
 
 ### 2.26.0
 
