@@ -55,10 +55,10 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 ### What you need
 
 * A PC with **Windows 11**, 64-bit, with an Intel or AMD processor. The kit has no files for ARM processors.
-* **Windhawk 1.7.3** from windhawk.net. Use the normal installation, not the portable one. The kit is made for this version.
+* **Windhawk 1.7.3**, the program that runs the mod. You do not need to get it first: Neon Setup installs it when it is missing.
 * The **kit**: a folder named `neon-share-kit`. The mod is not in Windhawk's list of mods, so you cannot find it by searching in Windhawk.
 * An account that is an **administrator**. Use the account you work in every day.
-* **Internet** for the first start. Windhawk downloads information about your version of Windows, called symbols.
+* **Internet** for the install, if Windhawk is missing, and for the first start. Windhawk downloads information about your version of Windows, called symbols.
 
 Optional, for extra features:
 
@@ -73,7 +73,7 @@ The kit already holds the neon mouse cursors. You do not need to get them.
 
 ### Turn these mods off first
 
-Skip this if Windhawk is new on your PC. Otherwise open Windhawk and switch these mods off on their cards. Neon Windows Styler does their job, and two mods for one job fight each other.
+Skip this if Windhawk is not on your PC yet. Otherwise open Windhawk and switch these mods off on their cards. Neon Windows Styler does their job, and two mods for one job fight each other.
 
 | Turn off | Because this mod has its own |
 |---|---|
@@ -95,20 +95,21 @@ Skip this if Windhawk is new on your PC. Otherwise open Windhawk and switch thes
 
 The installer replaces your mouse cursors with the neon set. It saves your old choice to `cursors-backup.reg` in the folder `Cursors\BoostdNeon` in your user folder.
 
-1. Install **Windhawk 1.7.3**.
-2. If you want the lights or the cooler screen, install **SignalRGB** and open it once.
-3. Copy the whole `neon-share-kit` folder to your PC. If you got it as a zip file, extract it first.
-4. Open the kit folder and double-click **Neon Setup**. Its icon is a green arrow.
-5. If Windows says **Windows protected your PC**, click **More info**, then **Run anyway**. Windows shows this for programs that are not signed, and these are not signed yet.
-6. Windows asks for permission to run as administrator. Choose **Yes**.
-7. Wait for the line `Done. Sign out and back in (or restart the PC) to finish.`
-8. Restart the PC.
+1. If you want the lights or the cooler screen, install **SignalRGB** and open it once.
+2. Copy the whole `neon-share-kit` folder to your PC. If you got it as a zip file, extract it first.
+3. Open the kit folder and double-click **Neon Setup**. Its icon is a green arrow.
+4. If Windows says **Windows protected your PC**, click **More info**, then **Run anyway**. Windows shows this for programs that are not signed, and these are not signed yet.
+5. Windows asks for permission to run as administrator. Choose **Yes**.
+6. Wait for the line that starts with `Done.`
+7. Restart the PC.
 
-Without SignalRGB, do this instead of step 4: click the address bar of the kit folder, type `powershell` and press **Enter**. Then type `powershell -ExecutionPolicy Bypass -File install.ps1 -NoSignalRgb` and press **Enter**.
+If Windhawk is missing, Neon Setup installs Windhawk 1.7.3 itself, from Windhawk's official release. This needs internet and takes a minute or two. If Windhawk is there already, it and your other mods stay as they are. If Neon Setup cannot install Windhawk, it says so and opens windhawk.net. Install Windhawk by hand (the normal installation, not the portable one), then run Neon Setup again.
+
+You can delete the ZIP file and the folder right after the install.
+
+Without SignalRGB, do this instead of step 3: click the address bar of the kit folder, type `powershell` and press **Enter**. Then type `powershell -ExecutionPolicy Bypass -File install.ps1 -NoSignalRgb` and press **Enter**.
 
 If **Smart App Control** blocks Neon Setup, there is no **Run anyway** button. This was not tested yet.
-
-If you see `Install Windhawk first (windhawk.net), then run this again.`, do step 1 and run the installer again.
 
 Do not install the mod by pasting its source text into Windhawk's editor. The mod is very large, and Windhawk's compiler runs out of memory on the 64-bit build. The kit holds the finished files.
 
@@ -119,6 +120,9 @@ Do not install the mod by pasting its source text into Windhawk's editor. The mo
 | The mod and its source text | `C:\ProgramData\Windhawk` |
 | The mod's settings | The Windows registry, under `HKEY_LOCAL_MACHINE\SOFTWARE\Windhawk\Engine` |
 | The neon cursors | `Cursors\BoostdNeon` in your user folder |
+| Windhawk 1.7.3, only if it was missing | `C:\Program Files\Windhawk` |
+| The uninstaller | `C:\Program Files\Neon Windows Styler` |
+| The entry **Neon Windows Styler** | Windows **Settings** > **Apps** > **Installed apps** |
 
 Without `-NoSignalRgb` it also adds these:
 
@@ -2684,12 +2688,13 @@ The installer keeps your settings and your theme. It adds only the settings that
 
 ### Remove
 
-1. Close the **Windhawk** window.
-2. Open the kit folder and double-click **Neon Uninstall**. Its icon is a red cross. If you installed without the kit, or your kit has no Neon Uninstall, get the newest kit first.
-3. If Windows says **Windows protected your PC**, click **More info**, then **Run anyway**.
-4. Choose **Yes**, type **Y** and press **Enter**.
+1. Open Windows **Settings** > **Apps** > **Installed apps**.
+2. Find **Neon Windows Styler**, click the three dots, then **Uninstall**.
+3. Windows asks for permission. Choose **Yes**.
+4. Type **Y** and press **Enter**.
 5. Wait for the line that starts with `Done.`, then restart the PC.
-6. Delete the kit folder and its zip file.
+
+**Neon Uninstall** in the kit folder does the same. Its icon is a red cross. If Windows says **Windows protected your PC**, click **More info**, then **Run anyway**. If **Neon Windows Styler** is not in the list, run **Neon Uninstall** from the newest kit.
 
 Do not install again before the restart.
 
@@ -2699,11 +2704,16 @@ Do not install again before the restart.
 | The neon cursors | Removed. The pointer you had before comes back. |
 | The lights effect, its macros, the cooler face and the helper task | Removed. SignalRGB goes back to the effect you used before. |
 | Your own pictures and videos for the cooler, your settings backups and your profiles | Moved to the folder **Neon Windows Styler - your files** on your desktop |
-| Windhawk, your other mods, SignalRGB and your other effects | They stay as they are. SignalRGB closes until you restart. |
+| Windhawk | Removed only if Neon Setup installed it and no other mod is in it. Otherwise it stays. |
+| Your other mods, SignalRGB and your other effects | They stay as they are. SignalRGB closes until you restart. |
 
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
 ## 28. What's new
+
+### 2.25.1
+
+* The install and remove chapters describe the new Neon Setup and the entry in Windows' installed apps.
 
 ### 2.25.0
 
