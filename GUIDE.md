@@ -227,17 +227,38 @@ If the picker does not open:
 * **Esc:** goes one step back, for example from a tab to the grid. It does not close the picker.
 
 ### The first screen
+The picker opens on **FAVORITES** when you have starred a theme, and on all themes when you have not.
+
+#### Favorites
+This page shows only your starred themes.
+
+![The FAVORITES page: the starred themes as color tiles, ALL THEMES and MY THEMES at the bottom left, the version and RESET at the bottom right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/favorites.jpg)
+
+| Click | What it does |
+|---|---|
+| A color tile | Uses that theme at once. |
+| The star on a tile | Takes the theme off this page. |
+| **ALL THEMES** | Shows all the ready themes. |
+| **MY THEMES** | Shows the themes you saved yourself. |
+| **RESET** | Takes all stars away. It shows **SURE?** for 3 seconds. Click it again to do it. Your saved themes stay. |
+| **<** and **>** | Turn the page. They show when you have more than 24 favorites. |
+
+**HEALTH**, **PROFILES**, **SEARCH**, **SETTINGS** and **VERSION** work as on the page with all themes.
+
+#### All themes
 
 | Click | What it does |
 |---|---|
 | A color tile | Uses that theme at once. The theme's name shows for a moment near the bottom of the main screen. The chosen tile glows. |
 | The **CUSTOM** tile | Opens the CUSTOM page: the color wheel for your own two colors, and **MY THEMES**. It has no star. |
+| The tile after the last ready theme | Shows the saved theme you used last. One click uses it again. It glows while you use it. With no saved themes, it says **MY THEMES** and opens that page. |
 | The star on a tile | Marks or unmarks the theme as a favorite. It does not change the colors. Every tile but **CUSTOM** has one. |
 | **HEALTH** | Opens the HEALTH page. |
 | **PROFILES** | Saves your whole setup, or brings a saved one back. |
 | **SEARCH** | Finds a setting by its name. |
 | **SETTINGS** | Opens the tabs with all settings. |
 | **RANDOM THEME** | Picks another theme for you, never **CUSTOM** and never the one you have now. |
+| **FAVORITES** | Shows only your starred themes. |
 | **VERSION** at the bottom right | Opens the UPDATES page. It says **UPDATE TO** when a newer version is ready. |
 | **X** | Closes the picker. |
 
@@ -303,10 +324,10 @@ A profile is your whole setup under one name, for example one for work and one f
 To turn it off, set **Profiles** to **OFF** on the **PICKER** tab. The files stay.
 
 ### Favorites
-The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the picker. With stars on some tiles, they go through the starred themes only. With no stars, they go through all themes. You can star the ready themes on the first screen and your saved themes on **MY THEMES**. **CUSTOM** cannot have a star.
+The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the picker. With stars on some tiles, they go through the starred themes only. With no stars, they go through all themes. You can star the ready themes on the page with all themes and your saved themes on **MY THEMES**. **CUSTOM** cannot have a star.
 
 ### Your own colors
-1. Click the **CUSTOM** tile.
+1. Click the **CUSTOM** tile. If the picker shows **FAVORITES**, click **ALL THEMES** first.
 2. Click **FIRST** or **SECOND** to choose which color you change.
 3. Click or drag in the color wheel. Around the wheel changes the color. Toward the edge makes it stronger.
 4. Drag on the bar beside the wheel to make the color brighter or darker.
@@ -319,24 +340,25 @@ The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the 
 ### Your saved themes
 You can keep your own pairs of colors as themes. There is room for 999.
 
-1. Click the **CUSTOM** tile and choose your two colors.
+1. Click **CREATE NEW THEME** on **MY THEMES**, or the **CUSTOM** tile on the page with all themes, and choose your two colors.
 2. Click **SAVE AS THEME**.
 3. Type a name of up to 14 characters.
 4. Press **Enter** or click **SAVE**. **Esc** cancels.
 
-The new theme is in use at once, and the **MY THEMES** page opens with it. Later, click **MY THEMES** on the CUSTOM page. The number on the button says how many themes you saved.
+The new theme is in use at once, and the **MY THEMES** page opens with it. Later, click **MY THEMES** on the CUSTOM page or on **FAVORITES**. On the CUSTOM page, the number on the button says how many themes you saved.
 
-![The MY THEMES page: saved themes as color tiles with a star and an X, BACK and the page buttons](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/my-themes.jpg)
+![The MY THEMES page: saved themes as color tiles with a star and an X, BACK and CREATE NEW THEME](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/my-themes.jpg)
 
 | Click | What it does |
 |---|---|
 | A theme tile | Uses that theme at once. The tile of the theme in use glows. |
 | The star on a tile | Marks or unmarks the theme as a favorite. |
-| The X on a tile | Deletes the theme. The tile shows **SURE?** for 3 seconds. Click the X again to delete it. |
+| The X on a tile | Deletes the theme. The tile shows **SURE?** for 3 seconds. Click **SURE?** or the X again to delete it. |
 | **<** and **>** | Turn the page. They show when you have more than 24 themes. The mouse wheel turns pages too. |
-| **BACK** | Goes back to the CUSTOM page. **Esc** does the same. |
+| **CREATE NEW THEME** | Opens the color wheel. Choose your two colors there and click **SAVE AS THEME**. |
+| **BACK** | Goes back to the page you came from. **Esc** does the same. |
 
-A saved theme works like any other theme. You can use it with the theme switch keys, as day or night theme, with your own picture and with **RANDOM THEME**. While one is in use, the **CUSTOM** tile shows its name. Backups hold your saved themes; profiles do not.
+A saved theme works like any other theme. You can use it with the theme switch keys, as day or night theme, with your own picture and with **RANDOM THEME**. The saved theme you used last has a tile of its own on the page with all themes. Backups hold your saved themes; profiles do not.
 
 ### The settings tabs
 1. Click **SETTINGS**.
@@ -594,7 +616,7 @@ The themes, in order, each with its first and second color:
 
 ### Set up your own two colors
 
-The **Custom** theme uses two colors that you choose. The **Custom** tile on the first screen opens a color wheel, see the theme picker chapter. There you can also save your colors as a theme. While **Theme** is **Custom**, the rows **Custom color 1** and **Custom color 2** on the **THEME** tab open the same wheel. With any other theme these rows are named **Theme color 1** and **Theme color 2**. They only show the colors of the theme in use.
+The **Custom** theme uses two colors that you choose. The **Custom** tile on the page with all themes opens a color wheel, see the theme picker chapter. There you can also save your colors as a theme. While **Theme** is **Custom**, the rows **Custom color 1** and **Custom color 2** on the **THEME** tab open the same wheel. With any other theme these rows are named **Theme color 1** and **Theme color 2**. They only show the colors of the theme in use.
 
 How to type a color on the wheel:
 
@@ -755,8 +777,10 @@ The mod can show a picture on each screen, between the Windows background and th
 2. Click the screen at the top. The main screen is open at first.
 3. Click **WINDOWS BACKGROUND**, **THEME PICTURE** or one of your own pictures. It shows at once.
 
-* **OPEN FOLDER** opens `Pictures\Neon Windows Styler\Wallpapers`. Put your PNG, JPG, JPEG, BMP or WebP pictures there.
-* The theme pictures are in its folder `Themes`. That folder belongs to the mod, and the uninstaller deletes it: put your own pictures beside it, not in it. Each has the name of its theme, such as `neon.jpg`, with files such as `neon.map.png` and `neon.map.txt` that tell the movement what is where. The mod downloads these files, about 45 MB, by itself after you turn **Mod wallpaper** on.
+* **ADD PICTURES** adds your own PNG, JPG, JPEG, BMP or WebP pictures, up to 100 MB each. You can also drop picture files on the page. The mod copies them and leaves your files where they are. It shows the first one at once.
+* The **X** on one of your pictures removes it: click it, then click **SURE?**, which shows below the picture for 3 seconds. The picture goes to the Recycle Bin.
+* **OPEN FOLDER** opens `Pictures\Neon Windows Styler\Wallpapers`. It holds only your own pictures, and you can also put pictures there yourself.
+* The theme pictures are in `%LOCALAPPDATA%\Neon Windows Styler\Themes`. That folder belongs to the mod: while the mod runs, they cannot be deleted or changed, and the uninstaller removes them. Each has the name of its theme, such as `neon.jpg`, with files such as `neon.map.png` and `neon.map.txt` that tell the movement what is where. The mod downloads these files, about 45 MB, by itself after you turn **Mod wallpaper** on.
 * To give a theme your own picture, choose that theme, open this page, click your picture and then **USE FOR** at the bottom right. Every screen on **THEME PICTURE** then shows it with that theme. **RESET** at the same place brings the mod's picture back. Your file is not changed.
 * **THEME PICTURE** changes with the theme. The **Custom** theme shows the Windows background, unless you gave it your own picture.
 * A picture fills the screen. What does not fit is cut off at the sides or at the top and bottom.
@@ -769,12 +793,30 @@ The pictures are alive: lava runs, water glitters, clouds and smoke drift, lamps
 
 * To turn the movement on or off for one screen, open the page with **SET UP** and click **MOVES** or **STILL** beside the name of that screen. **Movement** on the **WALLPAPER** tab is the switch for all of them: when it is off, no screen moves. A screen on **STILL** stays still when you turn it on again.
 * To choose another movement, choose the screen and its picture, then click a name in the row **MOVEMENT**. The choice belongs to that picture, so each of your own pictures can have another one. **Nothing** keeps the picture still.
-* **Auto** is the movement made for the picture. A picture without one, such as your own, has a movement that fits the current theme. With the **Custom** theme it stays still.
+* **Auto** is the movement made for the picture. For your own pictures the mod makes it itself.
 * The movement stops by itself during games and full-screen programs, on a screen that a maximized window covers, and while the PC is locked or not in use. The picture then stands still and uses almost no processor time.
 
-### Give your own picture its own movement
+### Your own pictures come alive
 
-The movement of a picture is in two files beside it. They have its name, such as `lake.map.png` and `lake.map.txt` for `lake.jpg`. The page does not show them as pictures. The ones of the theme pictures are good examples: they are in the folder `Themes`.
+The mod looks at each of your own pictures once, when it shows it for the first time. That takes a second or two and happens on your PC: nothing is sent anywhere. It looks for sky, water, mist and smoke, lamps and fire, the sun or the moon, and then moves what it found.
+
+![The WALLPAPER page with the row MOVES IN IT for an own picture](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wallpaper-moves.jpg)
+
+The row **MOVES IN IT** shows what moves in the picture. Click a name to turn it off or on:
+
+* **SKY**: clouds and northern lights drift.
+* **WATER**: waves and glitter.
+* **MIST**: mist, smoke and curtains of light.
+* **LIGHTS**: lamps glow, fire flickers.
+* **SUN**: the sun or the moon glows and has rays.
+* **AIR**: snow, petals, sparks, fireflies or dust.
+
+A dark name was not found, or you turned it off. You can turn on what was not found too. The row is there while the screen **MOVES** and **Auto** is chosen. The mod recognizes colors, shapes and mirror images, not objects, so it can be wrong: turn that part off, or choose another movement.
+
+### Make the movement of a picture by hand
+
+
+You can also describe the movement yourself, in two files beside the picture with its name, such as `lake.map.png` and `lake.map.txt` for `lake.jpg`. The mod then uses them, never changes them, and hides them so that the folder shows only pictures. To see them, turn off **Hide protected operating system files** in the folder options of File Explorer. Its own files for your pictures are in `%LOCALAPPDATA%\Neon Windows Styler\Movement`, which the uninstaller removes. The files of the theme pictures are good examples: they are in the folder `Themes`.
 
 * `lake.map.png` shows where things are. It can be up to 4096 pixels wide and has two halves, one above the other, each with the shape of the picture. In the upper half red is what shines, green is what is near (black is the sky), and blue is water. In the lower half red and green are the direction in which something flows: 128 stands still, more is right or down, less is left or up. Blue is mist or smoke.
 * `lake.map.txt` says what moves, one thing on each line, such as `water= 1 0.9 0.3` or `move= snow 0 1 0 1 1 1 1 1 1`.
@@ -2027,7 +2069,7 @@ This tab sets the two shortcut keys of the themes and the tools of the theme pic
 
 ### Use the theme keys
 
-1. On the first screen of the picker, click the star on each tile you like. For your saved themes, click the star on **MY THEMES**.
+1. Open the picker. If it shows **FAVORITES**, click **ALL THEMES**. Click the star on each tile you like. For your saved themes, click the star on **MY THEMES**.
 2. Press **Ctrl+Alt+P** anywhere in Windows. The next starred theme is applied, and its name shows for a moment near the bottom of the main screen.
 
 To change one of the two keys:
@@ -2855,6 +2897,22 @@ Do not install again before the restart.
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
 ## 30. What's new
+
+### 2.26.23
+* **My themes:** a new button, **CREATE NEW THEME**, opens the color wheel, where you choose two colors and save them as a theme.
+
+### 2.26.22
+* **Themes:** the picker opens on a new page, **FAVORITES**, once you have starred a theme. It shows only your starred themes. **ALL THEMES** and **MY THEMES** open the others, and **RESET** takes all stars away.
+* **Themes:** the first tile always says **CUSTOM**. A tile of its own, after the ready themes, shows the saved theme you used last. One click brings it back.
+* **Wallpaper:** the files that describe the movement of your pictures no longer show in the folder, also when File Explorer shows hidden files.
+
+### 2.26.21
+* **Wallpaper** and **My themes:** a click on **SURE?** deletes now. Before, only a second click on the small X did.
+
+### 2.26.20
+* **Wallpaper:** your own pictures come alive. The mod looks at each one once and moves the sky, water, mist, lamps and fire it finds. The row **MOVES IN IT** turns each of them on or off.
+* **Wallpaper:** **ADD PICTURES** adds your own pictures, and you can drop picture files on the page. An **X** on a picture moves it to the Recycle Bin.
+* **Wallpaper:** the folder holds only your own pictures now. The theme pictures have moved to the mod's own folder, where they cannot be deleted while the mod runs.
 
 ### 2.26.19
 * **Themes:** **CUSTOM** opens a page of its own, and **MY THEMES** there keeps all your saved themes, each with a star and an X. Save as many as you like: when a page is full, buttons turn the pages. **CUSTOM** itself has no star any more.
