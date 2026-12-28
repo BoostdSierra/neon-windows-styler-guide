@@ -14,33 +14,35 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 6. The HEALTH page: what is running, and what each message means.
 7. The UPDATES page: your version, what is new, and how to install it.
 8. THEME: theme, colors, glass, font, day and night theme, Classic look and which Windows apps get the neon look.
-9. DESKTOP: wallpaper, mouse pointers and power buttons.
-10. CLOCK: desktop clock.
-11. IDLE + INTRO: idle screen, its clock size and boot intro.
-12. POPUPS: volume popup, sound device switching, lock key popup and download watcher.
-13. MUSIC: now-playing card and desktop visualizer.
-14. WINDOWS: snap zones, drag from anywhere, window borders.
-15. START: Start menu size, Start button and launcher wheel.
-16. TASKBAR: taskbar look, style, position and monitors, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
-17. DOCK: growing taskbar icons and taskbar animations.
-18. GAME: game mode.
-19. PICKER: the shortcut keys and the tools of the theme picker.
-20. RGB: PC lights through SignalRGB.
-21. RGB FX: light effects.
-22. LCD: the screen on a liquid cooler.
-23. Things without a setting: parts that have no switch of their own.
-24. The setting that is only in Windhawk.
-25. All hotkeys and mouse actions.
-26. Troubleshooting: general problems.
-27. Questions and answers.
-28. Back up, update and remove.
-29. What's new.
-30. Credits.
+9. WALLPAPER: the pictures of the mod on each screen, and their movement.
+10. DESKTOP: mouse pointers and power buttons.
+11. CLOCK: desktop clock.
+12. IDLE + INTRO: idle screen, its clock size and boot intro.
+13. POPUPS: volume popup, sound device switching, lock key popup and download watcher.
+14. MUSIC: now-playing card and desktop visualizer.
+15. WINDOWS: snap zones, drag from anywhere, window borders.
+16. START: Start menu size, Start button and launcher wheel.
+17. TASKBAR: taskbar look, style, position and monitors, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
+18. DOCK: growing taskbar icons and taskbar animations.
+19. GAME: game mode.
+20. PICKER: the shortcut keys and the tools of the theme picker.
+21. RGB: PC lights through SignalRGB.
+22. RGB FX: light effects.
+23. LCD: the screen on a liquid cooler.
+24. Things without a setting: parts that have no switch of their own.
+25. The setting that is only in Windhawk.
+26. All hotkeys and mouse actions.
+27. Troubleshooting: general problems.
+28. Questions and answers.
+29. Back up, update and remove.
+30. What's new.
+31. Credits.
 
 | I want to ... | Go to |
 |---|---|
 | Install the mod | Install |
 | Change the colors | THEME |
+| Choose a picture for each screen | WALLPAPER |
 | Move or change the desktop clock | CLOCK |
 | Split my screen into zones | WINDOWS |
 | Move the shut down and restart buttons | DESKTOP |
@@ -229,8 +231,8 @@ If the picker does not open:
 | Click | What it does |
 |---|---|
 | A color tile | Uses that theme at once. The theme's name shows for a moment near the bottom of the main screen. The chosen tile glows. |
-| The **CUSTOM** tile | Opens the color wheel for your own two colors. |
-| The star on a tile | Marks or unmarks the theme as a favorite. It does not change the colors. |
+| The **CUSTOM** tile | Opens the CUSTOM page: the color wheel for your own two colors, and **MY THEMES**. It has no star. |
+| The star on a tile | Marks or unmarks the theme as a favorite. It does not change the colors. Every tile but **CUSTOM** has one. |
 | **HEALTH** | Opens the HEALTH page. |
 | **PROFILES** | Saves your whole setup, or brings a saved one back. |
 | **SEARCH** | Finds a setting by its name. |
@@ -252,7 +254,7 @@ The first time the mod runs, it asks a few questions. It opens by itself a few s
 | 4 Font and windows | The font of the names, the look of Start, File Explorer, Settings, Task Manager and notifications, and the color of the Start button. |
 | 5 Lights, popups and power | Lights that follow the theme and their look, the neon face on a cooler screen, boot intro and its style, volume popup and its position, the power buttons and their corner, and **Click twice** for them. |
 
-1. Click **ON** or **OFF** beside a name to change it. Click a name at the right to choose that look; this also turns the part on. For a font or a style, click **CHANGE**: it opens the list of fonts, where you try them and click **BACK**, or a picture of each style, where one click chooses. Every row already shows what is set now. Nothing changes unless you click.
+1. Click **ON** or **OFF** beside a name to change it. Click a name at the right to choose that look; this also turns the part on. For a font, a style or the look of the lights, click **CHANGE**: it opens the list of fonts, where you try them and click **BACK**, or a picture of each one, where one click chooses. Every row already shows what is set now. Nothing changes unless you click.
 2. Click **NEXT**, and **DONE** on the last page. **BACK** goes one page back. **SKIP** leaves the other pages out and keeps what you chose so far.
 3. Save your open work and click **RESTART NOW**. The PC restarts at once. **LATER** closes the setup without a restart; restart the PC yourself when it suits you.
 
@@ -301,7 +303,7 @@ A profile is your whole setup under one name, for example one for work and one f
 To turn it off, set **Profiles** to **OFF** on the **PICKER** tab. The files stay.
 
 ### Favorites
-The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the picker. With stars on some tiles, they go through the starred themes only. With no stars, they go through all themes.
+The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the picker. With stars on some tiles, they go through the starred themes only. With no stars, they go through all themes. You can star the ready themes on the first screen and your saved themes on **MY THEMES**. **CUSTOM** cannot have a star.
 
 ### Your own colors
 1. Click the **CUSTOM** tile.
@@ -310,11 +312,31 @@ The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the 
 4. Drag on the bar beside the wheel to make the color brighter or darker.
 5. Click **APPLY**. The mod now uses the **Custom** theme with your two colors.
 
-![The Custom colors page: a color wheel, a brightness bar, the first and second color, APPLY and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/color-wheel.jpg)
+![The Custom colors page: a color wheel, a brightness bar, the first and second color, APPLY, SAVE AS THEME, MY THEMES and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/color-wheel.jpg)
 
-**BACK** or **Esc** leaves without saving. You can also type a color code for the chosen color; it counts at its sixth character.
+**BACK** or **Esc** leaves without changing the theme. You can also type a color code for the chosen color; it counts at its sixth character.
 
-You can keep up to eight pairs of colors as your own themes. Click **SAVE AS THEME**, type a name of up to 14 characters and press **Enter** or click **SAVE**; **Esc** cancels. The new theme is in use at once. **MY THEMES** on the same page shows the saved ones. A click uses one, the star makes it a favorite, and the X deletes it after a second click on **SURE?**. A saved theme works like any other theme: with the theme switch keys, as day or night theme, with your own picture and with **RANDOM THEME**. While one is in use, the **CUSTOM** tile shows its name. Backups hold your saved themes; profiles do not.
+### Your saved themes
+You can keep your own pairs of colors as themes. There is room for 999.
+
+1. Click the **CUSTOM** tile and choose your two colors.
+2. Click **SAVE AS THEME**.
+3. Type a name of up to 14 characters.
+4. Press **Enter** or click **SAVE**. **Esc** cancels.
+
+The new theme is in use at once, and the **MY THEMES** page opens with it. Later, click **MY THEMES** on the CUSTOM page. The number on the button says how many themes you saved.
+
+![The MY THEMES page: saved themes as color tiles with a star and an X, BACK and the page buttons](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/my-themes.jpg)
+
+| Click | What it does |
+|---|---|
+| A theme tile | Uses that theme at once. The tile of the theme in use glows. |
+| The star on a tile | Marks or unmarks the theme as a favorite. |
+| The X on a tile | Deletes the theme. The tile shows **SURE?** for 3 seconds. Click the X again to delete it. |
+| **<** and **>** | Turn the page. They show when you have more than 24 themes. The mouse wheel turns pages too. |
+| **BACK** | Goes back to the CUSTOM page. **Esc** does the same. |
+
+A saved theme works like any other theme. You can use it with the theme switch keys, as day or night theme, with your own picture and with **RANDOM THEME**. While one is in use, the **CUSTOM** tile shows its name. Backups hold your saved themes; profiles do not.
 
 ### The settings tabs
 1. Click **SETTINGS**.
@@ -331,6 +353,7 @@ The settings are grouped under short titles. The **LCD** tab has a second row of
 | Switch, shows **ON** or **OFF** | Click the row to change it. |
 | Number, with a minus and a plus | Click minus or plus to step. Or click the number, type a new one. It takes effect one second after you stop typing. **Enter** takes it at once, and **Esc** puts the old number back. A number outside the allowed range becomes the nearest allowed one. |
 | Choice | Each click shows the next value. After the last one it starts again. |
+| Choice with a page | Opens a page that shows every value. One click chooses it. **BACK** or **Esc** keeps the old one. The rows are **Theme**, **Day theme**, **Night theme**, **Look**, **Pointers** and the styles of the clock, the boot intro, the visualizer and the taskbar. A page of themes shows each theme's name and two colors. With many themes, **<** and **>** or the mouse wheel turn the pages. |
 | List (some rows on the **LCD** tab, **Wheel apps**, **Monitors**, **Sound devices**, the program lists and the fonts) | Opens a page. Click what you want; rows with **ON** or **OFF** switch one by one. **BACK** returns. The mouse wheel turns the pages. Each font is written in its own letters and shows at once when you click it. |
 | Color | Opens the color wheel. Choose a color or type its code, then click **APPLY**. **BACK** or **Esc** leaves it as it was. |
 | Text or keys | Click the row and type. **Backspace** deletes. **Enter** keeps it. **Esc** cancels. |
@@ -343,7 +366,7 @@ The settings are grouped under short titles. The **LCD** tab has a second row of
 * Keys are written like `Ctrl+Alt+P`: one or more of `Ctrl`, `Alt`, `Shift` and `Win`, then a letter, a digit or `F1` to `F24`. Text that is not a valid key is ignored. **TAKEN** beside keys means another program already uses them.
 
 ### Dim rows
-A dim row cannot change anything right now, and clicks on it do nothing. For example, **Custom color 1** and **Custom color 2** are dim unless the theme is **Custom**.
+A dim row cannot change anything right now, and clicks on it do nothing. For example, the two color rows are dim unless the theme is **Custom**. They are then named **Theme color 1** and **Theme color 2** and show the colors of the theme in use.
 
 ### RESTART EXPLORER TO APPLY
 Most changes show at once. A few need Windows Explorer to start again. After you change one of those, the button **RESTART EXPLORER TO APPLY** appears at the bottom. Each tab's chapter names its settings that need it.
@@ -420,7 +443,7 @@ Each row is one part of the mod.
 | **Themes by time** | **THEME** tab, **Change by time** |
 | **Drag from anywhere** | **WINDOWS** tab, **Drag from anywhere** |
 | **Apps beside the dock** | **TASKBAR** tab, **Apps beside the dock** |
-| **Wallpaper** | **DESKTOP** tab, **Mod wallpaper** |
+| **Wallpaper** | **WALLPAPER** tab, **Mod wallpaper** |
 | **Snap zones** | **WINDOWS** tab, **Snap zones** |
 | **Window borders** | **WINDOWS** tab, **Window borders** |
 | **Power and uptime** | **DESKTOP** tab, **Power buttons** |
@@ -440,7 +463,7 @@ Each row is one part of the mod.
 | **FAILED TO START** | The switch is on, but the part did not start. | Turn the switch off and on again. If that does not help, restart the PC. Then look at the mod's log in Windhawk. |
 
 ### BACKUP and RESTORE
-**BACKUP** saves your settings, custom colors and favorites to the file `Neon Windows Styler backup.txt` in your **Documents** folder.
+**BACKUP** saves your settings, custom colors, saved themes and favorites to the file `Neon Windows Styler backup.txt` in your **Documents** folder.
 
 1. Click **BACKUP**.
 2. Wait for **SAVED TO DOCUMENTS**. **COULDN'T SAVE** means the file could not be written.
@@ -535,7 +558,7 @@ A theme recolors every part of the mod in one step.
 
 1. Press **Ctrl+Win+Alt+P** to open the picker.
 2. Click a tile on the first screen.
-3. Or click **SETTINGS**, then **THEME**, then click the **Theme** row until you see the theme you want.
+3. Or click **SETTINGS**, then **THEME**, then the **Theme** row, and click the theme there.
 
 The themes, in order, each with its first and second color:
 
@@ -571,7 +594,7 @@ The themes, in order, each with its first and second color:
 
 ### Set up your own two colors
 
-The **Custom** theme uses two colors that you choose. The **Custom** tile on the first screen opens a color wheel, see the theme picker chapter. While **Theme** is **Custom**, the rows **Custom color 1** and **Custom color 2** on the **THEME** tab open the same wheel.
+The **Custom** theme uses two colors that you choose. The **Custom** tile on the first screen opens a color wheel, see the theme picker chapter. There you can also save your colors as a theme. While **Theme** is **Custom**, the rows **Custom color 1** and **Custom color 2** on the **THEME** tab open the same wheel. With any other theme these rows are named **Theme color 1** and **Theme color 2**. They only show the colors of the theme in use.
 
 How to type a color on the wheel:
 
@@ -597,7 +620,7 @@ The mod can use one theme for the day and another one for the night.
 
 1. On the **THEME** tab, set **Change by time** to **ON**.
 2. Set **Day starts at (hour)** and **Night starts at (hour)**. The hours go from 0 to 23, so 20 is 8 in the evening.
-3. Click **Day theme** and **Night theme** until each shows the theme you want.
+3. Click **Day theme** and click the theme you want. Do the same for **Night theme**.
 
 * The theme changes when the day or the night starts. After the PC was off or asleep, it is set when the PC runs again.
 * You can still pick any theme yourself. Your pick stays until the next change of day and night.
@@ -668,9 +691,9 @@ The dark glass look with a neon edge, chosen app by app. The colors come from th
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Theme** | Picks the two neon colors that every part of the mod uses. Each click on this row takes the next theme in the order of the theme list above. **Custom** uses your two colors and every other choice is a ready-made pair. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (hot pink and gold), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold), Miami Nights (hot pink and cyan) | Custom |
-| **Custom color 1** | The first neon color of the **Custom** theme, for example the start of each neon edge. A click opens the color wheel for both colors. It is dim and takes no clicks while another theme is chosen. | A color such as `#b026ff` | `#b026ff` |
-| **Custom color 2** | The second neon color of the **Custom** theme, for example the end of each neon edge. A click opens the color wheel for both colors. It is dim and takes no clicks while another theme is chosen. | A color such as `#2f8bff` | `#2f8bff` |
+| **Theme** | Picks the two neon colors that every part of the mod uses. A click opens a page with every theme, your saved ones too. One click on a theme chooses it. **Custom** uses your two colors and every other choice is a ready-made pair. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (hot pink and gold), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold), Miami Nights (hot pink and cyan) | Custom |
+| **Custom color 1** | The first neon color of the **Custom** theme, for example the start of each neon edge. A click opens the color wheel for both colors. While another theme is chosen, the row is named **Theme color 1**. It then shows the first color of that theme, is dim and takes no clicks. | A color such as `#b026ff` | `#b026ff` |
+| **Custom color 2** | The second neon color of the **Custom** theme, for example the end of each neon edge. A click opens the color wheel for both colors. While another theme is chosen, the row is named **Theme color 2**. It then shows the second color of that theme, is dim and takes no clicks. | A color such as `#2f8bff` | `#2f8bff` |
 | **Text color** | The color of the mod's text. Click it to choose it on the color wheel, or type its code there. It applies to every theme, so pick a light color that reads well on your glass color. | A color such as `#f4f2ff` | `#f4f2ff` |
 | **Glass color** | The color of the dark glass behind the parts of the mod. Click it to choose it on the color wheel, or type its code there. It applies to every theme. | A color such as `#0b0616` | `#0b0616` |
 | **Glass darkness** | How strongly the glass color covers what is behind it, on the taskbar, Start and the themed app windows. 0 is clear with no tint and 100 is solid. The theme picker itself always stays almost solid. | 0 to 100, step 5 | 72 |
@@ -683,7 +706,7 @@ The dark glass look with a neon edge, chosen app by app. The colors come from th
 |---|---|---|---|
 | **Change by time** | ON changes the theme when your day and your night start. OFF leaves the theme alone and keeps the one you have now. | ON or OFF | OFF |
 | **Day starts at (hour)** | The hour when the day theme comes, on the 24-hour clock. 7 is 7 in the morning. | 0 to 23 | 7 |
-| **Day theme** | The theme for the day. Each click shows the next theme; the colors of each are in the list of themes in this chapter. **Custom** uses your own two colors. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (hot pink and gold), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold), Miami Nights (hot pink and cyan) | Neon (purple and blue) |
+| **Day theme** | The theme for the day. A click opens a page with every theme and its two colors. **Custom** uses your own two colors. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (hot pink and gold), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold), Miami Nights (hot pink and cyan) | Neon (purple and blue) |
 | **Night starts at (hour)** | The hour when the night theme comes, on the 24-hour clock. 20 is 8 in the evening. | 0 to 23 | 20 |
 | **Night theme** | The theme for the night, chosen in the same way as the day theme. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (hot pink and gold), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold), Miami Nights (hot pink and cyan) | Deep sea (deep blue and aqua) |
 
@@ -715,22 +738,20 @@ The dark glass look with a neon edge, chosen app by app. The colors come from th
 * **Classic look turned itself off.** This is a safety stop: it happens when the desktop starts three times within two minutes. Turn it on again. If it happens again, leave it off.
 * **The theme changes by itself.** **Change by time** is **ON**. Turn it off, or choose other themes for the day and the night.
 * **The day or night theme does not come.** Wait 20 seconds. Check the hours: they use the 24-hour clock, and your PC's own time counts.
-* **Custom color 1 and Custom color 2 are dim.** Choose the **Custom** theme first.
+* **The two color rows are dim.** They show the colors of the theme in use. Choose the **Custom** theme to change them.
 * **A color you typed does not show.** It must be six characters from `0` to `9` and `a` to `f`. Otherwise the start color of that row is used.
 
-## 9. DESKTOP
+## 9. WALLPAPER
 
-This tab sets what lies on your desktop: the wallpaper of the mod, the mouse pointers and the power buttons.
+This tab sets the wallpaper of the mod.
 
-![The DESKTOP tab: wallpaper and mouse pointers at the left, the wallpaper movement beside them and the power buttons at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-desktop.jpg)
+![The WALLPAPER tab: the pictures at the left, their movement in the middle and the pauses at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-wallpaper.jpg)
 
 **You need:** Nothing else. All changes on this tab show at once.
 
-### Wallpaper
-
 The mod can show a picture on each screen, between the Windows background and the desktop icons. Your Windows wallpaper setting stays as it is. When you turn **Mod wallpaper** off, your Windows background shows again.
 
-1. On the **DESKTOP** tab, click **SET UP** beside **Pictures**.
+1. On the **WALLPAPER** tab, click **SET UP** beside **Pictures**.
 2. Click the screen at the top. The main screen is open at first.
 3. Click **WINDOWS BACKGROUND**, **THEME PICTURE** or one of your own pictures. It shows at once.
 
@@ -740,24 +761,55 @@ The mod can show a picture on each screen, between the Windows background and th
 * **THEME PICTURE** changes with the theme. The **Custom** theme shows the Windows background, unless you gave it your own picture.
 * A picture fills the screen. What does not fit is cut off at the sides or at the top and bottom.
 
-#### Movement
+### Movement
 
 The pictures are alive: lava runs, water glitters, clouds and smoke drift, lamps flicker, and rain, snow, petals or embers fall. Each theme picture has its own movement.
 
 ![The theme pictures, one for each theme](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wallpapers.jpg)
 
-* To turn the movement on or off for one screen, open the page with **SET UP** and click **MOVES** or **STILL** beside the name of that screen. **Movement** on the **DESKTOP** tab is the switch for all of them: when it is off, no screen moves. A screen on **STILL** stays still when you turn it on again.
+* To turn the movement on or off for one screen, open the page with **SET UP** and click **MOVES** or **STILL** beside the name of that screen. **Movement** on the **WALLPAPER** tab is the switch for all of them: when it is off, no screen moves. A screen on **STILL** stays still when you turn it on again.
 * To choose another movement, choose the screen and its picture, then click a name in the row **MOVEMENT**. The choice belongs to that picture, so each of your own pictures can have another one. **Nothing** keeps the picture still.
 * **Auto** is the movement made for the picture. A picture without one, such as your own, has a movement that fits the current theme. With the **Custom** theme it stays still.
 * The movement stops by itself during games and full-screen programs, on a screen that a maximized window covers, and while the PC is locked or not in use. The picture then stands still and uses almost no processor time.
 
-#### Give your own picture its own movement
+### Give your own picture its own movement
 
 The movement of a picture is in two files beside it. They have its name, such as `lake.map.png` and `lake.map.txt` for `lake.jpg`. The page does not show them as pictures. The ones of the theme pictures are good examples: they are in the folder `Themes`.
 
 * `lake.map.png` shows where things are. It can be up to 4096 pixels wide and has two halves, one above the other, each with the shape of the picture. In the upper half red is what shines, green is what is near (black is the sky), and blue is water. In the lower half red and green are the direction in which something flows: 128 stands still, more is right or down, less is left or up. Blue is mist or smoke.
 * `lake.map.txt` says what moves, one thing on each line, such as `water= 1 0.9 0.3` or `move= snow 0 1 0 1 1 1 1 1 1`.
 * Without the text file, a map has only the upper half. The movements in the row then use it to hide what is behind something near.
+
+### Every setting: Wallpaper
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Mod wallpaper** | ON shows the chosen pictures. OFF shows your Windows background. A click on a picture or a movement on the page also turns it on. | ON or OFF | OFF |
+| **Pictures** | Opens the page where you choose the picture of each screen. | SET UP | The theme's picture on every screen |
+
+### Every setting: Movement
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Movement** | ON lets the pictures move. OFF shows them still. | ON or OFF | ON |
+| **Strength %** | How strong the movement is. 0 shows none, 200 is twice as strong. | 0 to 200, step 10 | 100 |
+| **Speed %** | How fast it moves. | 25 to 200, step 25 | 100 |
+
+### Every setting: Pauses
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Pause in games** | Stops the movement on every screen while a game or a full-screen program runs. | ON or OFF | ON |
+| **Pause when covered** | Stops the movement of a screen that a maximized window covers. Windows side by side do not count. | ON or OFF | ON |
+| **Pause when idle** | Stops the movement while nobody uses the PC: after the time of **Start after (min)** on the **IDLE + INTRO** tab, or after 5 minutes with the idle screen off. It always stops while the PC is locked. | ON or OFF | ON |
+
+## 10. DESKTOP
+
+This tab sets the mouse pointers and the power buttons on your desktop.
+
+![The DESKTOP tab: the mouse pointers at the left and the power buttons beside them](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-desktop.jpg)
+
+**You need:** Nothing else. All changes on this tab show at once.
 
 ### Mouse pointers
 
@@ -794,24 +846,6 @@ To move them by hand:
 3. Set **Drag to move** to **OFF**.
 
 The dragged place is kept until you change **Corner**, **X position** or **Y position**. If you set all three back to what they were when you dragged, the dragged place comes back.
-
-### Every setting: Wallpaper
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Mod wallpaper** | ON shows the chosen pictures. OFF shows your Windows background. A click on a picture or a movement on the page also turns it on. | ON or OFF | OFF |
-| **Pictures** | Opens the page where you choose the picture of each screen. | SET UP | The theme's picture on every screen |
-
-### Every setting: Wallpaper movement
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Movement** | ON lets the pictures move. OFF shows them still. | ON or OFF | ON |
-| **Strength %** | How strong the movement is. 0 shows none, 200 is twice as strong. | 0 to 200, step 10 | 100 |
-| **Speed %** | How fast it moves. | 25 to 200, step 25 | 100 |
-| **Pause in games** | Stops the movement on every screen while a game or a full-screen program runs. | ON or OFF | ON |
-| **Pause when covered** | Stops the movement of a screen that a maximized window covers. Windows side by side do not count. | ON or OFF | ON |
-| **Pause when idle** | Stops the movement while nobody uses the PC: after the time of **Start after (min)** on the **IDLE + INTRO** tab, or after 5 minutes with the idle screen off. It always stops while the PC is locked. | ON or OFF | ON |
 
 ### Every setting: Mouse pointers
 
@@ -850,7 +884,7 @@ The dragged place is kept until you change **Corner**, **X position** or **Y pos
 * **A click does nothing.** Set **Drag to move** to **OFF**. With **Click twice** on, shut down and restart need the second click.
 * **A button shows that it failed or did not open.** Windows refused the action. Use the Start menu instead.
 
-## 10. CLOCK
+## 11. CLOCK
 
 This tab sets up a large clock on your desktop, with the weekday, the date and the time. Part of it also sets the clock of the idle screen, the screen saver of this mod. The colors of both clocks come from your theme, see the **THEME** tab.
 
@@ -982,7 +1016,7 @@ The settings on this tab are described for **Neon**. The other styles use them l
 * **The clock is gone while you play a game.** Game mode hides it, see the **GAME** tab.
 * **The weekday is in a different font than you typed.** Check that the font is installed in Windows and that its name is spelled right.
 
-## 11. IDLE + INTRO
+## 12. IDLE + INTRO
 
 This tab has two separate features. The **idle screen** is a large clock that covers one screen when you leave the PC alone. The **boot intro** is a neon title that greets you when you sign in. You can use either one without the other. The tab also sets the size of the idle screen's clock.
 
@@ -1095,7 +1129,7 @@ The mod brings eight sounds: Neon Arcade, Drop, Glass, Ignition, Pulse, Rise, Sc
 * **The boot intro makes no sound.** Set **Sound** to **ON**. Check the path in **Sound file**, or clear it to use the Windows sign-in sound. If Windows has no sign-in sound set, an empty path is silent.
 * **It shows on the wrong screen.** Change **Monitor** in the group of that feature, and try the next number.
 
-## 12. POPUPS
+## 13. POPUPS
 
 This tab sets the small things that pop up: the volume popup, sound device switching, the lock key popup and the download cards. What moves with your music is on the **MUSIC** tab. Every change on this tab shows at once; you do not need to restart Explorer.
 
@@ -1225,7 +1259,7 @@ Small cards above the taskbar clock show your downloads, and you are told when o
 * **No notification shows.** Set **Notify when done** to **ON**, and check that Windows notifications are not turned off.
 * **No lock key popup.** **Lock key popup** on this tab and **Clock, idle screen, popups** on the **THEME** tab must be **ON**.
 
-## 13. MUSIC
+## 14. MUSIC
 
 This tab is about what you see while music plays. It has a card that shows the song, and a visualizer that moves with the sound. You can use either one without the other. Every change on this tab shows at once.
 
@@ -1362,7 +1396,7 @@ To turn it off, set **Visualizer** to **OFF** on the **MUSIC** tab.
 * **The visualizer cannot be dragged.** Set **Drag to move** to **ON** and **Back to start** to **OFF**.
 * **Desktop icons under the visualizer do not react.** Set its **Drag to move** to **OFF**.
 
-## 14. WINDOWS
+## 15. WINDOWS
 
 This tab has three tools for your windows. **Snap zones** divide a screen into zones that you drop windows into. **Drag from anywhere** moves a window without aiming at its title bar. **Window borders** put a neon edge around your windows, so you see which one is in use.
 
@@ -1525,7 +1559,7 @@ A thin neon edge follows each window. The window in use has the first theme colo
 * **An edge shows on top of an administrator window that covers its window.** This is a known limit.
 * **All edges turned red.** This is the heat warning, **Red when hot** on the **RGB FX** tab.
 
-## 15. START
+## 16. START
 
 This tab sets the Start menu and what belongs to it: its size, the Start button and the launcher wheel.
 
@@ -1645,7 +1679,7 @@ A short press of the mouse button still does its usual job, such as going back. 
 * **The wheel does not open.** Check **Hold button** and **Hold keys**. If the keys show **TAKEN**, choose others. In fullscreen, use the keys. With **Middle**, move off the taskbar.
 * **The wheel misses an app.** Pinned Microsoft Store apps are not taken over. Add the app through **Wheel apps**.
 
-## 16. TASKBAR
+## 17. TASKBAR
 
 This tab sets how the taskbar looks, what shape it has, where it stands, how big it is and which tray icons it shows. The tray is the group of small icons next to the clock. It also has three extras: apps beside the dock, middle-click to end a program and **Run as administrator** in the taskbar menu.
 
@@ -1825,7 +1859,7 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 * **The tray does not show when you press Win+B.** It stays hidden while a window covers it. Rest the mouse in the corner.
 * **Middle-click only flashes a menu, or does nothing.** Turn on **End task** in Windows, and click an app's button, not an empty part of the taskbar.
 
-## 17. DOCK
+## 18. DOCK
 
 This tab makes the app icons on the taskbar grow as the mouse gets near them, like the dock on a Mac. It can also make an icon hop while the mouse rests on it. It also has eight taskbar animations, which work without the dock. Use it to make the taskbar livelier. The color and size of the Start button are on the **START** tab.
 
@@ -1899,7 +1933,7 @@ The four under **Always on** stop while you play, if **Game mode** on the **GAME
 * **The icons do not hop.** Turn on **Bounce on open**, keep the mouse completely still near the middle of an icon, and wait for the time in **Delay (ms)**. With a very small **Effect radius** you must be closer to the middle.
 * **Dance to music** does not move the icons. They rest in silence. Play a sound on the PC.
 
-## 18. GAME
+## 19. GAME
 
 Game mode notices when you play and hides the mod's desktop extras, then brings them back afterwards. Use it so that nothing from the mod sits over your game or on a second screen while you play.
 
@@ -1983,7 +2017,7 @@ A program found with **FIND IN FILE EXPLORER** gets a shortcut in the folder `Do
 * **The visualizer still disappears with its switch off.** Unless it is set to stay on top, it also stops drawing when a fullscreen program covers its screen. See the **MUSIC** tab.
 * **The items do not hide.** Check that **Game mode** and the switch for that item are **ON**.
 
-## 19. PICKER
+## 20. PICKER
 
 This tab sets the two shortcut keys of the themes and the tools of the theme picker.
 
@@ -1993,7 +2027,7 @@ This tab sets the two shortcut keys of the themes and the tools of the theme pic
 
 ### Use the theme keys
 
-1. On the first screen of the picker, click the star on each tile you like.
+1. On the first screen of the picker, click the star on each tile you like. For your saved themes, click the star on **MY THEMES**.
 2. Press **Ctrl+Alt+P** anywhere in Windows. The next starred theme is applied, and its name shows for a moment near the bottom of the main screen.
 
 To change one of the two keys:
@@ -2025,13 +2059,15 @@ A key is one or more of `Ctrl`, `Alt`, `Shift` and `Win`, then one letter, digit
 
 * **The picker does not open with its keys.** In Windhawk, open this mod's **Settings** tab. Check that **Theme hotkeys switch the color theme** is on. If it is on, another program may use the keys: type other keys into **Theme picker keys** there.
 * **A key shows TAKEN.** Type a different combination, or close the program that uses it and then change any setting of the mod.
-* **The theme key always gives the same theme.** Only that theme has a star. Star more themes, or remove the star.
+* **The theme key always gives the same theme.** Only that theme has a star. Star more themes, or remove the star. Your saved themes show their stars on **MY THEMES**.
 
-## 20. RGB
+## 21. RGB
 
 This tab makes the colored lights of your PC follow your theme, through the program SignalRGB. SignalRGB is a separate program that controls the lights in keyboards, fans, strips and other parts. Here you choose the moving pattern, its colors and its glow.
 
 ![The RGB tab with its Look, Colors and Glow settings and a live picture of the lights under them](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-rgb.jpg)
+
+![The page of Look: a small picture of each of the 13 looks in the colors of the theme](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/rgb-look.jpg)
 
 **You need:** SignalRGB, and lights that it can control. **Spotify visualizer** also needs the Spotify desktop app, with **Beat with Spotify** ON on the **RGB FX** tab.
 
@@ -2047,7 +2083,7 @@ The lights run in your theme colors (see the **THEME** tab). It is off until you
 
 ### Use the looks
 
-Click **Look** to move to the next pattern. Every change on this tab shows at once, within a few seconds, with no **RESTART EXPLORER TO APPLY**. The pictures below show one theme; your lights use your own theme colors.
+Click **Look**. A page shows a small still picture of each pattern in your theme colors. Click the one you want. Every change on this tab shows at once, within a few seconds, with no **RESTART EXPLORER TO APPLY**. The pictures below show one theme; your lights use your own theme colors.
 
 **Slime.** Soft blobs of the second color drift over dark veins of the first.
 
@@ -2128,7 +2164,7 @@ The **Neon Theme** effect, the macro action and the macro stay in SignalRGB. The
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Follow the theme** | The main switch of this tab. ON puts your lights on the mod's own SignalRGB effect, **Neon Theme**, in your theme colors, and OFF leaves SignalRGB alone. It needs SignalRGB, which you restart once after the first time you turn this on. | ON or OFF | OFF |
-| **Look** | The moving pattern on the lights; each click moves to the next one. The choices are Slime (soft blobs), Sweep (sliding bands of color), Waves (wavy lines), Rings (growing circles), Scanner (a bar going back and forth), Rain (falling streaks), Plasma (flowing swirls), Fire (rising flames), Stars (twinkling dots), Grid (a floor of lines), Lightning (flashing bolts), Heartbeat (a double pulse from the middle) and Spotify visualizer (sound bars, which need the Spotify desktop app). | Slime, Sweep, Waves, Rings, Scanner, Rain, Plasma, Fire, Stars, Grid, Lightning, Heartbeat, Spotify visualizer | Slime |
+| **Look** | The moving pattern on the lights. A click opens a page with a small picture of each one. The choices are Slime (soft blobs), Sweep (sliding bands of color), Waves (wavy lines), Rings (growing circles), Scanner (a bar going back and forth), Rain (falling streaks), Plasma (flowing swirls), Fire (rising flames), Stars (twinkling dots), Grid (a floor of lines), Lightning (flashing bolts), Heartbeat (a double pulse from the middle) and Spotify visualizer (sound bars, which need the Spotify desktop app). | Slime, Sweep, Waves, Rings, Scanner, Rain, Plasma, Fire, Stars, Grid, Lightning, Heartbeat, Spotify visualizer | Slime |
 | **Flow speed** | How fast the pattern moves: 1 is slowest and 10 is fastest. It does not change Lightning or Spotify visualizer. | 1 to 10 | 3 |
 | **Brightness %** | How bright all the lights are, alerts included. 100 is full brightness and lower numbers are darker. | 5 to 100, step 5 | 100 |
 | **Shape size %** | How large or thick the shapes are: low numbers give fine detail and high numbers give big shapes. In Spotify visualizer it only changes the thickness of the **Line** bar shape, chosen on the **RGB FX** tab. | 25 to 300, step 25 | 100 |
@@ -2169,7 +2205,7 @@ The **Neon Theme** effect, the macro action and the macro stay in SignalRGB. The
 * **You want another SignalRGB effect.** Turn **Follow the theme** off first.
 * **A setting does nothing.** Some settings work only in some looks. The table above says which.
 
-## 21. RGB FX
+## 22. RGB FX
 
 This tab adds extra effects to your computer's lights: they can move with your Spotify music, show the volume, warn you when the computer is hot and blink when a window wants you. The five features are separate, so use only the ones you like. The colors and the basic look of the lights are on the **RGB** tab. All changes here show at once, and you never need to restart Explorer. The Spotify beat, visualizer bar and blink settings are also on the page of the **Neon Theme** effect in SignalRGB. The volume and heat alert settings are only in the picker.
 
@@ -2310,7 +2346,7 @@ The lights blink when a window wants you, for example when its taskbar button fl
 * **The heat warning is not fully red.** A third color stays as it is, and **Rainbow drift** turns the red into other colors. Switch off **Third color on** and set **Rainbow drift** to 0 on the **RGB** tab.
 * **The lights do not blink.** Check both switches on the **WINDOWS** tab: **Window borders** and **Blink on attention**.
 
-## 22. LCD
+## 23. LCD
 
 Many liquid coolers have a small screen that SignalRGB can control. This tab puts a neon face on it: a clock, two round gauges, a wide box with more readings, and your own photo, GIF or video. It uses your theme colors.
 
@@ -2425,7 +2461,7 @@ The glow is strongest without a picture. Over a photo it is only a hint, so that
 | **Glow strength** | **Low** is a faint light, **Medium** is in between, and **High** is bright. It needs **Glow**. | Low, Medium, High | Medium |
 | **Glow breathes** | **ON** lets the light slowly grow and fade. **OFF** keeps it steady. It needs **Glow**. | ON or OFF | ON |
 | **Breathes faster under load** | **ON** speeds up the breathing as the two load sensors rise, from one breath in 5 seconds to one in about 1.4 seconds. It needs **Glow**, **Glow breathes** and also **Show load under gauges** on the **GAUGES** page, or it stays slow. | ON or OFF | ON |
-| **Glow turns red when hot** | **ON** turns the light orange when a gauge temperature reaches the warning value and red at the critical value. It needs **Glow** and **Hot temperature colors** on the **ALERTS** page. | ON or OFF | ON |
+| **Glow turns red when hot** | **ON** turns the light orange when a gauge temperature reaches its CPU or GPU warning value and red at its critical value. It needs **Glow** and **Hot temperature colors** on the **ALERTS** page. | ON or OFF | ON |
 
 #### Every setting: Lights
 
@@ -2562,9 +2598,11 @@ This page sets when parts of the face turn orange for a warning or red for criti
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Hot temperature colors** | **ON** turns a hot gauge orange at the warning value and red at the critical value, where its box also blinks. This also covers small temperature values that are not named VRM. | ON or OFF | ON |
-| **Temperature warning at °C** | The temperature at which the orange warning starts. A lower number warns sooner. | 40 to 110, step 5 | 75 |
-| **Temperature critical at °C** | The temperature at which the red, blinking alarm starts. If it is set below the warning value, the warning value is used for both. | 40 to 110, step 5 | 85 |
+| **Hot temperature colors** | **ON** turns a hot gauge orange at its warning value and red at its critical value, where its box also blinks. The name of the sensor decides which values count. A sensor with GPU in its name uses the GPU values, for example GPU Hot Spot. Every other sensor uses the CPU values, also a temperature that is neither CPU nor GPU. This also covers small temperature values that are not named VRM. These values only color the cooler screen. The heat limits on the **RGB FX** tab are separate and are for the PC lights. | ON or OFF | ON |
+| **CPU warning at °C** | The temperature at which the orange warning starts for the CPU and every sensor without GPU in its name. A lower number warns sooner. | 40 to 110, step 5 | 75 |
+| **CPU critical at °C** | The temperature at which the red, blinking alarm starts for those sensors. If it is set below the CPU warning value, the warning value is used for both. | 40 to 110, step 5 | 85 |
+| **GPU warning at °C** | The temperature at which the orange warning starts for a sensor with GPU in its name. It starts with your CPU warning value. | 40 to 110, step 5 | 75 |
+| **GPU critical at °C** | The temperature at which the red, blinking alarm starts for a sensor with GPU in its name. It starts with your CPU critical value. If it is set below the GPU warning value, the warning value is used for both. | 40 to 110, step 5 | 85 |
 
 #### Every setting: Bottom bar
 
@@ -2603,7 +2641,7 @@ The line at the bottom of the tab says what is going on.
 * **A gauge shows two dashes.** Its sensor is **None** or does not exist. Choose another one.
 * **A small value is missing.** Its sensor does not exist on your PC. Choose another one.
 
-## 23. Things without a setting
+## 24. Things without a setting
 These things happen by themselves and have no switch of their own.
 
 * **Theme name:** when you change the theme with the keys, a tile or the color wheel, its name shows for about 1.5 seconds near the bottom of the main screen.
@@ -2611,7 +2649,7 @@ These things happen by themselves and have no switch of their own.
 * **Retry:** a part on the HEALTH page that failed to start is tried again each time a setting changes.
 * **The picker remembers:** its place on the screen, and while the mod keeps running, the last tab you opened. After a visit to HEALTH, **SETTINGS** starts at **THEME**.
 
-## 24. The setting that is only in Windhawk
+## 25. The setting that is only in Windhawk
 One switch is not in the picker: **Theme hotkeys switch the color theme**. It is on at the start.
 
 | Value | What happens |
@@ -2630,7 +2668,7 @@ While it is off, your other settings stay as they are. You change them on Windha
 4. Find **Theme hotkeys switch the color theme** in the color settings at the top.
 5. Change it and click **Save settings**.
 
-## 25. All hotkeys and mouse actions
+## 26. All hotkeys and mouse actions
 
 The keys below are the ones the mod starts with. A feature must be on for its keys and mouse actions to work. **None** in the last column means you cannot change it.
 
@@ -2702,7 +2740,9 @@ If you swapped your mouse buttons in Windows, drag from anywhere uses the right 
 | Do this | What happens |
 |---|---|
 | Click a theme tile | Uses that theme. |
-| Click the star on a tile | Makes the theme a favorite, or removes it. |
+| Click the star on a theme tile | Makes the theme a favorite, or removes it. The **CUSTOM** tile has no star. |
+| Click the X on a tile of **MY THEMES**, two times | Deletes that saved theme. |
+| Turn the mouse wheel on **MY THEMES** | Turns the page. |
 | Drag the top of the picker | Moves it. It opens there next time. |
 | Click the **X** in the corner | Closes it. |
 | Press **Esc** | Goes one page back. While you type, it cancels the typing. |
@@ -2712,7 +2752,7 @@ If you swapped your mouse buttons in Windows, drag from anywhere uses the right 
 | Turn the mouse wheel in a long list or in the search results | Goes to the next or previous page. |
 | Click or drag on the color wheel and the bar | Picks your own color. |
 
-## 26. Troubleshooting
+## 27. Troubleshooting
 
 Problems with one feature are at the end of that tab's chapter. Start with the **HEALTH** page: open the picker and click **HEALTH**. The chapter about that page explains every row.
 
@@ -2725,7 +2765,7 @@ Problems with one feature are at the end of that tab's chapter. Start with the *
 | **HEALTH** says **FAILED TO START** for a part. | The part is on but did not start. | Turn it off and on again. If that does not help, restart the PC and read the mod's log in Windhawk. |
 | The taskbar, Start or File Explorer looks wrong. | **HEALTH** cannot check these three. Another mod may change the same thing, or a Windows update changed them. | Turn off the mods listed in the install chapter. Restart the PC while online. Read the mod's log in Windhawk. |
 | A new setting does not show. | Some looks change only after Explorer restarts. | Click **RESTART EXPLORER TO APPLY** if it shows. Otherwise restart the PC. |
-| A setting is dim. | It cannot change anything right now. | Turn on the switch it depends on. **Custom color 1** and **Custom color 2** need **Theme** set to **Custom**. |
+| A setting is dim. | It cannot change anything right now. | Turn on the switch it depends on. To change the two color rows, set **Theme** to **Custom**. |
 | The clock, popups, snap zones and hotkeys all stopped at once. | These run through Windhawk. | Check that Windhawk is running. Restart the PC. |
 | The lights or the cooler screen do not follow. | SignalRGB is not running, or has not loaded the mod's files yet. | Start SignalRGB, or close and open it once. |
 | SignalRGB restarts by itself every few hours. | The install kit adds a script that restarts it every 3 hours and when it stops answering. | This is expected. To stop it, delete the task **Neon Theme RGB sync** in Windows Task Scheduler and restart the PC. The script also rebuilds blank cooler faces, so that stops too. |
@@ -2748,7 +2788,7 @@ Or start the program without administrator rights. A few programs, such as the C
 * The mod is then also loaded inside that program. If the program misbehaves, take its name off the list.
 * Do not add games that have anti-cheat protection.
 
-## 27. Questions and answers
+## 28. Questions and answers
 
 **Does it slow the PC down?**
 The mod does some work all the time, such as drawing the desktop parts you turn on. A desktop part that is off is not started. If your PC feels slower, turn off what you do not use. The visualizer, glow and light effects are good ones to try first.
@@ -2771,7 +2811,7 @@ Only Windows' own parts, Windhawk's window, the task manager Argus, if you have 
 **Do I need SignalRGB or a cooler with a screen?**
 No. Only the **RGB**, **RGB FX** and **LCD** tabs need them.
 
-## 28. Back up, update and remove
+## 29. Back up, update and remove
 
 ### Back up and restore
 
@@ -2814,7 +2854,15 @@ Do not install again before the restart.
 
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
-## 29. What's new
+## 30. What's new
+
+### 2.26.19
+* **Themes:** **CUSTOM** opens a page of its own, and **MY THEMES** there keeps all your saved themes, each with a star and an X. Save as many as you like: when a page is full, buttons turn the pages. **CUSTOM** itself has no star any more.
+* **Themes:** the color rows on the **THEME** tab show the real colors of the theme in use.
+* **Themes:** **Theme**, **Day theme** and **Night theme** open a page with all themes, instead of one more click for each.
+* **Wallpaper:** it has its own tab now, **WALLPAPER**.
+* **RGB:** **Look** opens a page with a picture of each look.
+* **LCD:** the CPU and the GPU have their own warning and critical temperatures. The GPU starts with the values you had.
 
 ### 2.26.18
 * **Themes:** **Vaporwave** is hot pink and gold now, like its picture.
@@ -3016,7 +3064,7 @@ See the **TASKBAR** tab.
 * **2.4.0:** light brightness follows the volume, and a boot intro.
 * **2.3.0:** the theme picker, the launcher wheel, game mode, the **HEALTH** page, and backup and restore.
 
-## 30. Credits
+## 31. Credits
 
 Neon Windows Styler is by BoostdSierra. The source code is published under the GNU General Public License v3.0.
 
