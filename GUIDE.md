@@ -11,7 +11,7 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 3. Install: what you need, what to turn off, and each step.
 4. Your first ten minutes: what to check and turn on first.
 5. The theme picker: the window where you change things.
-6. The HEALTH page: what is running, and what each message means.
+6. The HEALTH page: what is running, what each message means, backups and profiles.
 7. The UPDATES page: your version, what is new, and how to install it.
 8. THEME: theme, colors, glass, font, day and night theme, Classic look and which Windows apps get the neon look.
 9. WALLPAPER: the pictures of the mod on each screen, and their movement.
@@ -207,7 +207,7 @@ Open the picker with **Ctrl+Win+Alt+P**. It stays open until you click the **X**
 ## 5. The theme picker
 The theme picker is the mod's own window. You choose colors and change settings in it. It stays on top of other windows.
 
-![Theme picker: a grid of named color tiles with stars, HEALTH and PROFILES at the top left, SEARCH and SETTINGS at the top right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/themes.jpg)
+![Theme picker: a grid of named color tiles with stars, HEALTH at the top left, SEARCH and SETTINGS at the top right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/themes.jpg)
 
 ### Open it
 1. Hold **Ctrl**, **Win** and **Alt**, then press **P**.
@@ -243,7 +243,7 @@ This page shows only your starred themes.
 | **RESET** | Takes all stars away. It shows **SURE?** for 3 seconds. Click it again to do it. Your saved themes stay. |
 | **<** and **>** | Turn the page. They show when you have more than 24 favorites. |
 
-**HEALTH**, **PROFILES**, **SEARCH**, **SETTINGS** and **VERSION** work as on the page with all themes.
+**HEALTH**, **SEARCH**, **SETTINGS** and **VERSION** work as on the page with all themes.
 
 #### All themes
 
@@ -253,8 +253,7 @@ This page shows only your starred themes.
 | The **CUSTOM** tile | Opens the CUSTOM page: the color wheel for your own two colors, and **MY THEMES**. It has no star. |
 | The tile after the last ready theme | Shows the saved theme you used last. One click uses it again. It glows while you use it. With no saved themes, it says **MY THEMES** and opens that page. |
 | The star on a tile | Marks or unmarks the theme as a favorite. It does not change the colors. Every tile but **CUSTOM** has one. |
-| **HEALTH** | Opens the HEALTH page. |
-| **PROFILES** | Saves your whole setup, or brings a saved one back. |
+| **HEALTH** | Opens the HEALTH page. Your profiles are there too. |
 | **SEARCH** | Finds a setting by its name. |
 | **SETTINGS** | Opens the tabs with all settings. |
 | **RANDOM THEME** | Picks another theme for you, never **CUSTOM** and never the one you have now. |
@@ -302,26 +301,6 @@ The setup does not open by itself on a PC where you already changed something in
 * When there are more than 12 results, turn the mouse wheel or click **<** and **>**.
 
 To turn it off, set **Setting search** to **OFF** on the **PICKER** tab.
-
-### Profiles
-A profile is your whole setup under one name, for example one for work and one for games. There are four.
-
-![The profiles page: four names, each with the day it was saved, LOAD and SAVE](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/profiles.jpg)
-
-1. Set up the mod the way you like it.
-2. On the first screen, click **PROFILES**.
-3. Click **SAVE** beside a name.
-4. To bring it back later, click **LOAD** beside it, and once more when it shows **SURE?**.
-5. If **RESTART EXPLORER TO APPLY** shows, click it.
-
-* **Names:** click a name, type a new one of up to 20 letters and press **Enter**. An empty name brings the first name back.
-* **SURE?** shows for 3 seconds when a click would replace something: when you load, and when you save over a profile that is not empty.
-* **LAST LOADED** marks the profile you loaded last. It stays there when you change settings afterwards.
-* A profile leaves out the picker tools, the switches for updates, the themes by time of day, all shortcut keys and the **Back to start** switches. These stay as they are. It does hold the theme, your own two colors and your favorites.
-* Before it loads, the mod saves your current settings to `Neon Windows Styler backup (before profile).txt` in **Documents**.
-* The profiles are files in your **Documents** folder: `Neon Windows Styler profile 1.txt` to `profile 4.txt`. You can copy them to another PC.
-
-To turn it off, set **Profiles** to **OFF** on the **PICKER** tab. The files stay.
 
 ### Favorites
 The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the picker. With stars on some tiles, they go through the starred themes only. With no stars, they go through all themes. You can star the ready themes on the page with all themes and your saved themes on **MY THEMES**. **CUSTOM** cannot have a star.
@@ -414,12 +393,12 @@ With a portable copy of Windhawk, a change in the picker may not reach all parts
 ## 6. The HEALTH page
 The HEALTH page shows what is running and what is not. It updates every second. It also saves and restores your settings.
 
-![The HEALTH page: two columns of rows with their states, RUN SETUP at the top left, and the BACKUP, RESTORE and BACK buttons](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/health.jpg)
+![The HEALTH page: two columns of rows with their states, RUN SETUP and PROFILES at the top left, and the BACKUP, RESTORE and BACK buttons](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/health.jpg)
 
 1. Open the picker.
 2. Click **HEALTH**.
 
-Click **BACK** to return to the grid. A click on a tab name opens that tab. **RUN SETUP** opens the questions of the first start again.
+Click **BACK** to return to the grid. A click on a tab name opens that tab. **RUN SETUP** opens the questions of the first start again. **PROFILES** opens the page with your saved setups, see below.
 
 ### SignalRGB
 This row is about the link to the lighting program SignalRGB.
@@ -485,7 +464,7 @@ Each row is one part of the mod.
 | **FAILED TO START** | The switch is on, but the part did not start. | Turn the switch off and on again. If that does not help, restart the PC. Then look at the mod's log in Windhawk. |
 
 ### BACKUP and RESTORE
-**BACKUP** saves your settings, custom colors, saved themes and favorites to the file `Neon Windows Styler backup.txt` in your **Documents** folder.
+**BACKUP** saves your settings, custom colors, saved themes, favorites and the looks of your themes to the file `Neon Windows Styler backup.txt` in your **Documents** folder.
 
 1. Click **BACKUP**.
 2. Wait for **SAVED TO DOCUMENTS**. **COULDN'T SAVE** means the file could not be written.
@@ -502,6 +481,26 @@ Before it restores, the mod saves your current settings to `Neon Windows Styler 
 
 The backup does not hold your picture files, the places you dragged things to, the Windhawk-only setting or the picker's position.
 
+### Profiles
+A profile is your whole setup under one name. Save one before you try things out, and load it to have everything back. There are four, and all work the same.
+
+![The profiles page: four names, each with the day it was saved, LOAD and SAVE](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/profiles.jpg)
+
+1. Set up the mod the way you like it.
+2. Open the picker, click **HEALTH**, then **PROFILES**.
+3. Click **SAVE** beside a name.
+4. To bring it back later, click **LOAD** beside it, and once more when it shows **SURE?**.
+5. If **RESTART EXPLORER TO APPLY** shows, click it.
+
+* **Names:** click a name, type a new one of up to 20 letters and press **Enter**. An empty name brings the first name back.
+* **SURE?** shows for 3 seconds when a click would replace something: when you load, and when you save over a profile that is not empty.
+* **LAST LOADED** marks the profile you loaded last. It stays there when you change settings afterwards.
+* A profile leaves out the picker tools, the switches for updates, the themes by time of day, all shortcut keys and the **Back to start** switches. These stay as they are. It does hold the theme, your own two colors, your favorites and the looks of the ready themes. It does not hold your saved themes or their looks.
+* Before it loads, the mod saves your current settings to `Neon Windows Styler backup (before profile).txt` in **Documents**.
+* The profiles are files in your **Documents** folder: `Neon Windows Styler profile 1.txt` to `profile 4.txt`. You can copy them to another PC.
+
+To turn it off, set **Profiles** to **OFF** on the **PICKER** tab. The files stay.
+
 ## 7. The UPDATES page
 The UPDATES page shows your version, tells you what is new, and installs a newer version for you.
 
@@ -516,7 +515,7 @@ When a newer version is ready, that place glows and shows **UPDATE TO** and the 
 ### Install an update
 1. Save your work.
 2. Read the list of what is new.
-3. Click **UPDATE TO** and the number. The mod downloads the files.
+3. Click **UPDATE TO** and the number. The mod looks once more for the newest version and downloads it.
 4. Windows asks for permission for **Windhawk**. Click **Yes**.
 5. The picker closes, and the taskbar can look plain for a few seconds.
 6. A message says that the new version is installed. This takes up to two minutes.
@@ -635,6 +634,29 @@ The glass is the dark, see-through background of the mod. The corners give its s
 3. Click **Angled corners** to switch between the two corner shapes.
 
 **Glass darkness** changes the tint on the taskbar, Start and the other themed parts, and on the themed app windows. Which apps are themed is set under **Neon look on**. The theme picker and some small popups of the mod keep their own darkness.
+
+### Give a theme its own look
+
+A theme changes the colors and the wallpaper. It can also bring its own style, for example one RGB look for **Joker** and another for **Ice**.
+
+1. Choose the theme.
+2. Set up the style on the tabs, for example **Look** on the **RGB** tab and **Clock style** on the **CLOCK** tab.
+3. On the **THEME** tab, click **REMEMBER LOOK FOR** with the name of your theme.
+
+From now on the look comes with this theme, however you switch: with a click, the theme keys, **RANDOM THEME** or the time of day. All other themes get back the look they had before you switched to this theme.
+
+* **Later changes:** style changes you make while you use the theme stay with it. You do not need to click again.
+* **FORGET LOOK OF** takes the look away. It shows **SURE?** for 3 seconds. Click it again to do it. The theme then uses the normal look of the other themes.
+
+| Comes with the theme | Stays the same for all themes |
+|---|---|
+| The **RGB** tab, and the beat style and visualizer bars on the **RGB FX** tab | **Follow the theme**, **Beat with Spotify**, blinking, volume and heat alert |
+| **Clock style**, weekday color and font, glow and shadow of the desktop clock | The sizes and the place of the clock, and what it shows |
+| **Style**, glow and peak marks of the desktop visualizer | Its size and place |
+| **Taskbar style** and the taskbar animations | The size, the position and the icons of the taskbar |
+| The picture of the cooler screen with its place, size and movement, and its glow and lights | The clock, the gauges and the readouts on the cooler screen |
+
+All switches that turn a whole part on or off also stay as they are.
 
 ### Set up themes by time of day
 
@@ -811,7 +833,31 @@ The row **MOVES IN IT** shows what moves in the picture. Click a name to turn it
 * **SUN**: the sun or the moon glows and has rays.
 * **AIR**: snow, petals, sparks, fireflies or dust.
 
-A dark name was not found, or you turned it off. You can turn on what was not found too. The row is there while the screen **MOVES** and **Auto** is chosen. The mod recognizes colors, shapes and mirror images, not objects, so it can be wrong: turn that part off, or choose another movement.
+A dark name was not found, or you turned it off. You can turn on what was not found too. The row is there while the screen **MOVES** and **Auto** is chosen. The mod recognizes colors, shapes and mirror images, not objects, so it can be wrong: click **FIX THE SCAN**, turn that part off, or choose another movement.
+
+### Fix the scan
+
+1. On the page of the pictures, choose your picture and click **FIX THE SCAN**.
+2. The colors show what the scan found. Click what a place really is, for example **WATER**, and a brush size.
+3. Paint over the wrong place with the mouse. When you let go, the mod looks at the picture again, which takes a second or two.
+
+You do not have to paint exactly. The mod finds the edges by itself, and places in the picture that look the same often join in.
+
+| Color | Button | What moves there |
+|---|---|---|
+| Blue | **SKY** | Clouds and northern lights |
+| Green | **WATER** | Waves and glitter |
+| Yellow | **LIGHTS** | What is bright there glows and flickers |
+| Violet | **SMOKE** | It drifts like smoke or mist |
+| Red | **KEEP STILL** | Nothing |
+| None | **ERASE** | Takes your marks away, and the scan decides again |
+
+* **UNDO** takes back the last stroke, up to 30. **CLEAR MARKS** takes all marks of this picture away: click it, then click **SURE?**.
+* **The mod learns from it.** Your marks are examples for the next pictures you add: what looks like a place you marked is more likely to be judged the same way. Pictures that look different hardly change. It uses the marks of up to 20 pictures.
+* Pictures that the mod already knows stay as they are. To let it look at one again, paint a mark on it.
+* **SMOKE** counts for this picture only.
+* Marks and examples stay on your PC, in `%LOCALAPPDATA%\Neon Windows Styler\Movement`. When you remove a picture, its marks and what the mod learned from them go too.
+* The button is there for your own pictures, not for the theme pictures or a picture with a movement made by hand.
 
 ### Make the movement of a picture by hand
 
@@ -2094,7 +2140,7 @@ A key is one or more of `Ctrl`, `Alt`, `Shift` and `Win`, then one letter, digit
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Setting search** | ON shows the **SEARCH** button in the picker. OFF hides it. | ON or OFF | ON |
-| **Profiles** | ON shows the **PROFILES** button in the picker. OFF hides it; your saved profiles stay on the PC and come back when you turn it on again. | ON or OFF | ON |
+| **Profiles** | ON shows the **PROFILES** button on the **HEALTH** page. OFF hides it; your saved profiles stay on the PC and come back when you turn it on again. | ON or OFF | ON |
 | **First-start setup** | ON shows a few questions the first time the mod runs, and the button on the **HEALTH** page that opens them again. OFF turns both off. | ON or OFF | ON |
 
 ### If it does not work
@@ -2898,6 +2944,18 @@ Windows, Windhawk and SignalRGB keep their own history, such as recently opened 
 
 ## 30. What's new
 
+### 2.26.26
+* **Updates:** one click on **UPDATE TO** now always brings the newest version. Before, it could install an older one first.
+
+### 2.26.25
+* **Your own pictures:** the new page **FIX THE SCAN** lets you paint over what the scan got wrong, such as sky, water or lights. The movement changes at once.
+* **Learning:** the mod uses your marks as examples and gets better at new pictures that look alike. Everything stays on your PC.
+* **SYNTHWAVE:** the rain runs down every window now, to the end of the hall and under the pinball machine.
+
+### 2.26.24
+* **Themes:** a theme can have its own look. Set up the style of your lights, clock, visualizer, taskbar and cooler screen, and click **REMEMBER LOOK FOR** on the **THEME** tab. The look then comes and goes with that theme.
+* **Profiles:** they are on the **HEALTH** page now, with the names **PROFILE 1** to **PROFILE 4**. Your own names and saved profiles stay.
+
 ### 2.26.23
 * **My themes:** a new button, **CREATE NEW THEME**, opens the color wheel, where you choose two colors and save them as a theme.
 
@@ -3077,7 +3135,7 @@ See the **TASKBAR** tab.
 
 * **First-start setup:** a few questions the first time the mod runs. See the theme picker chapter.
 * **Search:** type a word to find any setting. See the theme picker chapter.
-* **Profiles:** save up to four whole setups and bring them back with a click. See the theme picker chapter.
+* **Profiles:** save up to four whole setups and bring them back with a click. See the HEALTH page chapter.
 * **Themes by time of day:** one theme for the day and one for the night. It is off at first. See the **THEME** tab.
 * **Now-playing card:** the song, artist and cover on the desktop, with buttons. It is off at first. See the **MUSIC** tab.
 * **MUSIC tab:** the visualizer moved here from the **SOUND** tab.
