@@ -246,7 +246,7 @@ The first time the mod runs, it asks a few questions. It opens by itself a few s
 
 | Page | What you choose |
 |---|---|
-| 1 Choose a theme | One of the 25 ready themes. It shows at once. |
+| 1 Choose a theme | One of the 26 ready themes. It shows at once. |
 | 2 The desktop | Desktop clock and its style, the weekday and its font, the date and how it is written, 24-hour clock, visualizer and its style, now-playing card, idle screen. |
 | 3 Taskbar and windows | Neon taskbar with its style and position, dock animation and its curve, apps beside the dock, classic look, window borders, snap zones, drag from anywhere and its key. The button **SET UP ZONES** opens the **SNAP ZONES** page. |
 | 4 Font and windows | The font of the names, the look of Start, File Explorer, Settings, Task Manager and notifications, and the color of the Start button. |
@@ -313,6 +313,8 @@ The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the 
 ![The Custom colors page: a color wheel, a brightness bar, the first and second color, APPLY and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/color-wheel.jpg)
 
 **BACK** or **Esc** leaves without saving. You can also type a color code for the chosen color; it counts at its sixth character.
+
+You can keep up to eight pairs of colors as your own themes. Click **SAVE AS THEME**, type a name of up to 14 characters and press **Enter** or click **SAVE**; **Esc** cancels. The new theme is in use at once. **MY THEMES** on the same page shows the saved ones. A click uses one, the star makes it a favorite, and the X deletes it after a second click on **SURE?**. A saved theme works like any other theme: with the theme switch keys, as day or night theme, with your own picture and with **RANDOM THEME**. While one is in use, the **CUSTOM** tile shows its name. Backups hold your saved themes; profiles do not.
 
 ### The settings tabs
 1. Click **SETTINGS**.
@@ -559,12 +561,13 @@ The themes, in order, each with its first and second color:
 | **Aurora** | green and violet | `#00ffa3` | `#7a5cff` |
 | **Deep sea** | deep blue and aqua | `#0047ff` | `#00ffd5` |
 | **Matrix** | green and dark green | `#00ff41` | `#008f11` |
-| **Vaporwave** | pink and blue | `#ff71ce` | `#01cdfe` |
+| **Vaporwave** | hot pink and gold | `#ff2e88` | `#ffb52e` |
 | **Joker** | purple and acid green | `#8f00ff` | `#39ff14` |
 | **Police** | red and blue | `#ff0022` | `#0055ff` |
 | **Ghost** | white and steel gray | `#ffffff` | `#8a9bb0` |
 | **Carbon red** | red and silver | `#ff1a1a` | `#c9c9c9` |
 | **Royal** | royal blue and gold | `#2b4cff` | `#ffcc33` |
+| **Miami Nights** | hot pink and cyan | `#f052a5` | `#29dce6` |
 
 ### Set up your own two colors
 
@@ -665,7 +668,7 @@ The dark glass look with a neon edge, chosen app by app. The colors come from th
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Theme** | Picks the two neon colors that every part of the mod uses. Each click on this row takes the next theme in the order of the theme list above. **Custom** uses your two colors and every other choice is a ready-made pair. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (pink and blue), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold) | Custom |
+| **Theme** | Picks the two neon colors that every part of the mod uses. Each click on this row takes the next theme in the order of the theme list above. **Custom** uses your two colors and every other choice is a ready-made pair. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (hot pink and gold), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold), Miami Nights (hot pink and cyan) | Custom |
 | **Custom color 1** | The first neon color of the **Custom** theme, for example the start of each neon edge. A click opens the color wheel for both colors. It is dim and takes no clicks while another theme is chosen. | A color such as `#b026ff` | `#b026ff` |
 | **Custom color 2** | The second neon color of the **Custom** theme, for example the end of each neon edge. A click opens the color wheel for both colors. It is dim and takes no clicks while another theme is chosen. | A color such as `#2f8bff` | `#2f8bff` |
 | **Text color** | The color of the mod's text. Click it to choose it on the color wheel, or type its code there. It applies to every theme, so pick a light color that reads well on your glass color. | A color such as `#f4f2ff` | `#f4f2ff` |
@@ -680,9 +683,9 @@ The dark glass look with a neon edge, chosen app by app. The colors come from th
 |---|---|---|---|
 | **Change by time** | ON changes the theme when your day and your night start. OFF leaves the theme alone and keeps the one you have now. | ON or OFF | OFF |
 | **Day starts at (hour)** | The hour when the day theme comes, on the 24-hour clock. 7 is 7 in the morning. | 0 to 23 | 7 |
-| **Day theme** | The theme for the day. Each click shows the next theme; the colors of each are in the list of themes in this chapter. **Custom** uses your own two colors. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (pink and blue), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold) | Neon (purple and blue) |
+| **Day theme** | The theme for the day. Each click shows the next theme; the colors of each are in the list of themes in this chapter. **Custom** uses your own two colors. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (hot pink and gold), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold), Miami Nights (hot pink and cyan) | Neon (purple and blue) |
 | **Night starts at (hour)** | The hour when the night theme comes, on the 24-hour clock. 20 is 8 in the evening. | 0 to 23 | 20 |
-| **Night theme** | The theme for the night, chosen in the same way as the day theme. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (pink and blue), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold) | Deep sea (deep blue and aqua) |
+| **Night theme** | The theme for the night, chosen in the same way as the day theme. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (hot pink and gold), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold), Miami Nights (hot pink and cyan) | Deep sea (deep blue and aqua) |
 
 ### Every setting: Classic look
 
@@ -732,20 +735,29 @@ The mod can show a picture on each screen, between the Windows background and th
 3. Click **WINDOWS BACKGROUND**, **THEME PICTURE** or one of your own pictures. It shows at once.
 
 * **OPEN FOLDER** opens `Pictures\Neon Windows Styler\Wallpapers`. Put your PNG, JPG, JPEG, BMP or WebP pictures there.
-* The theme pictures are in its folder `Themes`. That folder belongs to the mod, and the uninstaller deletes it: put your own pictures beside it, not in it. Each has the name of its theme, such as `neon.jpg`, with a second file such as `neon.map.png` that tells the movement where things are. The mod downloads these files by itself after you turn **Mod wallpaper** on.
+* The theme pictures are in its folder `Themes`. That folder belongs to the mod, and the uninstaller deletes it: put your own pictures beside it, not in it. Each has the name of its theme, such as `neon.jpg`, with files such as `neon.map.png` and `neon.map.txt` that tell the movement what is where. The mod downloads these files, about 45 MB, by itself after you turn **Mod wallpaper** on.
 * To give a theme your own picture, choose that theme, open this page, click your picture and then **USE FOR** at the bottom right. Every screen on **THEME PICTURE** then shows it with that theme. **RESET** at the same place brings the mod's picture back. Your file is not changed.
-* **THEME PICTURE** changes with the theme. The **Custom** theme and a theme without a picture show the Windows background, unless you gave them your own.
+* **THEME PICTURE** changes with the theme. The **Custom** theme shows the Windows background, unless you gave it your own picture.
 * A picture fills the screen. What does not fit is cut off at the sides or at the top and bottom.
 
 #### Movement
 
-The pictures move: rain, light trails, fireflies, snow, a rolling neon grid or bubbles. Each theme picture has its own movement, such as rain and flickering signs for **NEON**.
+The pictures are alive: lava runs, water glitters, clouds and smoke drift, lamps flicker, and rain, snow, petals or embers fall. Each theme picture has its own movement.
 
-![The six theme pictures: NEON, TAILLIGHT, NIGHT VISION, ICE, SYNTHWAVE and TOXIC](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wallpapers.jpg)
+![The theme pictures, one for each theme](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wallpapers.jpg)
 
-* To change it, open the page with **SET UP**, choose the screen and its picture, then click a name in the row **MOVEMENT**. The choice belongs to that picture, so each of your own pictures can have another one. **Nothing** keeps the picture still.
-* One of your own pictures has the movement of the current theme until you choose one.
+* To turn the movement on or off for one screen, open the page with **SET UP** and click **MOVES** or **STILL** beside the name of that screen. **Movement** on the **DESKTOP** tab is the switch for all of them: when it is off, no screen moves. A screen on **STILL** stays still when you turn it on again.
+* To choose another movement, choose the screen and its picture, then click a name in the row **MOVEMENT**. The choice belongs to that picture, so each of your own pictures can have another one. **Nothing** keeps the picture still.
+* **Auto** is the movement made for the picture. A picture without one, such as your own, has a movement that fits the current theme. With the **Custom** theme it stays still.
 * The movement stops by itself during games and full-screen programs, on a screen that a maximized window covers, and while the PC is locked or not in use. The picture then stands still and uses almost no processor time.
+
+#### Give your own picture its own movement
+
+The movement of a picture is in two files beside it. They have its name, such as `lake.map.png` and `lake.map.txt` for `lake.jpg`. The page does not show them as pictures. The ones of the theme pictures are good examples: they are in the folder `Themes`.
+
+* `lake.map.png` shows where things are. It can be up to 4096 pixels wide and has two halves, one above the other, each with the shape of the picture. In the upper half red is what shines, green is what is near (black is the sky), and blue is water. In the lower half red and green are the direction in which something flows: 128 stands still, more is right or down, less is left or up. Blue is mist or smoke.
+* `lake.map.txt` says what moves, one thing on each line, such as `water= 1 0.9 0.3` or `move= snow 0 1 0 1 1 1 1 1 1`.
+* Without the text file, a map has only the upper half. The movements in the row then use it to hide what is behind something near.
 
 ### Mouse pointers
 
@@ -2803,6 +2815,29 @@ Do not install again before the restart.
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
 ## 29. What's new
+
+### 2.26.18
+* **Themes:** **Vaporwave** is hot pink and gold now, like its picture.
+* **Themes:** deleting a saved theme that is in use brings your own two **CUSTOM** colors back.
+* **Wallpaper:** new pictures: a glowing ice cave for **Ice**, an arcade in the rain for **Synthwave**, an icebreaker for **Arctic** and a sharper valley for **Sakura**.
+* **Wallpaper:** a picture file made by somebody else can no longer make the screen flash at normal speed and strength.
+
+### 2.26.17
+* **Themes:** save your two custom colors as a theme of your own. Click **CUSTOM**, then **SAVE AS THEME**, and type a name. Up to eight fit.
+* **Wallpaper:** the pictures of **Ice**, **Synthwave**, **Arctic**, **Sakura** and **Vaporwave** are sharper.
+* **Wallpaper:** the street of **Miami Nights** moves calmly and without dark spots, the city lights of **Taillight** glow, haze drifts over the moon of **Night Vision**, and **Royal** has a clearer moon.
+
+### 2.26.16
+* **Wallpaper:** the blue lamp in the **Police** picture stays blue when it dims.
+
+### 2.26.15
+* **Wallpaper:** every theme has its own picture now, and all of them are alive: lava runs, water glitters, smoke and clouds drift, lamps flicker.
+* **Wallpaper:** turn the movement on or off for each screen, with **MOVES** and **STILL** on the wallpaper page.
+* **Wallpaper:** two new movements: **Embers**, and **Auto**, the one made for the picture.
+* **Themes:** a new theme, **Miami Nights**, in hot pink and cyan.
+
+### 2.26.14
+* **Wallpaper:** a new movement, **Petals**: cherry blossom drifts across the picture, with a gust of wind every half minute. A picture of your own for the **SAKURA** theme has it from the start.
 
 ### 2.26.13
 * **Wallpaper:** the pictures move: rain, light trails, fireflies, snow, a neon grid or bubbles. Each theme picture has its own movement, and you can choose one for each of your pictures on the wallpaper page. Strength, speed and the pauses are on the **DESKTOP** tab.
