@@ -13,36 +13,37 @@ Neon Windows Styler gives Windows 11 a dark glass look with a thin two-color neo
 5. The theme picker: the window where you change things.
 6. The HEALTH page: what is running, and what each message means.
 7. The UPDATES page: your version, what is new, and how to install it.
-8. COLORS: theme colors, glass and picker keys.
-9. APPS: which Windows apps get the look, Start menu size, launcher wheel, download watcher, and the main switch for the desktop parts.
+8. THEME: theme, colors, glass, font, day and night theme, Classic look and which Windows apps get the neon look.
+9. DESKTOP: wallpaper, mouse pointers and power buttons.
 10. CLOCK: desktop clock.
-11. IDLE: idle screen and boot intro.
-12. SOUND: volume popup and sound device switching.
+11. IDLE + INTRO: idle screen, its clock size and boot intro.
+12. POPUPS: volume popup, sound device switching, lock key popup and download watcher.
 13. MUSIC: now-playing card and desktop visualizer.
 14. WINDOWS: snap zones, drag from anywhere, window borders.
-15. POWER: power buttons on the desktop.
-16. DOCK: growing taskbar icons, taskbar animations and Start button.
-17. TASKBAR: taskbar look, style, position and monitors, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
+15. START: Start menu size, Start button and launcher wheel.
+16. TASKBAR: taskbar look, style, position and monitors, size, tray icons, apps beside the dock, middle-click to end task, Run as administrator.
+17. DOCK: growing taskbar icons and taskbar animations.
 18. GAME: game mode.
-19. RGB: PC lights through SignalRGB.
-20. RGB FX: light effects.
-21. LCD: the screen on a liquid cooler.
-22. Things without a setting: parts that have no switch of their own.
-23. The setting that is only in Windhawk.
-24. All hotkeys and mouse actions.
-25. Troubleshooting: general problems.
-26. Questions and answers.
-27. Back up, update and remove.
-28. What's new.
-29. Credits.
+19. PICKER: the shortcut keys and the tools of the theme picker.
+20. RGB: PC lights through SignalRGB.
+21. RGB FX: light effects.
+22. LCD: the screen on a liquid cooler.
+23. Things without a setting: parts that have no switch of their own.
+24. The setting that is only in Windhawk.
+25. All hotkeys and mouse actions.
+26. Troubleshooting: general problems.
+27. Questions and answers.
+28. Back up, update and remove.
+29. What's new.
+30. Credits.
 
 | I want to ... | Go to |
 |---|---|
 | Install the mod | Install |
-| Change the colors | COLORS |
+| Change the colors | THEME |
 | Move or change the desktop clock | CLOCK |
 | Split my screen into zones | WINDOWS |
-| Move the shut down and restart buttons | POWER |
+| Move the shut down and restart buttons | DESKTOP |
 | Change the taskbar's shape, place or size, or hide a tray icon | TASKBAR |
 | Make my lights follow the theme | RGB |
 | Use the screen on my cooler | LCD |
@@ -67,7 +68,7 @@ Optional, for extra features:
 | SignalRGB | PC lights in your theme colors. See the **RGB** and **RGB FX** tabs. |
 | A liquid cooler with a screen that SignalRGB controls | A neon clock, temperatures and your pictures on that screen. See the **LCD** tab. |
 | Spotify, the desktop app | Lights that beat to the music. See the **RGB FX** tab. |
-| Argus, a task manager (argustask.com) | Argus gets your theme. See the **APPS** tab. |
+| Argus, a task manager (argustask.com) | Argus gets your theme. See the **THEME** tab. |
 
 The kit already holds the neon mouse cursors. You do not need to get them.
 
@@ -172,11 +173,11 @@ Open the picker with **Ctrl+Win+Alt+P**. It stays open until you click the **X**
 
 **Then check what can surprise you.** These are on from the start.
 
-1. **Volume popup:** the neon popup takes the place of the Windows one. To get the Windows popup back, set **Replace Windows popup** to **OFF** on the **SOUND** tab.
-2. **Idle screen:** when you do not touch the PC for a while, a dark screen with a clock covers the main screen. A key or the mouse closes it. Change it on the **IDLE** tab.
+1. **Volume popup:** the neon popup takes the place of the Windows one. To get the Windows popup back, set **Replace Windows popup** to **OFF** on the **POPUPS** tab.
+2. **Idle screen:** when you do not touch the PC for a while, a dark screen with a clock covers the main screen. A key or the mouse closes it. Change it on the **IDLE + INTRO** tab.
 3. **Power buttons:** round buttons for the bin, shut down and restart stand at the bottom right of the desktop. **Click twice** is on, so one click by accident does nothing. Keep it on.
 4. **Snap zones:** hold **Shift** while you drag a window by its title bar, and three equal zones show on the main screen. Change them on the **SNAP ZONES** page, which you open from the **WINDOWS** tab.
-5. **Launcher wheel:** the **Back** side button of the mouse opens it when you hold it. Change the button on the **APPS** tab.
+5. **Launcher wheel:** the **Back** side button of the mouse opens it when you hold it. Change the button on the **START** tab.
 
 **Good things that are off at first.** Turn them on when you want them.
 
@@ -186,18 +187,18 @@ Open the picker with **Ctrl+Win+Alt+P**. It stays open until you click the **X**
 | The neon face on a cooler screen | **LCD** tab, **Neon face on the screen** |
 | A card with the song that plays | **MUSIC** tab, **Now-playing card** |
 | Shapes that move with the sound | **MUSIC** tab, **Visualizer** |
-| A day theme and a night theme | **COLORS** tab, **Change by time** |
+| A day theme and a night theme | **THEME** tab, **Change by time** |
 | Drag a window from any point inside it | **WINDOWS** tab, **Drag from anywhere** |
 | Windows beside the taskbar icons | **TASKBAR** tab, **Apps beside the dock** |
 | End an app with a middle click | **TASKBAR** tab, **Middle-click ends task** |
-| A neon title when you sign in | **IDLE** tab, **Boot intro** |
+| A neon title when you sign in | **IDLE + INTRO** tab, **Boot intro** |
 
 **Then make it yours.**
 
-1. Press **Esc** to go back to the color tiles. Click a tile, or see the **COLORS** tab.
-2. Set the clock on the **CLOCK** tab, and the idle screen on the **IDLE** tab.
+1. Press **Esc** to go back to the color tiles. Click a tile, or see the **THEME** tab.
+2. Set the clock on the **CLOCK** tab, and the idle screen on the **IDLE + INTRO** tab.
 3. Set the taskbar size on the **TASKBAR** tab, and the growing icons on the **DOCK** tab.
-4. Try the launcher wheel: hold the **Back** side button of your mouse, or **Ctrl+Alt+Z**. See the **APPS** tab.
+4. Try the launcher wheel: hold the **Back** side button of your mouse, or **Ctrl+Alt+Z**. See the **START** tab.
 5. For middle-click to end task, turn on **Middle-click ends task** on the **TASKBAR** tab, and **End task** in Windows: **Settings**, **System**, **For developers**.
 6. When you are happy, click **BACK**, then **HEALTH**, then **BACKUP**.
 
@@ -210,7 +211,7 @@ The theme picker is the mod's own window. You choose colors and change settings 
 1. Hold **Ctrl**, **Win** and **Alt**, then press **P**.
 2. The picker opens on the grid of color themes.
 
-Pressing the keys again brings an open picker to the front. It does not close it. You can change the keys on the **COLORS** tab.
+Pressing the keys again brings an open picker to the front. It does not close it. You can change the keys on the **PICKER** tab.
 
 If the picker does not open:
 
@@ -261,7 +262,7 @@ On page 5 a live picture under the picker shows what your lights do. Click a nam
 
 ![Page 5 of the setup with the look Rings chosen, and the live picture of the lights under it](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/setup-lights.jpg)
 
-All of these are normal settings. You can change them later on their own tabs. To run the setup again, click **HEALTH**, then **RUN SETUP**. To turn it off, set **First-start setup** to **OFF** on the **COLORS** tab.
+All of these are normal settings. You can change them later on their own tabs. To run the setup again, click **HEALTH**, then **RUN SETUP**. To turn it off, set **First-start setup** to **OFF** on the **PICKER** tab.
 
 The setup does not open by itself on a PC where you already changed something in the picker.
 
@@ -277,7 +278,7 @@ The setup does not open by itself on a PC where you already changed something in
 * **Backspace** deletes a letter. **Esc** empties the text, and a second **Esc** goes back.
 * When there are more than 12 results, turn the mouse wheel or click **<** and **>**.
 
-To turn it off, set **Setting search** to **OFF** on the **COLORS** tab.
+To turn it off, set **Setting search** to **OFF** on the **PICKER** tab.
 
 ### Profiles
 A profile is your whole setup under one name, for example one for work and one for games. There are four.
@@ -297,7 +298,7 @@ A profile is your whole setup under one name, for example one for work and one f
 * Before it loads, the mod saves your current settings to `Neon Windows Styler backup (before profile).txt` in **Documents**.
 * The profiles are files in your **Documents** folder: `Neon Windows Styler profile 1.txt` to `profile 4.txt`. You can copy them to another PC.
 
-To turn it off, set **Profiles** to **OFF** on the **COLORS** tab. The files stay.
+To turn it off, set **Profiles** to **OFF** on the **PICKER** tab. The files stay.
 
 ### Favorites
 The theme switch keys, **Ctrl+Alt+P**, go to the next theme without opening the picker. With stars on some tiles, they go through the starred themes only. With no stars, they go through all themes.
@@ -400,8 +401,8 @@ This is a helper script that the install kit adds for SignalRGB users. It restar
 | State | Meaning | What to do |
 |---|---|---|
 | **OK** | The keys work. | Nothing. |
-| **OFF** | The feature is off. For **Sound**, it can also mean that no keys are set. | Turn the feature on. **Wheel** is on the **APPS** tab. **Sound** needs **Clock, idle screen, popups** on the **APPS** tab and keys on the **SOUND** tab. |
-| **TAKEN BY ANOTHER APP** | Another program uses the same keys. | Choose other keys. **Theme** and **Picker** keys are on the **COLORS** tab, **Wheel** keys on **APPS**, **Sound** keys on **SOUND**. |
+| **OFF** | The feature is off. For **Sound**, it can also mean that no keys are set. | Turn the feature on. **Wheel** is on the **START** tab. **Sound** needs **Clock, idle screen, popups** on the **THEME** tab and keys on the **POPUPS** tab. |
+| **TAKEN BY ANOTHER APP** | Another program uses the same keys. | Choose other keys. **Theme** and **Picker** keys are on the **PICKER** tab, **Wheel** keys on **START**, **Sound** keys on **POPUPS**. |
 
 ### Taskbar, Start, Explorer
 This row always says **SEE WINDHAWK LOG**. It is not an error. The page cannot check the look of these parts. If they look wrong, open this mod's log in Windhawk.
@@ -411,22 +412,22 @@ Each row is one part of the mod.
 
 | Row | Its switch |
 |---|---|
-| **Download watcher** | **APPS** tab, **Download watcher** |
+| **Download watcher** | **POPUPS** tab, **Download watcher** |
 | **Middle-click end task** | **TASKBAR** tab, **Middle-click ends task** |
-| **Clock, idle, volume** | **APPS** tab, **Clock, idle screen, popups** |
-| **Themes by time** | **COLORS** tab, **Change by time** |
+| **Clock, idle, volume** | **THEME** tab, **Clock, idle screen, popups** |
+| **Themes by time** | **THEME** tab, **Change by time** |
 | **Drag from anywhere** | **WINDOWS** tab, **Drag from anywhere** |
 | **Apps beside the dock** | **TASKBAR** tab, **Apps beside the dock** |
-| **Wallpaper** | **COLORS** tab, **Mod wallpaper** |
+| **Wallpaper** | **DESKTOP** tab, **Mod wallpaper** |
 | **Snap zones** | **WINDOWS** tab, **Snap zones** |
 | **Window borders** | **WINDOWS** tab, **Window borders** |
-| **Power and uptime** | **POWER** tab, **Power buttons** |
-| **Cursors** | **APPS** tab, **Mouse cursors** |
+| **Power and uptime** | **DESKTOP** tab, **Power buttons** |
+| **Mouse pointers** | **DESKTOP** tab, **Mouse pointers** |
 | **Game mode** | **GAME** tab, **Game mode** |
-| **Launcher wheel** | **APPS** tab, **Launcher wheel** |
+| **Launcher wheel** | **START** tab, **Launcher wheel** |
 | **Theme hotkeys** | Only in Windhawk, see below |
 | **SignalRGB sync** | **RGB** tab, **Follow the theme** |
-| **Boot intro** | **IDLE** tab, **Boot intro** |
+| **Boot intro** | **IDLE + INTRO** tab, **Boot intro** |
 | **Visualizer** | **MUSIC** tab, **Visualizer** |
 | **Now-playing card** | **MUSIC** tab, **Now-playing card** |
 
@@ -457,7 +458,7 @@ The backup does not hold your picture files, the places you dragged things to, t
 ## 7. The UPDATES page
 The UPDATES page shows your version, tells you what is new, and installs a newer version for you.
 
-![The UPDATES page: your version, the list of what is new, the button UPDATE TO, and the buttons REPORT A PROBLEM and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/updates.jpg)
+![The UPDATES page: the switches at the top, your version, the button CHECK NOW, and the buttons BACK TO, REPORT A PROBLEM and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/updates.jpg)
 
 ### Open it
 1. Open the picker.
@@ -516,15 +517,15 @@ The version you left is not announced again. You can still install it from this 
 * Every update is signed by the author. The mod checks the signature before it shows an update, and again before it installs one.
 * An older version is refused, except the one you go back to with the button.
 
-## 8. COLORS
+## 8. THEME
 
-This tab sets the colors of the whole mod: the theme, the text and the dark glass behind it. A theme is a pair of neon colors that all parts use together. The tab also sets the corner shape, the two shortcut keys for themes, the tools of the picker, and a day and a night theme.
+This tab sets how the mod looks: the theme, the text, the dark glass and the font. It also sets a day and a night theme, the Classic look and which parts of Windows get the neon look.
 
-![COLORS tab with the theme and glass rows at the left and the two shortcut key rows at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-colors.jpg)
+![The THEME tab with the groups Theme, Themes by time of day, Classic look and Neon look on](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-theme.jpg)
 
-**You need:** Nothing else. The two shortcut keys need **Theme hotkeys switch the color theme** to be on, which it is at the start. That switch is only in Windhawk.
+**You need:** Nothing else.
 
-All changes on this tab show at once, except that the time of day can take up to 20 seconds. Only **Classic look** can need **RESTART EXPLORER TO APPLY**. The task manager Argus is the exception: close and reopen it to see a new theme or text color.
+Most changes show at once. The time of day can take up to 20 seconds. **Start and search**, **File Explorer**, **Settings app**, **Task Manager**, **Notifications** under **Neon look on**, **Classic look** and **Right-click menus** can need **RESTART EXPLORER TO APPLY**. That button appears when you click one of them. It closes your open folder windows and the Settings app. The task manager Argus is the exception: close and reopen it to see a new theme or text color.
 
 ### Set up a theme
 
@@ -532,7 +533,7 @@ A theme recolors every part of the mod in one step.
 
 1. Press **Ctrl+Win+Alt+P** to open the picker.
 2. Click a tile on the first screen.
-3. Or click **SETTINGS**, then **COLORS**, then click the **Theme** row until you see the theme you want.
+3. Or click **SETTINGS**, then **THEME**, then click the **Theme** row until you see the theme you want.
 
 The themes, in order, each with its first and second color:
 
@@ -567,7 +568,7 @@ The themes, in order, each with its first and second color:
 
 ### Set up your own two colors
 
-The **Custom** theme uses two colors that you choose. The **Custom** tile on the first screen opens a color wheel, see the theme picker chapter. While **Theme** is **Custom**, the rows **Custom color 1** and **Custom color 2** on the **COLORS** tab open the same wheel.
+The **Custom** theme uses two colors that you choose. The **Custom** tile on the first screen opens a color wheel, see the theme picker chapter. While **Theme** is **Custom**, the rows **Custom color 1** and **Custom color 2** on the **THEME** tab open the same wheel.
 
 How to type a color on the wheel:
 
@@ -581,11 +582,26 @@ How to type a color on the wheel:
 
 The glass is the dark, see-through background of the mod. The corners give its shape.
 
-1. On the **COLORS** tab, click the plus or minus at **Glass darkness**. You can also click the number and type one.
+1. On the **THEME** tab, click the plus or minus at **Glass darkness**. You can also click the number and type one.
 2. Lower values show more of what is behind. Higher values make text easier to read.
 3. Click **Angled corners** to switch between the two corner shapes.
 
-**Glass darkness** changes the tint on the taskbar, Start and the other themed parts, and on the themed app windows. Which apps are themed is set on the **APPS** tab. The theme picker and some small popups of the mod keep their own darkness.
+**Glass darkness** changes the tint on the taskbar, Start and the other themed parts, and on the themed app windows. Which apps are themed is set under **Neon look on**. The theme picker and some small popups of the mod keep their own darkness.
+
+### Set up themes by time of day
+
+The mod can use one theme for the day and another one for the night.
+
+1. On the **THEME** tab, set **Change by time** to **ON**.
+2. Set **Day starts at (hour)** and **Night starts at (hour)**. The hours go from 0 to 23, so 20 is 8 in the evening.
+3. Click **Day theme** and **Night theme** until each shows the theme you want.
+
+* The theme changes when the day or the night starts. After the PC was off or asleep, it is set when the PC runs again.
+* You can still pick any theme yourself. Your pick stays until the next change of day and night.
+* The night can go past midnight, for example from 20 to 7. The day can too, for example from 22 to 6 if you work at night.
+* The same hour in both rows means that it is always day.
+* A theme set by the time shows no name on the screen, so it does not disturb a game or a film.
+* When you turn **Change by time** off, the theme you have now stays.
 
 ### Classic look
 
@@ -595,7 +611,7 @@ The Classic look gives Windows the shine and the shapes of Windows 7 in the colo
 
 #### Set it up
 
-1. Open the picker, click **SETTINGS**, then **COLORS**.
+1. Open the picker, click **SETTINGS**, then **THEME**.
 2. Set **Classic look** to **ON**.
 3. If **RESTART EXPLORER TO APPLY** appears, click it. It closes your open folder windows.
 
@@ -605,14 +621,14 @@ You can also turn it on in the first-start setup, on page **3 OF 5**.
 
 **Classic look** is the main switch. While it is off, everything looks as it did before and the other Classic switches are dim. The other switches are on already and **Start menu** is set to **Glossy**, so the main switch shows the whole look at once.
 
-* **Right-click menus** (**APPS** tab): right-clicking the desktop, a file or a folder opens the full classic menu, glossy and with a neon edge. Other menus of Windows itself get the look too. Jump lists, the menus of the taskbar buttons, get a neon edge and glossy rows.
-* **Notifications** (**APPS** tab): notifications, Quick Settings and the calendar get classic corners and a bright upper edge.
-* **Start menu** (**APPS** tab): **Glossy** adds the shine and the classic corners to Start and search. **None** leaves them as they are.
+* **Right-click menus** (**THEME** tab): right-clicking the desktop, a file or a folder opens the full classic menu, glossy and with a neon edge. Other menus of Windows itself get the look too. Jump lists, the menus of the taskbar buttons, get a neon edge and glossy rows.
+* **Notifications** (**THEME** tab): notifications, Quick Settings and the calendar get classic corners and a bright upper edge.
+* **Start menu** (**THEME** tab): **Glossy** adds the shine and the classic corners to Start and search. **None** leaves them as they are.
 * **Classic taskbar** (**TASKBAR** tab): a glossy bar from edge to edge, with its buttons at the left and a title beside each icon.
-* **Start orb** (**DOCK** tab): a round glass Start button with a neon ring.
-* **Explorer and app windows** (**WINDOWS** tab): File Explorer, Settings and Task Manager get classic corners, glossy buttons and rows.
+* **Start orb** (**START** tab): a round glass Start button with a neon ring.
+* **App windows** (**THEME** tab): File Explorer, Settings and Task Manager get classic corners, glossy buttons and rows.
 
-A switch is also dim while its neon part is off. For example, **Classic taskbar** needs **Neon taskbar**, and **Start orb** needs **Dock and Start**. **Explorer and app windows** needs at least one of **File Explorer**, **Settings app** and **Task Manager**.
+A switch is also dim while its neon part is off. For example, **Classic taskbar** needs **Neon taskbar**, and **Start orb** needs **Dock and Start**. **App windows** needs at least one of **File Explorer**, **Settings app** and **Task Manager**.
 
 **Right-click menus** needs **RESTART EXPLORER TO APPLY**. So does **Classic look** while that switch is on. The other Classic switches change without it.
 
@@ -630,42 +646,26 @@ The classic taskbar has no dock. **Apps beside the dock**, the zoom of the dock 
 * The window frames and title bars of other programs.
 * The layout of the Windows 11 Start menu. **Glossy** changes only how it looks.
 
-### Use the theme keys
+### Neon look
 
-1. On the first screen of the picker, click the star on each tile you like.
-2. Press **Ctrl+Alt+P** anywhere in Windows. The next starred theme is applied, and its name shows for a moment near the bottom of the main screen.
+The dark glass look with a neon edge, chosen app by app. The colors come from the theme. The taskbar has its own switch on the **TASKBAR** tab.
 
-To change one of the two keys:
+#### Set it up
 
-1. On the **COLORS** tab, click the value of **Theme switch** or **Open this picker**.
-2. Delete the old text and type the new keys as words, for example `Ctrl+Alt+T`. Do not press the keys themselves.
-3. Press **Enter**.
+1. Set the switch of each app you want to **ON**.
+2. If **RESTART EXPLORER TO APPLY** appears, click it.
+3. Open the app to see the result.
 
-A key is one or more of `Ctrl`, `Alt`, `Shift` and `Win`, then one letter, digit or `F1` to `F24`, joined with `+`. A single letter or digit alone means **Ctrl+Alt** and that character. Text that cannot be read as a key is dropped and the old key stays.
+#### Use it
 
-**TAKEN** behind a key means that Windows did not let the mod have it, because another program already uses it. The key does nothing for the mod until you choose another one. Giving both rows the same keys also marks one as **TAKEN**. The **HEALTH** page shows the same state as **TAKEN BY ANOTHER APP**.
-
-### Set up themes by time of day
-
-The mod can use one theme for the day and another one for the night.
-
-1. On the **COLORS** tab, set **Change by time** to **ON**.
-2. Set **Day starts at (hour)** and **Night starts at (hour)**. The hours go from 0 to 23, so 20 is 8 in the evening.
-3. Click **Day theme** and **Night theme** until each shows the theme you want.
-
-* The theme changes when the day or the night starts. After the PC was off or asleep, it is set when the PC runs again.
-* You can still pick any theme yourself. Your pick stays until the next change of day and night.
-* The night can go past midnight, for example from 20 to 7. The day can too, for example from 22 to 6 if you work at night.
-* The same hour in both rows means that it is always day.
-* A theme set by the time shows no name on the screen, so it does not disturb a game or a film.
-* When you turn **Change by time** off, the theme you have now stays.
+* **Task Manager** with Argus: Argus is another task manager (argustask.com). Close and reopen it after you turn the switch on or change the theme. Its see-through background shows only when Argus uses its dark theme.
+* **Clock, idle screen, popups** is the main switch for the extras on the desktop: the clock, the idle screen, the volume popup, the lock key popup and sound switching.
 
 ### Every setting: Theme
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Theme** | Picks the two neon colors that every part of the mod uses. Each click on this row takes the next theme in the order of the theme list above. **Custom** uses your two colors and every other choice is a ready-made pair. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (pink and blue), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold) | Custom |
-| **Classic look** | ON gives Windows the shine and shapes of Windows 7 in the colors of your theme. OFF keeps the normal look of the mod. It needs **RESTART EXPLORER TO APPLY** while **Right-click menus** is on. | ON or OFF | OFF |
 | **Custom color 1** | The first neon color of the **Custom** theme, for example the start of each neon edge. A click opens the color wheel for both colors. It is dim and takes no clicks while another theme is chosen. | A color such as `#b026ff` | `#b026ff` |
 | **Custom color 2** | The second neon color of the **Custom** theme, for example the end of each neon edge. A click opens the color wheel for both colors. It is dim and takes no clicks while another theme is chosen. | A color such as `#2f8bff` | `#2f8bff` |
 | **Text color** | The color of the mod's text. Click it to choose it on the color wheel, or type its code there. It applies to every theme, so pick a light color that reads well on your glass color. | A color such as `#f4f2ff` | `#f4f2ff` |
@@ -673,21 +673,6 @@ The mod can use one theme for the day and another one for the night.
 | **Glass darkness** | How strongly the glass color covers what is behind it, on the taskbar, Start and the themed app windows. 0 is clear with no tint and 100 is solid. The theme picker itself always stays almost solid. | 0 to 100, step 5 | 72 |
 | **Angled corners** | **ON** gives two small and two large corners: top left and bottom right are small, the other two are large. **OFF** rounds all four corners evenly. | ON or OFF | ON |
 | **Font** | The font of the neon taskbar, and also of the picker, the launcher wheel, the download cards and the power and uptime widget. Click the value and choose from the list. | A list of the installed fonts | `Bahnschrift` |
-
-### Every setting: Shortcut keys
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Theme switch** | The keys that switch to the next starred theme from anywhere in Windows. With no star, they switch to the next theme in the list. An emptied row goes back to Ctrl+Alt+P. | Keys such as `Ctrl+Alt+P` | `Ctrl+Alt+P` |
-| **Open this picker** | The keys that open the theme picker from anywhere in Windows. This row cannot be left empty. | Keys such as `Ctrl+Win+Alt+P` | `Ctrl+Win+Alt+P` |
-
-### Every setting: Picker tools
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Setting search** | ON shows the **SEARCH** button in the picker. OFF hides it. | ON or OFF | ON |
-| **Profiles** | ON shows the **PROFILES** button in the picker. OFF hides it; your saved profiles stay on the PC and come back when you turn it on again. | ON or OFF | ON |
-| **First-start setup** | ON shows a few questions the first time the mod runs, and the button on the **HEALTH** page that opens them again. OFF turns both off. | ON or OFF | ON |
 
 ### Every setting: Themes by time of day
 
@@ -699,66 +684,17 @@ The mod can use one theme for the day and another one for the night.
 | **Night starts at (hour)** | The hour when the night theme comes, on the 24-hour clock. 20 is 8 in the evening. | 0 to 23 | 20 |
 | **Night theme** | The theme for the night, chosen in the same way as the day theme. | Custom, Neon (purple and blue), Taillight (red and orange), Night vision (green and teal), Ice (cyan and white), Synthwave (hot pink and cyan), Toxic (lime and purple), Gold rush (gold and orange), Arctic (white and deep blue), Crimson (red and white), Sakura (pink and lavender), Ocean (teal and blue), Boost (electric blue and orange), Fire and ice (orange-red and ice blue), Lava (red and molten amber), Sunset (coral and violet), Copper (copper and cream), Aurora (green and violet), Deep sea (deep blue and aqua), Matrix (green and dark green), Vaporwave (pink and blue), Joker (purple and acid green), Police (red and blue), Ghost (white and steel gray), Carbon red (red and silver), Royal (royal blue and gold) | Deep sea (deep blue and aqua) |
 
-### If it does not work
-
-* **Menus look like normal Windows menus.** Windows draws them itself with high contrast, in a remote desktop session, or while another menu tool runs, such as StartAllBack or TranslucentFlyouts.
-* **Classic look turned itself off.** This is a safety stop: it happens when the desktop starts three times within two minutes. Turn it on again. If it happens again, leave it off.
-* **The theme changes by itself.** **Change by time** is **ON**. Turn it off, or choose other themes for the day and the night.
-* **The day or night theme does not come.** Wait 20 seconds. Check the hours: they use the 24-hour clock, and your PC's own time counts.
-
-* **The picker does not open with its keys.** In Windhawk, open this mod's **Settings** tab. Check that **Theme hotkeys switch the color theme** is on. If it is on, another program may use the keys: type other keys into **Theme picker keys** there.
-* **A key shows TAKEN.** Type a different combination, or close the program that uses it and then change any setting of the mod.
-* **The theme key always gives the same theme.** Only that theme has a star. Star more themes, or remove the star.
-* **Custom color 1 and Custom color 2 are dim.** Choose the **Custom** theme first.
-* **A color you typed does not show.** It must be six characters from `0` to `9` and `a` to `f`. Otherwise the start color of that row is used.
-
-### Wallpaper
-
-The mod can show a picture on each screen, between the Windows background and the desktop icons. Your Windows wallpaper setting stays as it is. When you turn **Mod wallpaper** off, your Windows background shows again.
-
-1. On the **COLORS** tab, click **SET UP** beside **Pictures**.
-2. Click the screen at the top. The main screen is open at first.
-3. Click **WINDOWS BACKGROUND**, **THEME PICTURE** or one of your own pictures. It shows at once.
-
-* **OPEN FOLDER** opens `Pictures\Neon Windows Styler\Wallpapers`. Put your PNG, JPG, JPEG, BMP or WebP pictures there.
-* The theme pictures are in its folder `Themes`. That folder belongs to the mod, and the uninstaller deletes it: put your own pictures beside it, not in it. Each has the name of its theme, such as `neon.png` or `nightVision.jpg`.
-* To give a theme your own picture, choose that theme, open this page, click your picture and then **USE FOR** at the bottom right. Every screen on **THEME PICTURE** then shows it with that theme. **RESET** at the same place brings the mod's picture back. Your file is not changed.
-* **THEME PICTURE** changes with the theme. The **Custom** theme and a theme without a picture show the Windows background, unless you gave them your own.
-* A picture fills the screen. What does not fit is cut off at the sides or at the top and bottom.
-
-### Every setting: Wallpaper
+### Every setting: Classic look
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Mod wallpaper** | ON shows the chosen pictures. OFF shows your Windows background. A click on a picture on the page also turns it on. | ON or OFF | OFF |
-| **Pictures** | Opens the page where you choose the picture of each screen. | SET UP | The theme's picture on every screen |
+| **Classic look** | ON gives Windows the shine and shapes of Windows 7 in the colors of your theme. OFF keeps the normal look of the mod. It needs **RESTART EXPLORER TO APPLY** while **Right-click menus** is on. | ON or OFF | OFF |
+| **App windows** | ON gives File Explorer, Settings and Task Manager classic corners and glossy buttons and rows. OFF leaves them as before. It needs **Classic look** and the neon look of at least one of the three. | ON or OFF | ON |
+| **Right-click menus** | ON opens the full classic right-click menu and makes the menus and jump lists of Windows glossy; hold **Ctrl** while you right-click for the short Windows 11 menu. OFF leaves the menus as before. It needs **Classic look** and **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
+| **Notifications** | ON gives notifications, Quick Settings and the calendar classic corners and a bright upper edge. OFF leaves them as before. It needs **Classic look** and **Notifications** of the Neon look. | ON or OFF | ON |
+| **Start menu** | **Glossy** adds the shine and classic corners to Start and search; the layout stays. **None** leaves them as before. It needs **Classic look** and **Start and search**. | None, Glossy | Glossy |
 
-## 9. APPS
-
-This tab chooses which parts of Windows get the neon look. It also holds four other things: your own Start menu size, the launcher wheel, the download watcher and the main switch for the desktop parts. Each has its own section below.
-
-![The APPS tab with the groups Neon look, Start menu size, Launcher wheel, Downloads, Desktop parts and Classic look](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-apps.jpg)
-
-**You need:** Nothing else.
-
-To open this tab, open the picker, click **SETTINGS**, then **APPS**. Most changes show at once. Only **Start and search**, **File Explorer**, **Settings app**, **Task Manager**, **Notifications** and **Right-click menus** need **RESTART EXPLORER TO APPLY**. That button appears when you click one of them. The picker cuts some long names short with dots, such as the main switch **Clock, idle screen,...** in the last column. It closes your open folder windows and the Settings app.
-
-### Neon look
-
-The dark glass look with a neon edge, chosen app by app. The colors come from the **COLORS** tab. The taskbar has its own switch on the **TASKBAR** tab.
-
-#### Set it up
-
-1. Set the switch of each app you want to **ON**.
-2. If **RESTART EXPLORER TO APPLY** appears, click it.
-3. Open the app to see the result.
-
-#### Use it
-
-* **Task Manager** with Argus: Argus is another task manager (argustask.com). Close and reopen it after you turn the switch on or change the theme. Its see-through background shows only when Argus uses its dark theme.
-* **Mouse cursors** changes only the blue and purple parts of a cursor. It is made for a blue and purple cursor set such as **Boostd Neon**, which the install kit adds. With the **NEON** theme you see the set's own colors.
-
-#### Every setting: Neon look
+### Every setting: Neon look on
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
@@ -767,184 +703,158 @@ The dark glass look with a neon edge, chosen app by app. The colors come from th
 | **Settings app** | Gives the Windows Settings app the neon look; off leaves it as Windows draws it. Needs **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
 | **Task Manager** | Neon look for Task Manager: side menu, search box, toolbar and a see-through background. If the task manager Argus is installed, this row reads **Task Manager (Argus)** and themes Argus too. Click **RESTART EXPLORER TO APPLY**, then close and reopen the task manager. | ON or OFF | ON |
 | **Notifications** | Gives notifications and Quick Settings (the network and volume panel) dark glass and a neon edge; off leaves them as Windows draws them. Needs **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
-| **Mouse cursors** | Recolors the blue and purple parts of your mouse cursors, animated ones too, to the theme colors; off brings your own colors back. White, black and other colors stay, and your cursor files are not changed. | ON or OFF | ON |
-
-### Classic look
-
-Which menus and windows get the Windows 7 shapes. The main switch **Classic look** is on the **COLORS** tab, and that chapter explains the whole look.
-
-#### Every setting: Classic look
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Right-click menus** | ON opens the full classic right-click menu and makes the menus and jump lists of Windows glossy; hold **Ctrl** while you right-click for the short Windows 11 menu. OFF leaves the menus as before. It needs **Classic look** and **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
-| **Notifications** | ON gives notifications, Quick Settings and the calendar classic corners and a bright upper edge. OFF leaves them as before. It needs **Classic look** and **Notifications** of the Neon look. | ON or OFF | ON |
-| **Start menu** | **Glossy** adds the shine and classic corners to Start and search; the layout stays. **None** leaves them as before. It needs **Classic look** and **Start and search**. | None, Glossy | Glossy |
-
-### Start menu size
-
-Makes Start and search larger or smaller, and sets how many pinned apps you see.
-
-![A larger Start menu with three rows of nine pinned apps above the list of all apps](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/startmenu-size.jpg)
-
-#### Set it up
-
-1. Set **Custom size** to **ON**.
-2. Set **Start width** and **Start height**. Click **-** or **+**, or click the number and type it. The numbers are pixels at 100% screen scaling. At 150% scaling, 1000 is 1500 dots of the screen.
-3. Open Start to see the result.
-
-The separate Windhawk mod **Start Menu Size** does the same job. While it is on, these settings do nothing.
-
-#### Every setting: Start menu size
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Custom size** | On, the sizes and pinned counts below are used for Start and search. Off, Windows decides them all. | ON or OFF | OFF |
-| **Start width** | Width of the Start menu in pixels; a higher number is wider and can fit more apps in a row. 0 keeps the Windows width. A number under 270 counts as 270, and it is never wider than the screen. Needs **Custom size** on. | 0 to 3840, step 10 | 0 |
-| **Start height** | Height of the Start menu in pixels; a higher number is taller. 0 keeps the Windows height. A number under 300 counts as 300, and it is never taller than the screen. Needs **Custom size** on. | 0 to 2160, step 10 | 0 |
-| **Search width (0 = Start)** | Width of the search window in pixels. 0 uses **Start width**, -1 keeps the Windows width. Needs **Custom size** on. | -1 to 3840, step 10 | 0 |
-| **Search height (0 = Start)** | Height of the search window in pixels. 0 uses **Start height**, -1 keeps the Windows height. Needs **Custom size** on. | -1 to 2160, step 10 | 0 |
-| **Pinned per row (0 = auto)** | How many pinned apps stand in one row of Start; a higher number puts more side by side. 0 fits them to **Start width**, or leaves it to Windows if that is 0 too. Needs **Custom size** on. | 0 to 20 | 0 |
-| **Pinned rows (0 = auto)** | How many rows of pinned apps Start makes room for, never more than your pins fill. 0 takes about half of **Start height**, or leaves it to Windows if that is 0 too; 99 shows all pinned apps. Needs **Custom size** on. | 0 to 99 | 0 |
-
-### Launcher wheel
-
-A ring of your apps that opens around the mouse, to start an app or switch to it with one movement.
-
-![The launcher wheel: File Explorer, Notepad, Calculator and Tools in a ring, with File Explorer lit](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wheel.jpg)
-
-#### Set it up
-
-1. Set **Launcher wheel** to **ON**.
-2. Choose **Hold button** and **Hold keys**.
-3. Hold the button or the keys to see the wheel.
-
-The wheel starts with the desktop apps pinned on your taskbar. Pinned Microsoft Store apps are not among them. To choose your own apps:
-
-1. Click the value next to **Wheel apps**.
-2. Click an app to add it. Click it again to remove it. The number is its place, counted clockwise from the top. If you remove every app, the list stays empty and no wheel opens.
-3. Type to search. **Backspace** deletes a letter and **Esc** clears the search.
-4. Use **EARLIER**, **MORE** or the mouse wheel to turn the pages.
-5. Click **BACK** when you are done.
-
-**USE MY PINNED APPS** goes back to the pinned apps. While they are in use, the button reads **SHOWS YOUR PINNED APPS**. When the wheel is full, the list says **FULL**: remove an app first.
-
-![The list of installed apps after typing win: only the apps with these letters in their name are left](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-apps-list.jpg)
-
-#### Use it
-
-1. Hold the mouse button (**Back** at first) or the keys (**Ctrl+Alt+Z** at first).
-2. Move toward an app and let go. The app starts, or a window of it comes to the front.
-3. With **Show open windows** on, you can pick one window of a running app: point at the app, move further out to the window or to **New window**, and let go. Dots under an app show that it has open windows.
-4. To cancel, let go in the middle or press **Esc**.
-
-![The launcher wheel with File Explorer lit, a small preview of its open window and New window further out](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wheel-windows.jpg)
-
-With **Tools slice** on, point at **Tools**, move further out and let go:
-
-![The launcher wheel with Tools lit and its six tools around it: three timers, Screenshot, Calculator and Quick note](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wheel-tools.jpg)
-
-* **Screenshot** opens the Windows screen capture.
-* **Calculator** opens the calculator.
-* **Quick note** opens Notepad.
-* **5 minutes**, **15 minutes** or **30 minutes** starts a timer. At the end, a **TIME'S UP** disc shows and the Windows alarm sounds.
-
-While a timer runs, the wheel offers **Stop timer** in place of the three times. Point at **Tools** to see the time left.
-
-A short press of the mouse button still does its usual job, such as going back. In a fullscreen game or video the button does not open the wheel. The keys still do.
-
-#### Every setting: Launcher wheel
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Launcher wheel** | Turns the launcher wheel on, a ring of apps that opens around the mouse. Off, its button and keys do what they did before. | ON or OFF | ON |
-| **Hold button** | The mouse button you hold to open the wheel; a short press still does the button's own job. Back is the rear side button, Forward is the front side button, Middle is the wheel button (not on the taskbar), None leaves only the keys. | Back, Forward, Middle, None | Back |
-| **Hold keys** | The keys you hold to open the wheel. Click the value, erase it with Backspace, type keys such as Ctrl+Alt+Z and press **Enter**: Ctrl, Alt, Shift or Win plus a letter, digit or F key. An empty value goes back to Ctrl+Alt+Z, and **TAKEN** means another program uses the keys. | Keys such as `Ctrl+Alt+Z` | `Ctrl+Alt+Z` |
-| **Wheel apps** | Which apps are on the wheel. Click it for a list of your apps; the value shows **Pinned apps** or how many you chose. | A list of apps | Pinned apps |
-| **Show open windows** | On, pointing at a running app shows its windows and **New window** outside the ring, and letting go on the app brings a window to the front. Off, the wheel always starts the app. | ON or OFF | ON |
-| **Tools slice** | On, the wheel has a **Tools** place (screenshot, calculator, note, timer) and room for 11 apps. Off, there is no Tools place and there is room for 12 apps. | ON or OFF | ON |
-
-### Download watcher
-
-Small cards above the taskbar clock show your downloads, and you are told when one finishes. With the taskbar on an edge other than the bottom, the cards stand at the bottom right of the main screen.
-
-![Two browser download cards above the taskbar clock, each with file name, size so far and speed](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dl-cards.jpg)
-
-#### Set it up
-
-1. Set **Download watcher** to **ON**.
-2. Set **Notify when done** to **ON** if you also want a Windows notification.
-3. Start a download to see a card.
-
-#### Use it
-
-* A browser card shows the size so far and the speed. A Steam card shows the size of the whole download. No card shows a percent. Epic Games shows only a notice when done.
-* Browser downloads are seen only in your **Downloads** folder. A new file that something else puts there is reported too.
-* At most three cards show. The last one says how many more there are.
-* Click the minus on a card to shrink the cards to a small pill. Click the pill to bring them back.
-* Click a card to open the Steam downloads page or your **Downloads** folder. Click a **DONE** card or the notification of a browser download to see the file in its folder.
-* The cards are on the main screen. They hide during fullscreen games, videos and presentations.
-
-![The download cards shrunk to a small pill above the clock that shows the downloaded size](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dl-pill.jpg)
-
-![A download card marked DONE behind a Windows notification that names the file](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dl-done.jpg)
-
-#### Every setting: Downloads
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Download watcher** | Shows a card for Steam and browser downloads, and tells you when Steam, Epic Games or a browser download finishes. Off, there are no cards and no notices. | ON or OFF | ON |
-| **Notify when done** | On, a Windows notification names each finished download. Off, only the short **DONE** card shows. Needs **Download watcher** on. | ON or OFF | ON |
-
-### Desktop parts
-
-One main switch for the extras that live on the desktop, and the switch for the lock key popup. The clock is set up on the **CLOCK** tab, the idle screen on the **IDLE** tab, and the volume popup and sound switching on the **SOUND** tab.
-
-![The lock key popup with a lock sign, the words CAPS LOCK and ON](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/capslock-popup.jpg)
-
-#### Set it up
-
-1. Set **Clock, idle screen, popups** to **ON**.
-2. Set **Lock key popup** to **ON**.
-3. Press **Caps Lock** to see the popup.
-
-The popup uses the size, screen position and time of the volume popup, which you set on the **SOUND** tab.
-
-#### Every setting: Desktop parts
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
 | **Clock, idle screen, popups** | Main switch for the desktop clock, idle screen, volume popup, lock key popup and sound switching. Off turns all of them off, whatever their own switches say. | ON or OFF | ON |
-| **Lock key popup** | Shows a short popup when Caps Lock, Num Lock or Scroll Lock changes. Needs **Clock, idle screen, popups** on. | ON or OFF | ON |
 
 ### If it does not work
 
 * **An app keeps the old look.** Click **RESTART EXPLORER TO APPLY** if it shows. Close the app and open it again, or restart the PC.
-* **The Start menu size does not change.** Check that **Custom size** is **ON**. Turn off the separate **Start Menu Size** mod, then restart the PC.
-* **The search window keeps its size.** The first time, the mod may need the internet to prepare this. Connect, then restart the PC.
-* **The cursors keep their old color.** Only blue and purple parts are recolored. Windows can also reload the cursors, for example when you change their size: turn **Mouse cursors** off and on.
-* **The wheel does not open.** Check **Hold button** and **Hold keys**. If the keys show **TAKEN**, choose others. In fullscreen, use the keys. With **Middle**, move off the taskbar.
-* **The wheel misses an app.** Pinned Microsoft Store apps are not taken over. Add the app through **Wheel apps**.
-* **No download card shows.** Save the file to your **Downloads** folder, and leave fullscreen.
-* **No notification shows.** Set **Notify when done** to **ON**, and check that Windows notifications are not turned off.
-* **No lock key popup.** Both switches of **Desktop parts** must be **ON**.
+* **Menus look like normal Windows menus.** Windows draws them itself with high contrast, in a remote desktop session, or while another menu tool runs, such as StartAllBack or TranslucentFlyouts.
+* **Classic look turned itself off.** This is a safety stop: it happens when the desktop starts three times within two minutes. Turn it on again. If it happens again, leave it off.
+* **The theme changes by itself.** **Change by time** is **ON**. Turn it off, or choose other themes for the day and the night.
+* **The day or night theme does not come.** Wait 20 seconds. Check the hours: they use the 24-hour clock, and your PC's own time counts.
+* **Custom color 1 and Custom color 2 are dim.** Choose the **Custom** theme first.
+* **A color you typed does not show.** It must be six characters from `0` to `9` and `a` to `f`. Otherwise the start color of that row is used.
+
+## 9. DESKTOP
+
+This tab sets what lies on your desktop: the wallpaper of the mod, the mouse pointers and the power buttons.
+
+![The DESKTOP tab: wallpaper and mouse pointers at the left, the wallpaper movement beside them and the power buttons at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-desktop.jpg)
+
+**You need:** Nothing else. All changes on this tab show at once.
+
+### Wallpaper
+
+The mod can show a picture on each screen, between the Windows background and the desktop icons. Your Windows wallpaper setting stays as it is. When you turn **Mod wallpaper** off, your Windows background shows again.
+
+1. On the **DESKTOP** tab, click **SET UP** beside **Pictures**.
+2. Click the screen at the top. The main screen is open at first.
+3. Click **WINDOWS BACKGROUND**, **THEME PICTURE** or one of your own pictures. It shows at once.
+
+* **OPEN FOLDER** opens `Pictures\Neon Windows Styler\Wallpapers`. Put your PNG, JPG, JPEG, BMP or WebP pictures there.
+* The theme pictures are in its folder `Themes`. That folder belongs to the mod, and the uninstaller deletes it: put your own pictures beside it, not in it. Each has the name of its theme, such as `neon.jpg`, with a second file such as `neon.map.png` that tells the movement where things are. The mod downloads these files by itself after you turn **Mod wallpaper** on.
+* To give a theme your own picture, choose that theme, open this page, click your picture and then **USE FOR** at the bottom right. Every screen on **THEME PICTURE** then shows it with that theme. **RESET** at the same place brings the mod's picture back. Your file is not changed.
+* **THEME PICTURE** changes with the theme. The **Custom** theme and a theme without a picture show the Windows background, unless you gave them your own.
+* A picture fills the screen. What does not fit is cut off at the sides or at the top and bottom.
+
+#### Movement
+
+The pictures move: rain, light trails, fireflies, snow, a rolling neon grid or bubbles. Each theme picture has its own movement, such as rain and flickering signs for **NEON**.
+
+![The six theme pictures: NEON, TAILLIGHT, NIGHT VISION, ICE, SYNTHWAVE and TOXIC](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wallpapers.jpg)
+
+* To change it, open the page with **SET UP**, choose the screen and its picture, then click a name in the row **MOVEMENT**. The choice belongs to that picture, so each of your own pictures can have another one. **Nothing** keeps the picture still.
+* One of your own pictures has the movement of the current theme until you choose one.
+* The movement stops by itself during games and full-screen programs, on a screen that a maximized window covers, and while the PC is locked or not in use. The picture then stands still and uses almost no processor time.
+
+### Mouse pointers
+
+* **Pointers** opens a page with a picture of the three sets: your own pointers, the theme pointers and the ones of Windows. One click chooses a set. The mod downloads its theme pointers by itself, which takes a moment the first time.
+* With **Your own**, the mod changes only the blue and purple parts of a pointer. It is made for a blue and purple set such as **Boostd Neon**, which the install kit adds. With the **NEON** theme you see the set's own colors.
+
+### Power buttons
+
+Three round buttons on the desktop: **Recycle Bin**, **Shut down** and **Restart**, with a line that shows how long the PC has been running. Use it to shut down, restart or clean out deleted files without opening Start.
+
+#### Set up the power buttons
+
+The buttons appear as a small triangle: the bin on top, shut down at the lower left and restart at the lower right.
+
+![Desktop with a large clock in the middle and the three round power buttons with the uptime line at the bottom right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/desktop.jpg)
+
+1. Open the theme picker, click **SETTINGS**, then the **DESKTOP** tab.
+2. Set **Power buttons** to **ON**.
+3. Look at the bottom right corner of your main screen. Pick another **Corner** if you want them elsewhere.
+
+#### Use the power buttons
+
+* Point at a button to see its name. The bin also shows how many items are in it, or that it is empty.
+* Click the bin to open the Recycle Bin. Right-click it to empty it. Windows asks you first.
+* Save your work, then click shut down or restart. With **Click twice** on, the button changes color and shows **Click again**. Click it once more within 3 seconds.
+* To cancel, wait 3 seconds or move the pointer away. A very fast double-click does not count as the second click.
+* A restart sets the uptime back to zero. With the Windows fast startup option, a shut down may not.
+* The buttons use the colors of your theme and the **Font** of the **THEME** tab.
+
+To move them by hand:
+
+1. Set **Drag to move** to **ON**.
+2. Drag the buttons.
+3. Set **Drag to move** to **OFF**.
+
+The dragged place is kept until you change **Corner**, **X position** or **Y position**. If you set all three back to what they were when you dragged, the dragged place comes back.
+
+### Every setting: Wallpaper
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Mod wallpaper** | ON shows the chosen pictures. OFF shows your Windows background. A click on a picture or a movement on the page also turns it on. | ON or OFF | OFF |
+| **Pictures** | Opens the page where you choose the picture of each screen. | SET UP | The theme's picture on every screen |
+
+### Every setting: Wallpaper movement
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Movement** | ON lets the pictures move. OFF shows them still. | ON or OFF | ON |
+| **Strength %** | How strong the movement is. 0 shows none, 200 is twice as strong. | 0 to 200, step 10 | 100 |
+| **Speed %** | How fast it moves. | 25 to 200, step 25 | 100 |
+| **Pause in games** | Stops the movement on every screen while a game or a full-screen program runs. | ON or OFF | ON |
+| **Pause when covered** | Stops the movement of a screen that a maximized window covers. Windows side by side do not count. | ON or OFF | ON |
+| **Pause when idle** | Stops the movement while nobody uses the PC: after the time of **Start after (min)** on the **IDLE + INTRO** tab, or after 5 minutes with the idle screen off. It always stops while the PC is locked. | ON or OFF | ON |
+
+### Every setting: Mouse pointers
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Mouse pointers** | Shows the pointers chosen below in place of the ones chosen in Windows; off brings those back. Your pointer files and your choice in Windows are not changed. | ON or OFF | ON |
+| **Pointers** | **Your own** gives the blue and purple parts of your pointers the theme colors, animated ones too. **Theme pointers** are the mod's own set, always in the theme colors. **Windows pointers** are the white ones that come with Windows. | Your own, Theme pointers, Windows pointers | Your own |
+
+### Every setting: Power buttons
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Power buttons** | The master switch for the power buttons. ON puts the three round buttons on the desktop. OFF removes them. | ON or OFF | ON |
+| **Show uptime** | Shows a line under the buttons with the time since Windows started, such as Up 5h 33m, with days added after 24 hours. OFF leaves only the buttons. | ON or OFF | ON |
+| **Click twice** | ON: shut down and restart need a second click on the same button within 3 seconds, so one stray click does nothing. OFF: one click shuts down or restarts at once. It does not change the Recycle Bin button. | ON or OFF | ON |
+| **Confirm color** | The color of a button, and its label, while it waits for the second click, and of the message when an action fails. Click it to choose it on the color wheel, or type its code there. | Any color | `#ff5a6e` |
+| **Size %** | Size of the buttons and their text. 100 is the normal size, lower is smaller, higher is bigger. | 50 to 300, step 10 | 100 |
+| **Opacity %** | How solid the buttons and text are. 100 is fully solid. Lower numbers let the wallpaper show through. | 10 to 100, step 5 | 100 |
+
+### Every setting: Power buttons place
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Corner** | Where the buttons sit on the main screen. Bottom right, Bottom left, Top right and Top left keep them in that corner of the area not covered by the taskbar. Custom places them by X position and Y position, counted from the left and top of the screen. | Bottom right, Bottom left, Top right, Top left, Custom | Bottom right |
+| **X position** | Sideways place in pixels. With a corner, a higher number moves the buttons further from that side. With Custom it is their left edge, so higher moves them right. | 0 to 4000, step 8 | 24 |
+| **Y position** | Up and down place in pixels. With a corner, a higher number moves the buttons further from the top or bottom. With Custom it is about where the shut down and restart row starts, with the bin above it, so higher moves them down. | 0 to 2000, step 8 | 24 |
+| **Layer** | Desktop keeps the buttons on the desktop, behind your windows. On top keeps them above your windows, always in reach. | Desktop, On top | Desktop |
+| **Drag to move** | ON lets you drag the buttons with the mouse. A faint dark box shows the area to drag, and the buttons do not click. Set it OFF when they are where you want them. | ON or OFF | OFF |
+
+### If it does not work
+
+* **The pointers keep their old color.** With **Your own**, only blue and purple parts are recolored: choose **Theme pointers** for a set that always has the theme colors. Windows can also reload the pointers, for example when you change their size: turn **Mouse pointers** off and on.
+* **There are no buttons.** Check that **Power buttons** is **ON**. With **Layer** on **Desktop**, open windows cover them, so show the desktop.
+* **The buttons are gone while a game or fullscreen program runs.** That is game mode. See the **GAME** tab.
+* **They are in the wrong place.** Pick a **Corner**, then set **X position** and **Y position** to small numbers, such as 24 and 80. With a corner they are distances from its sides. This forgets the dragged place. If the saved place is on no screen, the buttons show in the middle of the main screen.
+* **A click does nothing.** Set **Drag to move** to **OFF**. With **Click twice** on, shut down and restart need the second click.
+* **A button shows that it failed or did not open.** Windows refused the action. Use the Start menu instead.
 
 ## 10. CLOCK
 
-This tab sets up a large clock on your desktop, with the weekday, the date and the time. Part of it also sets the clock of the idle screen, the screen saver of this mod. The colors of both clocks come from your theme, see the **COLORS** tab.
+This tab sets up a large clock on your desktop, with the weekday, the date and the time. Part of it also sets the clock of the idle screen, the screen saver of this mod. The colors of both clocks come from your theme, see the **THEME** tab.
 
 Which clock each group changes:
 
 * **Desktop clock**: only the clock on the desktop.
 * **Desktop and idle clock**: both clocks.
 * **Desktop clock place**: only the clock on the desktop.
-* **Idle clock size**: only the idle screen's clock.
+
+The idle screen's own clock sizes are under **Idle clock size** on the **IDLE + INTRO** tab.
 
 All changes on this tab show at once. None of them needs **RESTART EXPLORER TO APPLY**. The cooler screen has its own clock settings, see the **LCD** tab.
 
-![The CLOCK tab with its four groups of settings](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-clock.jpg)
+![The CLOCK tab with the groups Desktop clock, Desktop and idle clock, and Desktop clock place](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-clock.jpg)
 
-**You need:** **Clock, idle screen, popups** on the **APPS** tab set to **ON**. For the idle screen's clock, also **Idle screen** on the **IDLE** tab.
+**You need:** **Clock, idle screen, popups** on the **THEME** tab set to **ON**. The idle screen's clock sizes are on the **IDLE + INTRO** tab.
 
 ### Set up the desktop clock
 
@@ -953,7 +863,7 @@ The desktop clock shows the weekday, the date and the time on your wallpaper.
 ![A desktop with the large neon clock above the taskbar](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/desktop.jpg)
 
 1. Open the theme picker and click **SETTINGS**.
-2. On the **APPS** tab, set **Clock, idle screen, popups** to **ON**.
+2. On the **THEME** tab, set **Clock, idle screen, popups** to **ON**.
 3. On the **CLOCK** tab, set **Desktop clock** to **ON**.
 4. Close the picker to see the clock. It starts near the middle of the main screen.
 
@@ -1015,21 +925,11 @@ The settings on this tab are described for **Neon**. The other styles use them l
 * **Analog** and **Words** do not change with **24-hour clock**.
 * **Seconds bar** turns the seconds of every style on or off.
 
-### Set up the idle screen's clock
-
-The idle screen shows its own copy of the clock, with its own sizes.
-
-1. Turn the idle screen on, see the **IDLE** tab.
-2. On the **CLOCK** tab, change the settings under **Idle clock size**. While **Idle screen** is **ON**, a change of size shows the idle screen for about 5 seconds as a preview.
-3. Change what the clock shows under **Desktop and idle clock**. These changes are seen the next time the idle screen appears.
-
-The idle screen's clock does not use **Weekday color**, **Space below weekday**, **Date size**, **Glow %** or **Shadow %** of the desktop clock. Its weekday is always in the text color. It works even if **Desktop clock** is **OFF**.
-
 ### Every setting: Desktop clock
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Desktop clock** | Puts the clock on your desktop or takes it away. It needs **Clock, idle screen, popups** on the **APPS** tab, and it does not change the idle screen. | ON or OFF | ON |
+| **Desktop clock** | Puts the clock on your desktop or takes it away. It needs **Clock, idle screen, popups** on the **THEME** tab, and it does not change the idle screen. | ON or OFF | ON |
 | **Overall size %** | Makes the desktop clock's date, time and seconds bar bigger or smaller together. The weekday does not change; it has **Weekday size**. | 50 to 300, step 10 | 150 |
 | **Time size %** | Sizes only the desktop clock's time, AM or PM, seconds bar and the small slanted marks. It is applied on top of **Overall size %**. | 30 to 200, step 5 | 75 |
 | **Weekday size** | Bigger or smaller weekday name on the desktop clock. **Overall size %** does not change it. | 40 to 200, step 5 | 100 |
@@ -1061,30 +961,22 @@ The idle screen's clock does not use **Weekday color**, **Space below weekday**,
 | **Drag to move** | ON lets you drag the clock with the mouse, if **Back to start** is OFF. A faint dark box shows the area to drag. OFF keeps it in place, and mouse clicks go through it. | ON or OFF | OFF |
 | **Back to start** | **ON** holds the desktop clock at its starting place and it cannot be dragged. **OFF** returns it to the place you last dragged it to, which is remembered. | ON or OFF | ON |
 
-### Every setting: Idle clock size
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Overall size %** | Makes the idle screen's date, time and seconds bar bigger or smaller together. It does not change the desktop clock or the weekday. | 50 to 300, step 10 | 190 |
-| **Time size %** | Sizes only the idle screen's time, AM or PM, seconds bar and slanted marks, on top of **Overall size %**. | 30 to 200, step 5 | 100 |
-| **Weekday size** | Bigger or smaller weekday name on the idle screen's clock only. | 40 to 200, step 5 | 110 |
-
 ### If it does not work
 
-* **There is no clock on the desktop.** Set **Clock, idle screen, popups** on the **APPS** tab and **Desktop clock** on the **CLOCK** tab to **ON**.
+* **There is no clock on the desktop.** Set **Clock, idle screen, popups** on the **THEME** tab and **Desktop clock** on the **CLOCK** tab to **ON**.
 * **The clock cannot be dragged.** Set **Drag to move** to **ON** and **Back to start** to **OFF**.
 * **The clock is hidden behind windows.** Press **Windows+D**, or set **Layer** to **On top**.
 * **The clock is on the wrong screen.** Change **Monitor**. If it is still not where you expect, set **Back to start** to **ON**.
 * **The clock is gone while you play a game.** Game mode hides it, see the **GAME** tab.
 * **The weekday is in a different font than you typed.** Check that the font is installed in Windows and that its name is spelled right.
 
-## 11. IDLE
+## 11. IDLE + INTRO
 
-This tab has two separate features. The **idle screen** is a large clock that covers one screen when you leave the PC alone. The **boot intro** is a neon title that greets you when you sign in. You can use either one without the other.
+This tab has two separate features. The **idle screen** is a large clock that covers one screen when you leave the PC alone. The **boot intro** is a neon title that greets you when you sign in. You can use either one without the other. The tab also sets the size of the idle screen's clock.
 
-![IDLE tab: idle screen, background and boot intro settings, with PLAY INTRO at the bottom](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-idle.jpg)
+![The IDLE + INTRO tab: idle screen, background, idle clock size and boot intro settings, with PLAY INTRO at the bottom](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-idle.jpg)
 
-**You need:** for the idle screen, **Clock, idle screen, popups** ON on the **APPS** tab. For the boot intro, nothing else.
+**You need:** for the idle screen, **Clock, idle screen, popups** ON on the **THEME** tab. For the boot intro, nothing else.
 
 All changes on this tab apply at once. None of them needs **RESTART EXPLORER TO APPLY**.
 
@@ -1097,21 +989,21 @@ The idle screen shows the time over a dark, softly glowing background in the the
 #### Set it up
 
 1. Open the theme picker.
-2. On the **APPS** tab, set **Clock, idle screen, popups** to **ON**.
-3. On the **IDLE** tab, set **Idle screen** to **ON**.
+2. On the **THEME** tab, set **Clock, idle screen, popups** to **ON**.
+3. On the **IDLE + INTRO** tab, set **Idle screen** to **ON**.
 4. Set **Start after (min)** to the number of minutes you want.
 
 #### Use it
 
 * It appears by itself. Move the mouse, click or press a key to leave it.
 * To preview it, change one of its settings on this tab while **Idle screen** is **ON**. It shows for about 5 seconds. On the main screen it covers the picker, so wait before you click again. Turning **Ignition startup** on previews the ignition instead.
-* The clock's sizes are on the **CLOCK** tab. The clock style, weekday, date, 24-hour and seconds bar settings of the desktop clock there also apply to this clock.
+* The clock's sizes are under **Idle clock size** on this tab. The clock style, weekday, date, 24-hour and seconds bar settings on the **CLOCK** tab also apply to this clock.
 
 #### Every setting: Idle screen
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Idle screen** | Turns the idle screen on or off: a full screen clock that appears when you leave the PC alone. It needs **Clock, idle screen, popups** on the **APPS** tab. | ON or OFF | ON |
+| **Idle screen** | Turns the idle screen on or off: a full screen clock that appears when you leave the PC alone. It needs **Clock, idle screen, popups** on the **THEME** tab. | ON or OFF | ON |
 | **Start after (min)** | How many minutes without keyboard or mouse input before the idle screen appears. A low number brings it up after a short pause, a high number only after a long one. | 1 to 120 | 2 |
 | **Screen on (min)** | How many minutes the mod stops Windows from turning the screen off, counted from when the idle screen appears. 0 leaves that to Windows; a higher number keeps the clock visible longer. | 0 to 240, step 5 | 0 |
 | **Not in video/games** | ON keeps the idle screen away while a video plays, a program keeps the screen awake, or a full screen program or game is running. OFF lets it cover them; it still never starts while the PC is locked or the screen is off. | ON or OFF | ON |
@@ -1126,6 +1018,24 @@ The idle screen shows the time over a dark, softly glowing background in the the
 | **Glow %** | Strength of the colored light in the background that slowly brightens and fades. 0 removes it, 100 is normal, higher is brighter. The glow right around the clock is not changed. | 0 to 200, step 10 | 100 |
 | **Pulse seconds** | How long one brighten and fade of the glow takes. A low number pulses fast, a high number slowly. | 2 to 60 | 9 |
 
+### Set up the idle screen's clock
+
+The idle screen shows its own copy of the clock, with its own sizes.
+
+1. Turn **Idle screen** on.
+2. On the **IDLE + INTRO** tab, change the settings under **Idle clock size**. While **Idle screen** is **ON**, a change of size shows the idle screen for about 5 seconds as a preview.
+3. Change what the clock shows on the **CLOCK** tab, under **Desktop and idle clock**. These changes are seen the next time the idle screen appears.
+
+The idle screen's clock does not use **Weekday color**, **Space below weekday**, **Date size**, **Glow %** or **Shadow %** of the desktop clock. Its weekday is always in the text color. It works even if **Desktop clock** is **OFF**.
+
+#### Every setting: Idle clock size
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Overall size %** | Makes the idle screen's date, time and seconds bar bigger or smaller together. It does not change the desktop clock or the weekday. | 50 to 300, step 10 | 190 |
+| **Time size %** | Sizes only the idle screen's time, AM or PM, seconds bar and slanted marks, on top of **Overall size %**. | 30 to 200, step 5 | 100 |
+| **Weekday size** | Bigger or smaller weekday name on the idle screen's clock only. | 40 to 200, step 5 | 110 |
+
 ### Boot intro
 
 The boot intro fills one screen with your title and a smaller line under it, then fades away.
@@ -1134,7 +1044,7 @@ The boot intro fills one screen with your title and a smaller line under it, the
 
 #### Set it up
 
-1. Open the theme picker and go to the **IDLE** tab.
+1. Open the theme picker and go to the **IDLE + INTRO** tab.
 2. Set **Boot intro** to **ON**.
 3. Change **Title** and **Subtitle** as you like. Click **Style** and pick one of the pictures.
 4. Click **PLAY INTRO** at the bottom of the tab to see the result.
@@ -1164,7 +1074,7 @@ The mod brings eight sounds: Neon Arcade, Drop, Glass, Ignition, Pulse, Rise, Sc
 
 ### If it does not work
 
-* **The idle screen never appears.** Check that **Clock, idle screen, popups** on the **APPS** tab and **Idle screen** are both **ON**.
+* **The idle screen never appears.** Check that **Clock, idle screen, popups** on the **THEME** tab and **Idle screen** are both **ON**.
 * **The idle screen stays away although the PC is idle.** With **Not in video/games** ON, a video, a full screen program or a program that keeps the screen awake holds it back. Close it, or turn the switch off.
 * **The screen turns off or locks before the idle screen appears.** Set **Start after (min)** lower than the Windows screen-off and lock times.
 * **The idle screen appears, then the screen soon turns off.** Raise **Screen on (min)**.
@@ -1173,13 +1083,13 @@ The mod brings eight sounds: Neon Arcade, Drop, Glass, Ignition, Pulse, Rise, Sc
 * **The boot intro makes no sound.** Set **Sound** to **ON**. Check the path in **Sound file**, or clear it to use the Windows sign-in sound. If Windows has no sign-in sound set, an empty path is silent.
 * **It shows on the wrong screen.** Change **Monitor** in the group of that feature, and try the next number.
 
-## 12. SOUND
+## 12. POPUPS
 
-This tab is about what you hear. It gives you a neon volume popup and a shortcut that switches between sound devices, for example headset and speakers. What moves with your music is on the **MUSIC** tab. Every change on this tab shows at once; you do not need to restart Explorer.
+This tab sets the small things that pop up: the volume popup, sound device switching, the lock key popup and the download cards. What moves with your music is on the **MUSIC** tab. Every change on this tab shows at once; you do not need to restart Explorer.
 
-![SOUND tab: volume popup and sound device switching settings](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-sound.jpg)
+![The POPUPS tab: the volume popup at the left, sound devices and the lock key popup in the middle, downloads at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-popups.jpg)
 
-**You need:** for the volume popup and sound device switching, **Clock, idle screen, popups** set to **ON** on the **APPS** tab.
+**You need:** for the volume popup, sound device switching and the lock key popup, **Clock, idle screen, popups** set to **ON** on the **THEME** tab. The download watcher needs nothing else.
 
 ### Volume popup
 
@@ -1189,8 +1099,8 @@ A neon popup that shows the volume level or that the sound is muted, in your the
 
 #### Set it up
 
-1. Open the picker, click **SETTINGS**, then the **APPS** tab. Set **Clock, idle screen, popups** to **ON**.
-2. Open the **SOUND** tab. Set **Volume popup** to **ON**.
+1. Open the picker, click **SETTINGS**, then the **THEME** tab. Set **Clock, idle screen, popups** to **ON**.
+2. Open the **POPUPS** tab. Set **Volume popup** to **ON**.
 3. Press a volume key. The popup appears.
 
 #### Use it
@@ -1220,8 +1130,8 @@ One shortcut makes the next sound device the one Windows uses, and a popup names
 
 #### Set it up
 
-1. Open the picker, click **SETTINGS**, then the **APPS** tab. Set **Clock, idle screen, popups** to **ON**. **Volume popup** can be on or off.
-2. Open the **SOUND** tab. Click **Sound devices**, then **All devices**, then **BACK**. Then press **Ctrl+Alt+S** a few times. The popup shows the name of each device.
+1. Open the picker, click **SETTINGS**, then the **THEME** tab. Set **Clock, idle screen, popups** to **ON**. **Volume popup** can be on or off.
+2. Open the **POPUPS** tab. Click **Sound devices**, then **All devices**, then **BACK**. Then press **Ctrl+Alt+S** a few times. The popup shows the name of each device.
 3. To use only some devices, click **Sound devices** and turn **ON** the ones you want.
 4. **Switch keys** starts as `S`, which means **Ctrl+Alt+S**. To change it, click it, delete the old text, type the new keys and press **Enter**.
 
@@ -1237,9 +1147,61 @@ One shortcut makes the next sound device the one Windows uses, and a popup names
 | **Sound devices** | The sound devices the shortcut goes through, in the order you turned them on. Click it and turn devices on or off in the list. The names are those of the sound hardware, as the popup shows them. A device that is on but not connected stays in the list and is skipped. **All devices** means every connected output device. | Any of your devices | All devices |
 | **Switch keys** | The shortcut that switches to the next device. One letter or digit means Ctrl+Alt and that key; you can also type keys such as Ctrl+F9. Empty turns switching off. | A letter such as `S`, or keys | `S` |
 
+### Lock key popup
+
+A short popup when Caps Lock, Num Lock or Scroll Lock changes.
+
+![The lock key popup with a lock sign, the words CAPS LOCK and ON](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/capslock-popup.jpg)
+
+#### Set it up
+
+1. On the **THEME** tab, set **Clock, idle screen, popups** to **ON**.
+2. Set **Lock key popup** to **ON**.
+3. Press **Caps Lock** to see the popup.
+
+The popup uses the size, screen position and time of the volume popup above.
+
+#### Every setting: Lock key popup
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Lock key popup** | Shows a short popup when Caps Lock, Num Lock or Scroll Lock changes. Needs **Clock, idle screen, popups** on. | ON or OFF | ON |
+
+### Download watcher
+
+Small cards above the taskbar clock show your downloads, and you are told when one finishes. With the taskbar on an edge other than the bottom, the cards stand at the bottom right of the main screen.
+
+![Two browser download cards above the taskbar clock, each with file name, size so far and speed](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dl-cards.jpg)
+
+#### Set it up
+
+1. Set **Download watcher** to **ON**.
+2. Set **Notify when done** to **ON** if you also want a Windows notification.
+3. Start a download to see a card.
+
+#### Use it
+
+* A browser card shows the size so far and the speed. A Steam card shows the size of the whole download. No card shows a percent. Epic Games shows only a notice when done.
+* Browser downloads are seen only in your **Downloads** folder. A new file that something else puts there is reported too.
+* At most three cards show. The last one says how many more there are.
+* Click the minus on a card to shrink the cards to a small pill. Click the pill to bring them back.
+* Click a card to open the Steam downloads page or your **Downloads** folder. Click a **DONE** card or the notification of a browser download to see the file in its folder.
+* The cards are on the main screen. They hide during fullscreen games, videos and presentations.
+
+![The download cards shrunk to a small pill above the clock that shows the downloaded size](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dl-pill.jpg)
+
+![A download card marked DONE behind a Windows notification that names the file](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dl-done.jpg)
+
+#### Every setting: Downloads
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Download watcher** | Shows a card for Steam and browser downloads, and tells you when Steam, Epic Games or a browser download finishes. Off, there are no cards and no notices. | ON or OFF | ON |
+| **Notify when done** | On, a Windows notification names each finished download. Off, only the short **DONE** card shows. Needs **Download watcher** on. | ON or OFF | ON |
+
 ### If it does not work
 
-* **No volume popup.** Check that **Clock, idle screen, popups** on the **APPS** tab and **Volume popup** are **ON**.
+* **No volume popup.** Check that **Clock, idle screen, popups** on the **THEME** tab and **Volume popup** are **ON**.
 * **The Windows popup still shows.** Set **Replace Windows popup** to **ON**.
 * **A volume key does not move by your step while an administrator window is in front.** Windows does not pass those key presses to the mod. Click another window first.
 * **The shortcut does nothing.** Check **Clock, idle screen, popups** and **Switch keys**. If the row shows **TAKEN**, another program uses those keys: type other keys. The **HEALTH** page shows the same as **TAKEN BY ANOTHER APP**.
@@ -1247,12 +1209,15 @@ One shortcut makes the next sound device the one Windows uses, and a popup names
 * **The popup says Not found. Check the settings.** No connected device matches **Sound devices**. Check the spelling, or empty the box.
 * **A device is skipped.** It is not connected, or its name is not in **Sound devices**.
 * **The popup says Windows couldn't switch.** Windows refused the change. Choose the device in the Windows sound settings.
+* **No download card shows.** Save the file to your **Downloads** folder, and leave fullscreen.
+* **No notification shows.** Set **Notify when done** to **ON**, and check that Windows notifications are not turned off.
+* **No lock key popup.** **Lock key popup** on this tab and **Clock, idle screen, popups** on the **THEME** tab must be **ON**.
 
 ## 13. MUSIC
 
 This tab is about what you see while music plays. It has a card that shows the song, and a visualizer that moves with the sound. You can use either one without the other. Every change on this tab shows at once.
 
-![MUSIC tab: the now-playing card at the left, the visualizer in the middle and its place at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-music.jpg)
+![The MUSIC tab: the now-playing card at the left, the visualizer in the middle and the places of both at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-music.jpg)
 
 **You need:** Nothing else. For the song on a cooler screen you also need SignalRGB, **Follow the theme** on the **RGB** tab and **Neon face on the screen** on the **LCD** tab.
 
@@ -1389,7 +1354,7 @@ To turn it off, set **Visualizer** to **OFF** on the **MUSIC** tab.
 
 This tab has three tools for your windows. **Snap zones** divide a screen into zones that you drop windows into. **Drag from anywhere** moves a window without aiming at its title bar. **Window borders** put a neon edge around your windows, so you see which one is in use.
 
-![The WINDOWS tab with its four groups: Snap zones, Drag from anywhere, Classic look and Window borders](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-windows.jpg)
+![The WINDOWS tab with its three groups: Snap zones, Drag from anywhere and Window borders](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-windows.jpg)
 
 **You need:** Nothing else. The separate AltDrag mod must be off for **Drag from anywhere**. All changes on this tab show at once; no restart is needed.
 
@@ -1510,7 +1475,7 @@ A window with a fixed size can be moved, but it does not snap. On a title bar, a
 
 ### Window borders
 
-A thin neon edge follows each window. The window in use has the first theme color, the others have the second one (see the **COLORS** tab).
+A thin neon edge follows each window. The window in use has the first theme color, the others have the second one (see the **THEME** tab).
 
 #### Set it up
 
@@ -1536,16 +1501,6 @@ A thin neon edge follows each window. The window in use has the first theme colo
 | **Seconds per beat** | How long one fade there and back takes. A low number pulses fast, a high number slowly. Needs **Pulse (RGB joins in)**. | 1 to 20 | 3 |
 | **Pulse strength %** | How far the color goes toward the second theme color. 100 reaches it fully, a low number changes only slightly. Needs **Pulse (RGB joins in)**. | 10 to 100, step 10 | 100 |
 
-### Classic look
-
-The main switch **Classic look** is on the **COLORS** tab, and that chapter explains the whole look.
-
-#### Every setting: Classic look
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Explorer and app windows** | ON gives File Explorer, Settings and Task Manager classic corners and glossy buttons and rows. OFF leaves them as before. It needs **Classic look** and the neon look of at least one of the three. | ON or OFF | ON |
-
 ### If it does not work
 
 * **No zones appear.** Check that **Snap zones** is **ON**. Press and hold **Shift** while you are already dragging. The window must be resizable.
@@ -1558,145 +1513,48 @@ The main switch **Classic look** is on the **COLORS** tab, and that chapter expl
 * **An edge shows on top of an administrator window that covers its window.** This is a known limit.
 * **All edges turned red.** This is the heat warning, **Red when hot** on the **RGB FX** tab.
 
-## 15. POWER
+## 15. START
 
-Three round buttons on the desktop: **Recycle Bin**, **Shut down** and **Restart**, with a line that shows how long the PC has been running. Use it to shut down, restart or clean out deleted files without opening Start.
+This tab sets the Start menu and what belongs to it: its size, the Start button and the launcher wheel.
 
-![POWER tab: the Power buttons group at the left and the Place group at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-power.jpg)
+![The START tab: the Start menu size at the left, the Start button in the middle and the launcher wheel at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-start.jpg)
 
-**You need:** Nothing else.
+**You need:** for the Start button, **Dock and Start** on the **DOCK** tab set to **ON**. For the rest, nothing else.
 
-### Set up the power buttons
+### Start menu size
 
-The buttons appear as a small triangle: the bin on top, shut down at the lower left and restart at the lower right.
+Makes Start and search larger or smaller, and sets how many pinned apps you see.
 
-![Desktop with a large clock in the middle and the three round power buttons with the uptime line at the bottom right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/desktop.jpg)
+![A larger Start menu with three rows of nine pinned apps above the list of all apps](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/startmenu-size.jpg)
 
-1. Open the theme picker, click **SETTINGS**, then the **POWER** tab.
-2. Set **Power buttons** to **ON**.
-3. Look at the bottom right corner of your main screen. Pick another **Corner** if you want them elsewhere.
+#### Set it up
 
-### Use the power buttons
+1. Set **Custom size** to **ON**.
+2. Set **Start width** and **Start height**. Click **-** or **+**, or click the number and type it. The numbers are pixels at 100% screen scaling. At 150% scaling, 1000 is 1500 dots of the screen.
+3. Open Start to see the result.
 
-* Point at a button to see its name. The bin also shows how many items are in it, or that it is empty.
-* Click the bin to open the Recycle Bin. Right-click it to empty it. Windows asks you first.
-* Save your work, then click shut down or restart. With **Click twice** on, the button changes color and shows **Click again**. Click it once more within 3 seconds.
-* To cancel, wait 3 seconds or move the pointer away. A very fast double-click does not count as the second click.
-* A restart sets the uptime back to zero. With the Windows fast startup option, a shut down may not.
-* The buttons use the colors of your theme (see the **COLORS** tab) and the **Font** of that tab.
+The separate Windhawk mod **Start Menu Size** does the same job. While it is on, these settings do nothing.
 
-To move them by hand:
-
-1. Set **Drag to move** to **ON**.
-2. Drag the buttons.
-3. Set **Drag to move** to **OFF**.
-
-The dragged place is kept until you change **Corner**, **X position** or **Y position**. If you set all three back to what they were when you dragged, the dragged place comes back.
-
-All changes on this tab show at once.
-
-### Every setting: Power buttons
+#### Every setting: Start menu size
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Power buttons** | The master switch for this tab. ON puts the three round buttons on the desktop. OFF removes them. | ON or OFF | ON |
-| **Show uptime** | Shows a line under the buttons with the time since Windows started, such as Up 5h 33m, with days added after 24 hours. OFF leaves only the buttons. | ON or OFF | ON |
-| **Click twice** | ON: shut down and restart need a second click on the same button within 3 seconds, so one stray click does nothing. OFF: one click shuts down or restarts at once. It does not change the Recycle Bin button. | ON or OFF | ON |
-| **Confirm color** | The color of a button, and its label, while it waits for the second click, and of the message when an action fails. Click it to choose it on the color wheel, or type its code there. | Any color | `#ff5a6e` |
-| **Size %** | Size of the buttons and their text. 100 is the normal size, lower is smaller, higher is bigger. | 50 to 300, step 10 | 100 |
-| **Opacity %** | How solid the buttons and text are. 100 is fully solid. Lower numbers let the wallpaper show through. | 10 to 100, step 5 | 100 |
+| **Custom size** | On, the sizes and pinned counts below are used for Start and search. Off, Windows decides them all. | ON or OFF | OFF |
+| **Start width** | Width of the Start menu in pixels; a higher number is wider and can fit more apps in a row. 0 keeps the Windows width. A number under 270 counts as 270, and it is never wider than the screen. Needs **Custom size** on. | 0 to 3840, step 10 | 0 |
+| **Start height** | Height of the Start menu in pixels; a higher number is taller. 0 keeps the Windows height. A number under 300 counts as 300, and it is never taller than the screen. Needs **Custom size** on. | 0 to 2160, step 10 | 0 |
+| **Search width (0 = Start)** | Width of the search window in pixels. 0 uses **Start width**, -1 keeps the Windows width. Needs **Custom size** on. | -1 to 3840, step 10 | 0 |
+| **Search height (0 = Start)** | Height of the search window in pixels. 0 uses **Start height**, -1 keeps the Windows height. Needs **Custom size** on. | -1 to 2160, step 10 | 0 |
+| **Pinned per row (0 = auto)** | How many pinned apps stand in one row of Start; a higher number puts more side by side. 0 fits them to **Start width**, or leaves it to Windows if that is 0 too. Needs **Custom size** on. | 0 to 20 | 0 |
+| **Pinned rows (0 = auto)** | How many rows of pinned apps Start makes room for, never more than your pins fill. 0 takes about half of **Start height**, or leaves it to Windows if that is 0 too; 99 shows all pinned apps. Needs **Custom size** on. | 0 to 99 | 0 |
 
-### Every setting: Place
+### Start button
 
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Corner** | Where the buttons sit on the main screen. Bottom right, Bottom left, Top right and Top left keep them in that corner of the area not covered by the taskbar. Custom places them by X position and Y position, counted from the left and top of the screen. | Bottom right, Bottom left, Top right, Top left, Custom | Bottom right |
-| **X position** | Sideways place in pixels. With a corner, a higher number moves the buttons further from that side. With Custom it is their left edge, so higher moves them right. | 0 to 4000, step 8 | 24 |
-| **Y position** | Up and down place in pixels. With a corner, a higher number moves the buttons further from the top or bottom. With Custom it is about where the shut down and restart row starts, with the bin above it, so higher moves them down. | 0 to 2000, step 8 | 24 |
-| **Layer** | Desktop keeps the buttons on the desktop, behind your windows. On top keeps them above your windows, always in reach. | Desktop, On top | Desktop |
-| **Drag to move** | ON lets you drag the buttons with the mouse. A faint dark box shows the area to drag, and the buttons do not click. Set it OFF when they are where you want them. | ON or OFF | OFF |
-
-### If it does not work
-
-* **There are no buttons.** Check that **Power buttons** is **ON**. With **Layer** on **Desktop**, open windows cover them, so show the desktop.
-* **The buttons are gone while a game or fullscreen program runs.** That is game mode. See the **GAME** tab.
-* **They are in the wrong place.** Pick a **Corner**, then set **X position** and **Y position** to small numbers, such as 24 and 80. With a corner they are distances from its sides. This forgets the dragged place. If the saved place is on no screen, the buttons show in the middle of the main screen.
-* **A click does nothing.** Set **Drag to move** to **OFF**. With **Click twice** on, shut down and restart need the second click.
-* **A button shows that it failed or did not open.** Windows refused the action. Use the Start menu instead.
-
-## 16. DOCK
-This tab makes the app icons on the taskbar grow as the mouse gets near them, like the dock on a Mac. It can also make an icon hop while the mouse rests on it, and it changes the color and size of the Start button. It also has eight taskbar animations, which work without the dock. Use it to make the taskbar livelier and to match the Start button to your theme.
-
-![DOCK tab: dock animation, taskbar animations and Start button settings in three columns](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-dock.jpg)
-
-**You need:** the Windows 11 taskbar. Nothing else.
-
-Only **Dock and Start** needs **RESTART EXPLORER TO APPLY**. All other settings on this tab show at once. Restarting Explorer closes your open folder windows and the Settings app.
-
-### Set up the dock animation
-The app icons and the Start button swell and move apart as the mouse passes over them. This works on the taskbar of each monitor.
-
-![Taskbar icons in a row, the one under the mouse is larger and lit](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dock-grow.jpg)
-1. Open the picker and click **SETTINGS**, then **DOCK**.
-2. Set **Dock and Start** to **ON**. It is on at the start.
-3. If **RESTART EXPLORER TO APPLY** appears, click it.
-4. Move the mouse along the app icons on the taskbar.
-
-### Set up the bounce
-The icon under a resting mouse hops away from the edge of the screen and back, about once every 1.2 seconds. On a taskbar at the left or right it hops up.
-1. Set up the dock animation first.
-2. On the **DOCK** page, set **Bounce on open** to **ON**.
-3. Rest the mouse on an icon and keep it still. Change **Delay (ms)** to make the hopping start sooner or later.
-
-### Set up the Start button
 The Windows logo on the Start button takes the color and size you choose.
-1. Set up the dock animation first, because **Dock and Start** also switches the Start button look.
-2. On the **DOCK** page, click **Color** until you see the choice you want.
+1. Set up the dock animation on the **DOCK** tab first, because **Dock and Start** also switches the Start button look.
+2. On the **START** tab, click **Color** until you see the choice you want.
 3. Change **Size %** with **-** and **+**. Use **Hue shift**, **Saturation %**, **Brightness %** and **Opacity %** to fine-tune the color.
 
-### Set up the taskbar animations
-
-![The taskbar with the running light, the click ripple, the jump, the attention ring and the slide-in](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/taskbar-animations.jpg)
-All eight are off at the start. Each works on its own, also while **Dock and Start** is **OFF**.
-
-1. Open the picker and click **SETTINGS**, then **DOCK**.
-2. Under **Taskbar animations** or **Always on**, set the animations you want to **ON**.
-
-The four under **Always on** stop while you play, if **Game mode** on the **GAME** tab is **ON**. They come back after the game.
-
-### Every setting: Dock animation
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Dock and Start** | Turns on or off the growing icons, the bounce and the Start button look. After you change it, click **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
-| **Maximum size %** | How big the icon under the mouse gets, as a percent of its normal size. A low value such as 110 is a gentle swell, and a high value such as 200 makes it twice as big. | 105 to 220, step 5 | 130 |
-| **Effect radius** | How far from the mouse, along the taskbar, icons still grow. A low value such as 40 grows only the icon under the mouse or very near it, and a high value such as 300 makes a long wave of many icons. | 20 to 400, step 10 | 100 |
-| **Spacing %** | How far icons move apart to make room for the big ones. At 0 they stay in place and overlap, at 100 they move far enough not to overlap, and at 200 there are clear gaps between them. | 0 to 200, step 5 | 50 |
-| **Curve** | The shape of the wave. **Smooth** is a round, soft hill, **Linear** shrinks evenly with distance from the mouse, and **Snappy** is a sharp peak where mostly the icon under the mouse grows. | Smooth, Linear, Snappy | Smooth |
-| **Responsiveness** | How quickly icons follow the mouse. A low value such as 5 makes them glide and lag behind, and a high value such as 60 makes them react almost at once. | 1 to 60, step 5 | 60 |
-| **Fade (ms)** | How long, in milliseconds (1000 is one second), the effect takes to fade in when the mouse reaches the icons and to fade out when it leaves. A low value such as 0 switches it at once, and a high value such as 800 eases it in and out slowly. | 0 to 1000, step 10 | 150 |
-| **Bounce on open** | When the mouse rests still on an icon, that icon keeps hopping until you move the mouse. It does not wait for a program to open, despite the name. **OFF** keeps the icon still. | ON or OFF | ON |
-| **Delay (ms)** | How long, in milliseconds (1000 is one second), the mouse must rest before the hopping starts. A low value such as 0 starts it as soon as you stop, and a high value such as 2000 waits two seconds. Needs **Bounce on open**. | 0 to 3000, step 50 | 500 |
-
-### Every setting: Taskbar animations
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Click ripple** | ON spreads a neon ring from the icon you click. | ON or OFF | OFF |
-| **Launch jump** | ON makes an icon hop while its program opens. It lands when the window appears. | ON or OFF | OFF |
-| **Attention shake** | ON makes an icon that wants your attention shake and glow until you open it. It needs **Show flashing on taskbar apps** in Windows Settings: Personalization, Taskbar, Taskbar behaviors. | ON or OFF | OFF |
-| **Slide-in** | ON lets the icons rise into place one after another when Explorer starts or the taskbar changes edge. | ON or OFF | OFF |
-
-### Every setting: Always on
-
-| Setting | What it does | Values | Starts as |
-|---|---|---|---|
-| **Running light** | ON sends a bright spot along the neon edge, from the first theme color to the second. | ON or OFF | OFF |
-| **Breathing glow** | ON makes the neon edges slowly brighter and dimmer. | ON or OFF | OFF |
-| **Dance to music** | ON makes the icons bob with the beat of whatever the PC plays. They rest in silence. | ON or OFF | OFF |
-| **Sparks** | ON lets a few small neon particles drift up from the icons. | ON or OFF | OFF |
-
-### Every setting: Start button
+#### Every setting: Start button
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
@@ -1709,15 +1567,73 @@ The four under **Always on** stop while you play, if **Game mode** on the **GAME
 | **Brightness %** | How light the logo is. A low value is dark, with 0 black, 100 is normal, and a high value such as 160 is paler and closer to white. | 0 to 200, step 10 | 100 |
 | **Opacity %** | How solid the logo is. A low value lets the taskbar show through, with 0 invisible, and 100 is fully solid. | 0 to 100, step 5 | 100 |
 
-### If it does not work
-* **The icons do not grow.** Check that **Dock and Start** is **ON**, then restart Explorer. Turn off any other mod that animates the taskbar icons.
-* **Search, Task view or the tray icons do not grow.** This is normal. Only app icons and the Start button grow.
-* **The Start button does not grow.** Turn on **Animate with dock**.
-* **The icons do not hop.** Turn on **Bounce on open**, keep the mouse completely still near the middle of an icon, and wait for the time in **Delay (ms)**. With a very small **Effect radius** you must be closer to the middle.
-* **The Start button color looks wrong.** Set **Hue shift** to 0, and **Saturation %**, **Brightness %** and **Opacity %** to 100. Turn off any other mod that recolors the Start button.
-* **Dance to music** does not move the icons. They rest in silence. Play a sound on the PC.
+### Launcher wheel
 
-## 17. TASKBAR
+A ring of your apps that opens around the mouse, to start an app or switch to it with one movement.
+
+![The launcher wheel: File Explorer, Notepad, Calculator and Tools in a ring, with File Explorer lit](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wheel.jpg)
+
+#### Set it up
+
+1. Set **Launcher wheel** to **ON**.
+2. Choose **Hold button** and **Hold keys**.
+3. Hold the button or the keys to see the wheel.
+
+The wheel starts with the desktop apps pinned on your taskbar. Pinned Microsoft Store apps are not among them. To choose your own apps:
+
+1. Click the value next to **Wheel apps**.
+2. Click an app to add it. Click it again to remove it. The number is its place, counted clockwise from the top. If you remove every app, the list stays empty and no wheel opens.
+3. Type to search. **Backspace** deletes a letter and **Esc** clears the search.
+4. Use **EARLIER**, **MORE** or the mouse wheel to turn the pages.
+5. Click **BACK** when you are done.
+
+**USE MY PINNED APPS** goes back to the pinned apps. While they are in use, the button reads **SHOWS YOUR PINNED APPS**. When the wheel is full, the list says **FULL**: remove an app first.
+
+![The list of installed apps after typing win: only the apps with these letters in their name are left](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-apps-list.jpg)
+
+#### Use it
+
+1. Hold the mouse button (**Back** at first) or the keys (**Ctrl+Alt+Z** at first).
+2. Move toward an app and let go. The app starts, or a window of it comes to the front.
+3. With **Show open windows** on, you can pick one window of a running app: point at the app, move further out to the window or to **New window**, and let go. Dots under an app show that it has open windows.
+4. To cancel, let go in the middle or press **Esc**.
+
+![The launcher wheel with File Explorer lit, a small preview of its open window and New window further out](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wheel-windows.jpg)
+
+With **Tools slice** on, point at **Tools**, move further out and let go:
+
+![The launcher wheel with Tools lit and its six tools around it: three timers, Screenshot, Calculator and Quick note](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/wheel-tools.jpg)
+
+* **Screenshot** opens the Windows screen capture.
+* **Calculator** opens the calculator.
+* **Quick note** opens Notepad.
+* **5 minutes**, **15 minutes** or **30 minutes** starts a timer. At the end, a **TIME'S UP** disc shows and the Windows alarm sounds.
+
+While a timer runs, the wheel offers **Stop timer** in place of the three times. Point at **Tools** to see the time left.
+
+A short press of the mouse button still does its usual job, such as going back. In a fullscreen game or video the button does not open the wheel. The keys still do.
+
+#### Every setting: Launcher wheel
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Launcher wheel** | Turns the launcher wheel on, a ring of apps that opens around the mouse. Off, its button and keys do what they did before. | ON or OFF | ON |
+| **Hold button** | The mouse button you hold to open the wheel; a short press still does the button's own job. Back is the rear side button, Forward is the front side button, Middle is the wheel button (not on the taskbar), None leaves only the keys. | Back, Forward, Middle, None | Back |
+| **Hold keys** | The keys you hold to open the wheel. Click the value, erase it with Backspace, type keys such as Ctrl+Alt+Z and press **Enter**: Ctrl, Alt, Shift or Win plus a letter, digit or F key. An empty value goes back to Ctrl+Alt+Z, and **TAKEN** means another program uses the keys. | Keys such as `Ctrl+Alt+Z` | `Ctrl+Alt+Z` |
+| **Wheel apps** | Which apps are on the wheel. Click it for a list of your apps; the value shows **Pinned apps** or how many you chose. | A list of apps | Pinned apps |
+| **Show open windows** | On, pointing at a running app shows its windows and **New window** outside the ring, and letting go on the app brings a window to the front. Off, the wheel always starts the app. | ON or OFF | ON |
+| **Tools slice** | On, the wheel has a **Tools** place (screenshot, calculator, note, timer) and room for 11 apps. Off, there is no Tools place and there is room for 12 apps. | ON or OFF | ON |
+
+### If it does not work
+
+* **The Start menu size does not change.** Check that **Custom size** is **ON**. Turn off the separate **Start Menu Size** mod, then restart the PC.
+* **The search window keeps its size.** The first time, the mod may need the internet to prepare this. Connect, then restart the PC.
+* **The Start button does not grow.** Turn on **Animate with dock**.
+* **The Start button color looks wrong.** Set **Hue shift** to 0, and **Saturation %**, **Brightness %** and **Opacity %** to 100. Turn off any other mod that recolors the Start button.
+* **The wheel does not open.** Check **Hold button** and **Hold keys**. If the keys show **TAKEN**, choose others. In fullscreen, use the keys. With **Middle**, move off the taskbar.
+* **The wheel misses an app.** Pinned Microsoft Store apps are not taken over. Add the app through **Wheel apps**.
+
+## 16. TASKBAR
 
 This tab sets how the taskbar looks, what shape it has, where it stands, how big it is and which tray icons it shows. The tray is the group of small icons next to the clock. It also has three extras: apps beside the dock, middle-click to end a program and **Run as administrator** in the taskbar menu.
 
@@ -1897,13 +1813,87 @@ The **Small** settings count only while Windows shows smaller taskbar buttons. Y
 * **The tray does not show when you press Win+B.** It stays hidden while a window covers it. Rest the mouse in the corner.
 * **Middle-click only flashes a menu, or does nothing.** Turn on **End task** in Windows, and click an app's button, not an empty part of the taskbar.
 
+## 17. DOCK
+
+This tab makes the app icons on the taskbar grow as the mouse gets near them, like the dock on a Mac. It can also make an icon hop while the mouse rests on it. It also has eight taskbar animations, which work without the dock. Use it to make the taskbar livelier. The color and size of the Start button are on the **START** tab.
+
+![The DOCK tab: the dock animation at the left and the taskbar animations at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-dock.jpg)
+
+**You need:** the Windows 11 taskbar. Nothing else.
+
+Only **Dock and Start** needs **RESTART EXPLORER TO APPLY**. All other settings on this tab show at once. Restarting Explorer closes your open folder windows and the Settings app.
+
+### Set up the dock animation
+The app icons and the Start button swell and move apart as the mouse passes over them. This works on the taskbar of each monitor.
+
+![Taskbar icons in a row, the one under the mouse is larger and lit](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/dock-grow.jpg)
+1. Open the picker and click **SETTINGS**, then **DOCK**.
+2. Set **Dock and Start** to **ON**. It is on at the start.
+3. If **RESTART EXPLORER TO APPLY** appears, click it.
+4. Move the mouse along the app icons on the taskbar.
+
+### Set up the bounce
+The icon under a resting mouse hops away from the edge of the screen and back, about once every 1.2 seconds. On a taskbar at the left or right it hops up.
+1. Set up the dock animation first.
+2. On the **DOCK** tab, set **Bounce on open** to **ON**.
+3. Rest the mouse on an icon and keep it still. Change **Delay (ms)** to make the hopping start sooner or later.
+
+### Set up the taskbar animations
+
+![The taskbar with the running light, the click ripple, the jump, the attention ring and the slide-in](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/taskbar-animations.jpg)
+All eight are off at the start. Each works on its own, also while **Dock and Start** is **OFF**.
+
+1. Open the picker and click **SETTINGS**, then **DOCK**.
+2. Under **Taskbar animations** or **Always on**, set the animations you want to **ON**.
+
+The four under **Always on** stop while you play, if **Game mode** on the **GAME** tab is **ON**. They come back after the game.
+
+### Every setting: Dock animation
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Dock and Start** | Turns on or off the growing icons, the bounce and the Start button look. After you change it, click **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
+| **Maximum size %** | How big the icon under the mouse gets, as a percent of its normal size. A low value such as 110 is a gentle swell, and a high value such as 200 makes it twice as big. | 105 to 220, step 5 | 130 |
+| **Effect radius** | How far from the mouse, along the taskbar, icons still grow. A low value such as 40 grows only the icon under the mouse or very near it, and a high value such as 300 makes a long wave of many icons. | 20 to 400, step 10 | 100 |
+| **Spacing %** | How far icons move apart to make room for the big ones. At 0 they stay in place and overlap, at 100 they move far enough not to overlap, and at 200 there are clear gaps between them. | 0 to 200, step 5 | 50 |
+| **Curve** | The shape of the wave. **Smooth** is a round, soft hill, **Linear** shrinks evenly with distance from the mouse, and **Snappy** is a sharp peak where mostly the icon under the mouse grows. | Smooth, Linear, Snappy | Smooth |
+| **Responsiveness** | How quickly icons follow the mouse. A low value such as 5 makes them glide and lag behind, and a high value such as 60 makes them react almost at once. | 1 to 60, step 5 | 60 |
+| **Fade (ms)** | How long, in milliseconds (1000 is one second), the effect takes to fade in when the mouse reaches the icons and to fade out when it leaves. A low value such as 0 switches it at once, and a high value such as 800 eases it in and out slowly. | 0 to 1000, step 10 | 150 |
+| **Bounce on open** | When the mouse rests still on an icon, that icon keeps hopping until you move the mouse. It does not wait for a program to open, despite the name. **OFF** keeps the icon still. | ON or OFF | ON |
+| **Delay (ms)** | How long, in milliseconds (1000 is one second), the mouse must rest before the hopping starts. A low value such as 0 starts it as soon as you stop, and a high value such as 2000 waits two seconds. Needs **Bounce on open**. | 0 to 3000, step 50 | 500 |
+
+### Every setting: Taskbar animations
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Click ripple** | ON spreads a neon ring from the icon you click. | ON or OFF | OFF |
+| **Launch jump** | ON makes an icon hop while its program opens. It lands when the window appears. | ON or OFF | OFF |
+| **Attention shake** | ON makes an icon that wants your attention shake and glow until you open it. It needs **Show flashing on taskbar apps** in Windows Settings: Personalization, Taskbar, Taskbar behaviors. | ON or OFF | OFF |
+| **Slide-in** | ON lets the icons rise into place one after another when Explorer starts or the taskbar changes edge. | ON or OFF | OFF |
+
+### Every setting: Always on
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Running light** | ON sends a bright spot along the neon edge, from the first theme color to the second. | ON or OFF | OFF |
+| **Breathing glow** | ON makes the neon edges slowly brighter and dimmer. | ON or OFF | OFF |
+| **Dance to music** | ON makes the icons bob with the beat of whatever the PC plays. They rest in silence. | ON or OFF | OFF |
+| **Sparks** | ON lets a few small neon particles drift up from the icons. | ON or OFF | OFF |
+
+### If it does not work
+
+* **The icons do not grow.** Check that **Dock and Start** is **ON**, then restart Explorer. Turn off any other mod that animates the taskbar icons.
+* **Search, Task view or the tray icons do not grow.** This is normal. Only app icons and the Start button grow.
+* **The icons do not hop.** Turn on **Bounce on open**, keep the mouse completely still near the middle of an icon, and wait for the time in **Delay (ms)**. With a very small **Effect radius** you must be closer to the middle.
+* **Dance to music** does not move the icons. They rest in silence. Play a sound on the PC.
+
 ## 18. GAME
 
 Game mode notices when you play and hides the mod's desktop extras, then brings them back afterwards. Use it so that nothing from the mod sits over your game or on a second screen while you play.
 
 ![GAME tab: the Game mode group at the left and the Hide in games group at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-game.jpg)
 
-**You need:** Nothing else. A hide switch matters only when that item is on: see the **CLOCK**, **POWER**, **WINDOWS** and **MUSIC** tabs.
+**You need:** Nothing else. A hide switch matters only when that item is on: see the **CLOCK**, **DESKTOP**, **WINDOWS** and **MUSIC** tabs.
 
 ### Set up game mode
 
@@ -1947,7 +1937,7 @@ The items are hidden on every screen.
 
 **Running light**, **Breathing glow**, **Dance to music** and **Sparks** on the **DOCK** tab also stop while a game runs. They have no switch here.
 
-While a game runs, the launcher wheel does not open from its mouse button, and dragging from anywhere does not move the window you are using. See the **APPS** and **WINDOWS** tabs.
+While a game runs, the launcher wheel does not open from its mouse button, and dragging from anywhere does not move the window you are using. See the **START** and **WINDOWS** tabs.
 
 All changes on this tab show at once.
 
@@ -1981,7 +1971,51 @@ A program found with **FIND IN FILE EXPLORER** gets a shortcut in the folder `Do
 * **The visualizer still disappears with its switch off.** Unless it is set to stay on top, it also stops drawing when a fullscreen program covers its screen. See the **MUSIC** tab.
 * **The items do not hide.** Check that **Game mode** and the switch for that item are **ON**.
 
-## 19. RGB
+## 19. PICKER
+
+This tab sets the two shortcut keys of the themes and the tools of the theme picker.
+
+![The PICKER tab: the two shortcut keys at the left and the picker tools at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-picker.jpg)
+
+**You need:** the two shortcut keys need **Theme hotkeys switch the color theme** to be on, which it is at the start. That switch is only in Windhawk.
+
+### Use the theme keys
+
+1. On the first screen of the picker, click the star on each tile you like.
+2. Press **Ctrl+Alt+P** anywhere in Windows. The next starred theme is applied, and its name shows for a moment near the bottom of the main screen.
+
+To change one of the two keys:
+
+1. On the **PICKER** tab, click the value of **Theme switch** or **Open this picker**.
+2. Delete the old text and type the new keys as words, for example `Ctrl+Alt+T`. Do not press the keys themselves.
+3. Press **Enter**.
+
+A key is one or more of `Ctrl`, `Alt`, `Shift` and `Win`, then one letter, digit or `F1` to `F24`, joined with `+`. A single letter or digit alone means **Ctrl+Alt** and that character. Text that cannot be read as a key is dropped and the old key stays.
+
+**TAKEN** behind a key means that Windows did not let the mod have it, because another program already uses it. The key does nothing for the mod until you choose another one. Giving both rows the same keys also marks one as **TAKEN**. The **HEALTH** page shows the same state as **TAKEN BY ANOTHER APP**.
+
+### Every setting: Shortcut keys
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Theme switch** | The keys that switch to the next starred theme from anywhere in Windows. With no star, they switch to the next theme in the list. An emptied row goes back to Ctrl+Alt+P. | Keys such as `Ctrl+Alt+P` | `Ctrl+Alt+P` |
+| **Open this picker** | The keys that open the theme picker from anywhere in Windows. This row cannot be left empty. | Keys such as `Ctrl+Win+Alt+P` | `Ctrl+Win+Alt+P` |
+
+### Every setting: Picker tools
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Setting search** | ON shows the **SEARCH** button in the picker. OFF hides it. | ON or OFF | ON |
+| **Profiles** | ON shows the **PROFILES** button in the picker. OFF hides it; your saved profiles stay on the PC and come back when you turn it on again. | ON or OFF | ON |
+| **First-start setup** | ON shows a few questions the first time the mod runs, and the button on the **HEALTH** page that opens them again. OFF turns both off. | ON or OFF | ON |
+
+### If it does not work
+
+* **The picker does not open with its keys.** In Windhawk, open this mod's **Settings** tab. Check that **Theme hotkeys switch the color theme** is on. If it is on, another program may use the keys: type other keys into **Theme picker keys** there.
+* **A key shows TAKEN.** Type a different combination, or close the program that uses it and then change any setting of the mod.
+* **The theme key always gives the same theme.** Only that theme has a star. Star more themes, or remove the star.
+
+## 20. RGB
 
 This tab makes the colored lights of your PC follow your theme, through the program SignalRGB. SignalRGB is a separate program that controls the lights in keyboards, fans, strips and other parts. Here you choose the moving pattern, its colors and its glow.
 
@@ -1991,7 +2025,7 @@ This tab makes the colored lights of your PC follow your theme, through the prog
 
 ### Set up the lights
 
-The lights run in your theme colors (see the **COLORS** tab). It is off until you turn it on.
+The lights run in your theme colors (see the **THEME** tab). It is off until you turn it on.
 
 1. Install SignalRGB and open it once.
 2. Open the picker, click **SETTINGS**, then the **RGB** tab.
@@ -2123,7 +2157,7 @@ The **Neon Theme** effect, the macro action and the macro stay in SignalRGB. The
 * **You want another SignalRGB effect.** Turn **Follow the theme** off first.
 * **A setting does nothing.** Some settings work only in some looks. The table above says which.
 
-## 20. RGB FX
+## 21. RGB FX
 
 This tab adds extra effects to your computer's lights: they can move with your Spotify music, show the volume, warn you when the computer is hot and blink when a window wants you. The five features are separate, so use only the ones you like. The colors and the basic look of the lights are on the **RGB** tab. All changes here show at once, and you never need to restart Explorer. The Spotify beat, visualizer bar and blink settings are also on the page of the **Neon Theme** effect in SignalRGB. The volume and heat alert settings are only in the picker.
 
@@ -2196,7 +2230,7 @@ When you change the Windows volume, the brightness of the lights shows how loud 
 
 #### Set it up
 
-1. Open the picker, click **SETTINGS**, then **APPS**, and set **Clock, idle screen, popups** to **ON**.
+1. Open the picker, click **SETTINGS**, then **THEME**, and set **Clock, idle screen, popups** to **ON**.
 2. Click the **RGB FX** tab and set **Shows the volume** to **ON**.
 3. Change the volume and watch the lights.
 
@@ -2204,7 +2238,7 @@ When you change the Windows volume, the brightness of the lights shows how loud 
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Shows the volume** | While you change the volume, the lights are as bright as the volume is loud, and off while muted. It needs Follow the theme on the RGB tab and Clock, idle screen, popups on the APPS tab; the Volume popup itself can be off. | ON or OFF | ON |
+| **Shows the volume** | While you change the volume, the lights are as bright as the volume is loud, and off while muted. It needs Follow the theme on the RGB tab and Clock, idle screen, popups on the THEME tab; the Volume popup itself can be off. | ON or OFF | ON |
 | **Time (ms)** | How long after the last volume change the normal brightness comes back, in thousandths of a second (1000 is one second). | 300 to 5000, step 100 | 1500 |
 
 ### Heat alert
@@ -2260,11 +2294,11 @@ The lights blink when a window wants you, for example when its taskbar button fl
 * **No beat.** Use the Spotify desktop app, not the web player, and check that **Beat with Spotify** is on. Right after SignalRGB starts, wait half a minute.
 * **The beat style, power, dim or fade changes nothing.** The **Spotify visualizer** look shows bars instead and does not use these four.
 * **The bar settings change nothing.** Set **Look** on the **RGB** tab to **Spotify visualizer**.
-* **The volume does not change the brightness.** Check **Clock, idle screen, popups** on the **APPS** tab.
+* **The volume does not change the brightness.** Check **Clock, idle screen, popups** on the **THEME** tab.
 * **The heat warning is not fully red.** A third color stays as it is, and **Rainbow drift** turns the red into other colors. Switch off **Third color on** and set **Rainbow drift** to 0 on the **RGB** tab.
 * **The lights do not blink.** Check both switches on the **WINDOWS** tab: **Window borders** and **Blink on attention**.
 
-## 21. LCD
+## 22. LCD
 
 Many liquid coolers have a small screen that SignalRGB can control. This tab puts a neon face on it: a clock, two round gauges, a wide box with more readings, and your own photo, GIF or video. It uses your theme colors.
 
@@ -2557,15 +2591,15 @@ The line at the bottom of the tab says what is going on.
 * **A gauge shows two dashes.** Its sensor is **None** or does not exist. Choose another one.
 * **A small value is missing.** Its sensor does not exist on your PC. Choose another one.
 
-## 22. Things without a setting
+## 23. Things without a setting
 These things happen by themselves and have no switch of their own.
 
 * **Theme name:** when you change the theme with the keys, a tile or the color wheel, its name shows for about 1.5 seconds near the bottom of the main screen.
 * **Live changes:** all parts of the mod watch the picker. Most changes show without a restart.
 * **Retry:** a part on the HEALTH page that failed to start is tried again each time a setting changes.
-* **The picker remembers:** its place on the screen, and while the mod keeps running, the last tab you opened. After a visit to HEALTH, **SETTINGS** starts at **COLORS**.
+* **The picker remembers:** its place on the screen, and while the mod keeps running, the last tab you opened. After a visit to HEALTH, **SETTINGS** starts at **THEME**.
 
-## 23. The setting that is only in Windhawk
+## 24. The setting that is only in Windhawk
 One switch is not in the picker: **Theme hotkeys switch the color theme**. It is on at the start.
 
 | Value | What happens |
@@ -2584,7 +2618,7 @@ While it is off, your other settings stay as they are. You change them on Windha
 4. Find **Theme hotkeys switch the color theme** in the color settings at the top.
 5. Change it and click **Save settings**.
 
-## 24. All hotkeys and mouse actions
+## 25. All hotkeys and mouse actions
 
 The keys below are the ones the mod starts with. A feature must be on for its keys and mouse actions to work. **None** in the last column means you cannot change it.
 
@@ -2594,13 +2628,13 @@ To type your own keys, use **Ctrl**, **Alt**, **Shift** or **Win**, then a lette
 
 | Press | What happens | Changed on |
 |---|---|---|
-| **Ctrl+Win+Alt+P** | Opens the theme picker, or brings it to the front. | **COLORS** tab |
-| **Ctrl+Alt+P** | Goes to the next starred theme. With no star, goes to the next theme. | **COLORS** tab |
-| Hold the mouse **Back** side button | Opens the launcher wheel after a short moment, or at once when you move the mouse. A short click still goes back. It does not open over a fullscreen program. | **APPS** tab |
-| Hold **Ctrl+Alt+Z** | Opens the launcher wheel. | **APPS** tab |
-| **Ctrl+Alt+S** | Switches to the next sound device. | **SOUND** tab |
-| Volume up, volume down and mute keys | Change the volume and show the neon volume popup. | **SOUND** tab |
-| **Caps Lock**, **Num Lock**, **Scroll Lock** | Show a popup with the new state. | **APPS** tab |
+| **Ctrl+Win+Alt+P** | Opens the theme picker, or brings it to the front. | **PICKER** tab |
+| **Ctrl+Alt+P** | Goes to the next starred theme. With no star, goes to the next theme. | **PICKER** tab |
+| Hold the mouse **Back** side button | Opens the launcher wheel after a short moment, or at once when you move the mouse. A short click still goes back. It does not open over a fullscreen program. | **START** tab |
+| Hold **Ctrl+Alt+Z** | Opens the launcher wheel. | **START** tab |
+| **Ctrl+Alt+S** | Switches to the next sound device. | **POPUPS** tab |
+| Volume up, volume down and mute keys | Change the volume and show the neon volume popup. | **POPUPS** tab |
+| **Caps Lock**, **Num Lock**, **Scroll Lock** | Show a popup with the new state. | **POPUPS** tab |
 
 The two theme picker hotkeys also need the switch that is only in Windhawk. See the chapter about that setting.
 
@@ -2608,9 +2642,9 @@ The two theme picker hotkeys also need the switch that is only in Windhawk. See 
 
 | Do this | What happens | Changed on |
 |---|---|---|
-| Point at an app and let go | Starts the app, or brings its last window to the front. | **APPS** tab |
-| Point at a running app, move further out to a window, let go | Brings that window to the front. **New window** starts another one. | **APPS** tab |
-| Point at **Tools**, move further out, let go | Screenshot, Calculator, Quick note, or a timer of 5, 15 or 30 minutes. While a timer runs, **Stop timer** is there. | **APPS** tab |
+| Point at an app and let go | Starts the app, or brings its last window to the front. | **START** tab |
+| Point at a running app, move further out to a window, let go | Brings that window to the front. **New window** starts another one. | **START** tab |
+| Point at **Tools**, move further out, let go | Screenshot, Calculator, Quick note, or a timer of 5, 15 or 30 minutes. While a timer runs, **Stop timer** is there. | **START** tab |
 | Let go in the middle, or press **Esc** | Closes the wheel and does nothing. | None |
 
 ### Windows
@@ -2641,15 +2675,15 @@ If you swapped your mouse buttons in Windows, drag from anywhere uses the right 
 | Drag the now-playing card | Moves it. **Drag to move** must be on and **Back to start** off. | **MUSIC** tab |
 | Click a button of the now-playing card | Previous song, play or pause, next song. | **MUSIC** tab |
 | Drag the visualizer | Moves it. **Drag to move** must be on and **Back to start** off. | **MUSIC** tab |
-| Click the Recycle Bin button | Opens the Recycle Bin. | **POWER** tab |
-| Right-click the Recycle Bin button | Empties the bin after Windows asks you. | **POWER** tab |
-| Click shut down or restart | Shuts down or restarts. With **Click twice** on, click a second time after a short pause, within 3 seconds. | **POWER** tab |
-| Drag a power button | Moves the buttons while **Drag to move** is on. They do not click then. | **POWER** tab |
-| Click the minus on a download card | Shrinks the cards to a small pill. Click the pill to bring them back. | **APPS** tab |
-| Click a download card | Opens Steam's download page or your Downloads folder. A card marked **DONE** shows the file. | **APPS** tab |
-| Click the Windows notice of a finished download | Shows the file. | **APPS** tab |
-| Move the mouse or press a key on the idle screen | Leaves the idle screen. | **IDLE** tab |
-| Press a key or click during the boot intro | Skips it. Moving the mouse does not. | **IDLE** tab |
+| Click the Recycle Bin button | Opens the Recycle Bin. | **DESKTOP** tab |
+| Right-click the Recycle Bin button | Empties the bin after Windows asks you. | **DESKTOP** tab |
+| Click shut down or restart | Shuts down or restarts. With **Click twice** on, click a second time after a short pause, within 3 seconds. | **DESKTOP** tab |
+| Drag a power button | Moves the buttons while **Drag to move** is on. They do not click then. | **DESKTOP** tab |
+| Click the minus on a download card | Shrinks the cards to a small pill. Click the pill to bring them back. | **POPUPS** tab |
+| Click a download card | Opens Steam's download page or your Downloads folder. A card marked **DONE** shows the file. | **POPUPS** tab |
+| Click the Windows notice of a finished download | Shows the file. | **POPUPS** tab |
+| Move the mouse or press a key on the idle screen | Leaves the idle screen. | **IDLE + INTRO** tab |
+| Press a key or click during the boot intro | Skips it. Moving the mouse does not. | **IDLE + INTRO** tab |
 
 ### In the theme picker
 
@@ -2666,7 +2700,7 @@ If you swapped your mouse buttons in Windows, drag from anywhere uses the right 
 | Turn the mouse wheel in a long list or in the search results | Goes to the next or previous page. |
 | Click or drag on the color wheel and the bar | Picks your own color. |
 
-## 25. Troubleshooting
+## 26. Troubleshooting
 
 Problems with one feature are at the end of that tab's chapter. Start with the **HEALTH** page: open the picker and click **HEALTH**. The chapter about that page explains every row.
 
@@ -2702,7 +2736,7 @@ Or start the program without administrator rights. A few programs, such as the C
 * The mod is then also loaded inside that program. If the program misbehaves, take its name off the list.
 * Do not add games that have anti-cheat protection.
 
-## 26. Questions and answers
+## 27. Questions and answers
 
 **Does it slow the PC down?**
 The mod does some work all the time, such as drawing the desktop parts you turn on. A desktop part that is off is not started. If your PC feels slower, turn off what you do not use. The visualizer, glow and light effects are good ones to try first.
@@ -2725,7 +2759,7 @@ Only Windows' own parts, Windhawk's window, the task manager Argus, if you have 
 **Do I need SignalRGB or a cooler with a screen?**
 No. Only the **RGB**, **RGB FX** and **LCD** tabs need them.
 
-## 27. Back up, update and remove
+## 28. Back up, update and remove
 
 ### Back up and restore
 
@@ -2768,7 +2802,13 @@ Do not install again before the restart.
 
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there, but nothing of the mod runs any more.
 
-## 28. What's new
+## 29. What's new
+
+### 2.26.13
+* **Wallpaper:** the pictures move: rain, light trails, fireflies, snow, a neon grid or bubbles. Each theme picture has its own movement, and you can choose one for each of your pictures on the wallpaper page. Strength, speed and the pauses are on the **DESKTOP** tab.
+* **Wallpaper:** the mod downloads the pictures of six themes by itself: NEON, TAILLIGHT, NIGHT VISION, ICE, SYNTHWAVE and TOXIC.
+* **Mouse pointers:** choose between your own pointers, a new set in the theme's colors and the ones of Windows.
+* **Picker:** the settings tabs have a new order, so that the settings that work together are on the same tab.
 
 ### 2.26.12
 * **Wallpaper:** the **WINDOWS BACKGROUND** tile shows your real background instead of an empty page.
@@ -2780,7 +2820,7 @@ Windows, Windhawk and SignalRGB keep their own history, such as recently opened 
 * **Wallpaper:** the page shows your real Windows background, and the screens are in order.
 
 ### 2.26.10
-* **Wallpaper:** each screen can show one of your own pictures or the picture of the theme. The switch is on the **COLORS** tab, under **Wallpaper**. Your Windows background is not changed, and it shows while a theme has no picture yet.
+* **Wallpaper:** each screen can show one of your own pictures or the picture of the theme. The switch is on the **DESKTOP** tab, under **Wallpaper**. Your Windows background is not changed, and it shows while a theme has no picture yet.
 
 ### 2.26.9
 - **Updates:** the switch **Also test versions** is now called **Get beta versions (may be unstable)**. Your choice stays.
@@ -2889,7 +2929,7 @@ See the **TASKBAR** tab.
 
 ### 2.20.0
 
-* **Classic look:** the shine and shapes of Windows 7 in the colors of your theme: right-click menus, taskbar, Start button, Start menu, app windows and notifications. It is off at first, and each part has its own switch. See the **COLORS** tab.
+* **Classic look:** the shine and shapes of Windows 7 in the colors of your theme: right-click menus, taskbar, Start button, Start menu, app windows and notifications. It is off at first, and each part has its own switch. See the **THEME** tab.
 * **Font** moved from the **TASKBAR** tab to the **COLORS** tab.
 
 ### 2.19.0
@@ -2897,7 +2937,7 @@ See the **TASKBAR** tab.
 * **First-start setup:** a few questions the first time the mod runs. See the theme picker chapter.
 * **Search:** type a word to find any setting. See the theme picker chapter.
 * **Profiles:** save up to four whole setups and bring them back with a click. See the theme picker chapter.
-* **Themes by time of day:** one theme for the day and one for the night. It is off at first. See the **COLORS** tab.
+* **Themes by time of day:** one theme for the day and one for the night. It is off at first. See the **THEME** tab.
 * **Now-playing card:** the song, artist and cover on the desktop, with buttons. It is off at first. See the **MUSIC** tab.
 * **MUSIC tab:** the visualizer moved here from the **SOUND** tab.
 * **HEALTH page:** it now shows every part of the mod.
@@ -2918,8 +2958,8 @@ See the **TASKBAR** tab.
 * **Apps beside the dock:** windows left and right of the taskbar icons reach the bottom of the screen. A window behind the icons still stops above them. The tray and clock hide only while a window covers their corner, and show again while the mouse rests there. It is off at first. See the **TASKBAR** tab.
 * **Drag from anywhere:** hold **Shift** and drag a window from any point inside it. Snap zones are also faster. See the **WINDOWS** tab. Turn off the separate AltDrag mod first.
 * Drag from anywhere and snap zones also work on the windows of Argus and of Windhawk.
-* **Start menu size:** your own width and height for Start and search, and how many pinned apps show. See the **APPS** tab.
-* **Desktop visualizer:** moving shapes that follow your PC's sound, in eight styles. You can move it and lock its position. See the **SOUND** tab.
+* **Start menu size:** your own width and height for Start and search, and how many pinned apps show. See the **START** tab.
+* **Desktop visualizer:** moving shapes that follow your PC's sound, in eight styles. You can move it and lock its position. See the **MUSIC** tab.
 
 ### Earlier versions
 
@@ -2941,7 +2981,7 @@ See the **TASKBAR** tab.
 * **2.4.0:** light brightness follows the volume, and a boot intro.
 * **2.3.0:** the theme picker, the launcher wheel, game mode, the **HEALTH** page, and backup and restore.
 
-## 29. Credits
+## 30. Credits
 
 Neon Windows Styler is by BoostdSierra. The source code is published under the GNU General Public License v3.0.
 
