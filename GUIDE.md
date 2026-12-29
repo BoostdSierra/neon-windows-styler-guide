@@ -2798,6 +2798,8 @@ The LCD tab is in the picker, the neon window where you change everything. A tab
 
 While the tab is open, you see a live view of the cooler screen. It is a copy that changes as the screen changes. It shows under the picker, or above it when there is too little room below. With two cooler screens, it shows only the first.
 
+Under the picture stand the name of the screen, its size and its shape, such as ROUND or WIDE.
+
 A setting is one line that you can change. A dim (faded) setting has nothing to change right now, usually because its switch is off. A switch is a setting that is ON or OFF. While **Neon face on the screen** is **OFF**, all the settings on the other six pages are dim.
 
 To change a number, click the minus or plus. You can also click the number and type a new one. To change a text, click it, type and press **Enter**. To cancel, press **Esc**.
@@ -2845,13 +2847,29 @@ The list shows 12 files per page, in name order. Click **<** or **>** to turn pa
 3. Confirm your choice. The picker comes back.
 4. If your GIF or video is not on the cooler screen yet, click it.
 
+**Layouts.** The face fits itself to the shape of your screen.
+
+| Shape | What it looks like |
+|---|---|
+| **ROUND** | The two gauges run along the left and right edge. The clock, the temperatures and the bottom panel stand between them. |
+| **SQUARE** | The clock is at the top. The gauges and the bottom panel are below it. |
+| **WIDE** | The clock and the picture are on the left. The gauges and the bottom panel are on the right. |
+| **TALL** | The clock is at the top. The gauges stand above each other, with the bottom panel at the bottom. |
+| **STRIP** | Everything stands in one row, on a very flat screen. |
+
+![The face on a round, a square, a tall and a very flat screen](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/lcd-shapes.jpg)
+
+These pictures are made by a test program. Only the wide layout has been checked on a real cooler so far.
+
+A screen less than 300 pixels wide or high is too small for the bottom panel, unless its shape is WIDE. On such a screen and on a round one, the extra readouts show only when one has a warning. The warning then takes the place of your text.
+
 **Which pictures look best.** On a wide screen, each **Picture place** has a different shape. Picking a picture with that shape makes it fit well.
 
 * **Under the clock**: a wide picture, about 3 wide by 2 high. Keep the subject in the middle. The top and right edges fade out.
 * **Left side**: a square picture, with a dark top where the clock stands.
 * **Whole screen**: a very wide picture, about 2.3 wide by 1 high, with a dark top left. Put the subject left of the middle, because the boxes cover most of the right half.
 
-The boxes are the gauges and the wide box. On a square or round screen, use a square picture with a dark top. Keep the subject in the middle. Such a screen has no boxes. It shows only the clock, the two temperatures, your text and the picture. The two temperatures there do not change color for a warning. Very flat strip screens are not supported.
+The boxes are the gauges and the wide box. On every other shape, the picture fills the whole screen behind the clock and the boxes. Use a picture with the shape of your screen. To see more of it, turn a gauge or the bottom panel off. The tiny dot displays of some coolers are not supported.
 
 #### Every setting: PICTURES
 
@@ -2887,13 +2905,19 @@ These settings change where the picture is and how it looks.
 
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
-| **Picture place** | Where the picture stands on a wide screen. **Under the clock**: the lower left, below the time. **Left side**: the whole left half, with the clock on top. **Whole screen**: everything, behind the clock and the boxes. Square and round screens always use the whole screen. | Under the clock, Left side, Whole screen | Under the clock |
+| **Picture place** | Where the picture stands on a wide screen. **Under the clock**: the lower left, below the time. **Left side**: the whole left half, with the clock on top. **Whole screen**: everything, behind the clock and the boxes. All other shapes always use the whole screen. | Under the clock, Left side, Whole screen | Under the clock |
 | **Picture fit** | **Fill** covers the whole space and cuts off what sticks out. **Show all of it** shows the complete picture. That can leave empty strips at the sides or above and below. | Fill, Show all of it | Fill |
 | **Picture size %** | 100 is the normal size. Higher zooms in and cuts off the edges. Lower makes the picture smaller, with empty space around it. | 25 to 400, step 5 | 100 |
 | **Picture left or right %** | 0 leaves the picture in the middle of its place. A positive number moves it to the right. A negative number moves it to the left. | -100 to 100, step 5 | 0 |
 | **Picture up or down %** | 0 leaves the picture in the middle of its place. A positive number moves it down. A negative number moves it up. | -100 to 100, step 5 | 0 |
 | **Darken picture %** | 0 leaves the picture as it is. Higher makes it darker, so the text is easier to read. Where the clock lies on the picture, its top is darkened a bit more. | 0 to 90, step 10 | 0 |
 | **Picture movement** | Slow movement for a still picture or the neon sun. **None**: it stands still. **Slow zoom**: it grows a little and shrinks again. **Drift**: it glides left and right. **Sway**: it tilts gently both ways. A GIF or video moves by itself, so the row is dim then. | None, Slow zoom, Drift, Sway | None |
+
+#### Every setting: Screen
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Screen shape** | Tells the face whether your screen is round. **Automatic** uses what the mod knows about your cooler. Choose **Round** if the edges of the face are cut off. Choose **Not round** if your square screen shows the round layout. It changes nothing on a wide, tall or very flat screen. | Automatic, Round, Not round | Automatic |
 
 #### Every setting: Text
 
@@ -2902,7 +2926,7 @@ These settings put your own words on the screen.
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Text under the picture** | Your own word or two, in capital letters along the bottom left of the screen. Leave it empty for no text. While **Song on the cooler** on the **MUSIC** tab is on and a song plays, the song shows here instead. | Any text | Empty |
-| **Text size %** | The size of that text. Below 100 is smaller, above 100 is larger. The row is dim while there is no text. | 25 to 200, step 5 | 100 |
+| **Text size %** | The size of that text. Below 100 is smaller, above 100 is larger. Only a wide screen goes above 130. The row is dim while there is no text. | 25 to 200, step 5 | 100 |
 
 ### GLOW page
 
@@ -2951,7 +2975,7 @@ This page sets the clock and date on the cooler screen. It is not the same as th
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Show clock** | The time and date at the top left. **OFF** hides both. The picture keeps its place and size. | ON or OFF | ON |
-| **Clock size %** | 100 is normal. Above 100 the clock grows to the right and down. It can then cover the boxes. Square and round screens go no larger than 100. | 50 to 200, step 5 | 100 |
+| **Clock size %** | 100 is normal. Above 100 the clock grows to the right and down. It can then cover the boxes. Only a wide screen goes above 100. | 50 to 200, step 5 | 100 |
 | **24-hour clock** | **ON** shows 14:00. **OFF** shows 2:00 with PM beside it. | ON or OFF | OFF |
 | **Seconds** | **ON** adds the seconds to the time, in slightly smaller digits. | ON or OFF | OFF |
 | **Seconds line** | **ON** draws a bright dot and bar that run along the line under the time. They run along it once a minute. | ON or OFF | ON |
@@ -3360,6 +3384,13 @@ Do not install again before you restart the PC.
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there. But nothing of the mod runs any more.
 
 ## 30. What's new
+
+### 2.26.28
+* **Cooler screens:** the live view on the **LCD** tab shows the whole line with name, size and shape now, also for long names. Very flat screens fit under the picker on small monitors.
+
+### 2.26.27
+* **Cooler screens:** the neon face has its own layouts now for round, square, tall and very flat screens, with gauges and warning colors. It covers every cooler screen that SignalRGB lists, except the tiny dot displays.
+* **Cooler screens:** the **LCD** tab shows the name, size and shape of the screen it found. If the shape is wrong, choose it under **Screen shape** on the **LAYOUT** page.
 
 ### 2.26.26
 * **Updates:** one click on **UPDATE TO** now always brings the newest version. Before, it could install an older one first.
