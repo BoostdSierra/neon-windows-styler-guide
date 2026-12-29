@@ -3385,6 +3385,9 @@ Windows, Windhawk and SignalRGB keep their own history, such as recently opened 
 
 ## 30. What's new
 
+### 2.26.33
+* **Less processor load:** the cooler screen runs its lights on one slow clock, which halves the load of its process. The tray, the widgets on the desktop and the picker also look for changes less often.
+
 ### 2.26.32
 * **Self-made pictures:** exhaust cannot flicker, and a turning fan is no longer taken for water.
 
