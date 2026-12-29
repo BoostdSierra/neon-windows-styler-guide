@@ -3385,6 +3385,18 @@ Windows, Windhawk and SignalRGB keep their own history, such as recently opened 
 
 ## 30. What's new
 
+### 2.26.32
+* **Self-made pictures:** exhaust cannot flicker, and a turning fan is no longer taken for water.
+
+### 2.26.31
+* **BOOST:** the exhaust sits right behind the car now, without bright dashes on the floor.
+
+### 2.26.30
+* **BOOST:** a new picture. A sports car and a lowered truck stand in a garage at night. Exhaust floats up behind them, the stars twinkle, the fan turns and the lights shimmer on the floor.
+
+### 2.26.29
+* **SYNTHWAVE:** the rain on the windows runs smoothly up to the frames now. Before, dark bands moved along the edges of the glass.
+
 ### 2.26.28
 * **Cooler screens:** the live view on the **LCD** tab shows the whole line with name, size and shape now, also for long names. Very flat screens fit under the picker on small monitors.
 
