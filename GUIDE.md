@@ -45,12 +45,12 @@ That is the whole idea: one click, and everything matches.
 5. The theme picker: the window where you change things.
 6. The HEALTH page: what is running, what each message means, backups and profiles.
 7. The UPDATES page: your version, what is new, and how to install it.
-8. THEME: theme, colors, glass, font, day and night theme, Classic look and which Windows apps get the neon look.
+8. THEME: theme, colors, glass, font, day and night theme, Classic look, shared theme files and which Windows apps get the neon look.
 9. WALLPAPER: the pictures of the mod on each screen, and their movement.
 10. DESKTOP: mouse pointers and power buttons.
 11. CLOCK: desktop clock.
 12. IDLE + INTRO: idle screen, its clock size and boot intro.
-13. POPUPS: volume popup, sound device switching, lock key popup and download watcher.
+13. POPUPS: volume popup, sound device switching, lock key popup, microphone popup and download watcher.
 14. MUSIC: now-playing card and desktop visualizer.
 15. WINDOWS: snap zones, drag from anywhere, window borders.
 16. START: Start menu size, Start button and launcher wheel.
@@ -143,7 +143,7 @@ The installer changes your mouse cursors to the neon set. It saves your old choi
 8. A setup window opens by itself. Go through it.
 9. Restart the PC.
 
-If Windhawk is missing, Neon Setup installs Windhawk 1.7.3 itself. It takes it from Windhawk's official release. This needs internet and takes a minute or two. If Windhawk is there already, it and your other mods stay as they are.
+If Windhawk is missing, Neon Setup installs Windhawk 1.7.3 itself. It takes it from Windhawk's official release. This needs internet and takes a minute or two. You do not need `winget`, the installer command of Windows: without it, Neon Setup downloads Windhawk itself. If Windhawk is there already, it and your other mods stay as they are.
 
 If Neon Setup cannot install Windhawk, it says so and opens windhawk.net. Install Windhawk by hand. Choose the normal installation, not the portable one. Then run Neon Setup again.
 
@@ -404,7 +404,15 @@ You can pick your own two colors if no ready theme suits you. The picker is the 
 5. Drag on the bar beside the wheel to make the color brighter or darker.
 6. Click **APPLY**. The mod (Neon Windows Styler) now uses the **Custom** theme with your two colors.
 
-![The Custom colors page: a color wheel, a brightness bar, the first and second color, APPLY, SAVE AS THEME, MY THEMES and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/color-wheel.jpg)
+![The Custom colors page: a color wheel, a brightness bar, the first and second color, FROM A PICTURE, APPLY, SAVE AS THEME, MY THEMES and BACK](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/color-wheel.jpg)
+
+**FROM A PICTURE** takes the two colors from a picture of yours, instead of steps 3 to 5:
+
+1. Click **FROM A PICTURE**. Windows' file window opens.
+2. Choose a `.jpg`, `.jpeg`, `.png` or `.bmp` file and click **Open**.
+3. The picture's two strongest colors appear as **FIRST** and **SECOND**. You can still change them.
+
+A gray picture keeps your colors, and a note says so. A file that cannot be read, or one over 100 MB or 200 megapixels, shows **COULDN'T READ THE PICTURE**.
 
 **BACK** or **Esc** leaves without changing the theme. You can also type a color for the chosen place:
 
@@ -423,9 +431,9 @@ You can save your own pairs of colors as themes. Then you can get them back with
 4. Type a name of up to 14 characters.
 5. Press **Enter** or click **SAVE**. **Esc** cancels.
 
-The new theme is in use at once, and the **MY THEMES** page opens with it. Later, click **MY THEMES** on the CUSTOM page or on **FAVORITES**. On the CUSTOM page, the number on the button says how many themes you saved.
+The new theme is in use at once, and the **MY THEMES** page opens with it. If you used **FROM A PICTURE**, the theme also gets that picture as its own wallpaper, also if you changed the colors afterwards. If you leave the page without saving, the picture is forgotten. Later, click **MY THEMES** on the CUSTOM page or on **FAVORITES**. On the CUSTOM page, the number on the button says how many themes you saved.
 
-![The MY THEMES page: saved themes as color tiles with a star and an X, BACK and CREATE NEW THEME](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/my-themes.jpg)
+![The MY THEMES page: saved themes as color tiles with a star and an X, BACK, SHARE THIS THEME, OPEN THEME FILE and CREATE NEW THEME](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/my-themes.jpg)
 
 | Click | What it does |
 |---|---|
@@ -434,9 +442,24 @@ The new theme is in use at once, and the **MY THEMES** page opens with it. Later
 | The X on a tile | Deletes the theme. The tile first asks **SURE?** for 3 seconds. Click **SURE?** or the X again to delete it. |
 | **<** and **>** | Turn the page. They show if you have more than 24 themes. The mouse wheel turns pages too. |
 | **CREATE NEW THEME** | Opens the color wheel. Choose your two colors there and click **SAVE AS THEME**. |
+| **SHARE THIS THEME** | Writes the theme in use to a file in your Documents folder. |
+| **OPEN THEME FILE** | Adds the theme of such a file to your saved themes. |
 | **BACK** | Goes back to the page you came from. **Esc** does the same. |
 
 A saved theme works like any other theme. You can use it with the theme switch keys, or as day or night theme. You can use it with your own picture and with **RANDOM THEME**. The saved theme you used last has its own tile on the page with all themes. Backups hold your saved themes. Profiles (saved copies of your setup) do not.
+
+### Share a theme as one file
+1. Use the theme you want to share. It can be a ready theme, a saved one or your **CUSTOM** colors.
+2. Click **MY THEMES**, then **SHARE THIS THEME**. The page says **SAVED TO DOCUMENTS**.
+3. Send the file from your Documents folder. It has the theme's name and ends in `.neontheme`. An older file of that name stays: the new one gets (2), (3) and so on.
+
+To get a theme from such a file:
+
+1. Click **MY THEMES**, then **OPEN THEME FILE**.
+2. Choose the file.
+3. The theme is added to your saved themes. It is not in use yet. Click its tile to use it.
+
+The file holds the name, the two colors and the theme's own look, if it has one. It holds no picture, no file path and nothing you typed, apart from the theme's name.
 
 ### The settings tabs
 The tabs hold all the settings you can change. A setting, or row, is one line on a tab.
@@ -525,14 +548,14 @@ This is a small helper program for people who use SignalRGB. The install kit, th
 | **INSTALLED** | The script file is on the PC. This does not show whether it is running. | Nothing. |
 | **NOT INSTALLED** | The script file is not there. The rest of the mod works without it. | Nothing, unless you want it. Then see "Install". |
 
-### The four key rows
-Key shortcuts are keys you press together to do something fast. The rows **Theme**, **Picker**, **Wheel** and **Sound** show the keys you have set.
+### The five key rows
+Key shortcuts are keys you press together to do something fast. The rows **Theme**, **Picker**, **Wheel**, **Sound** and **Microphone** show the keys you have set.
 
 | State | Meaning | What to do |
 |---|---|---|
 | **OK** | The keys work. | Nothing. |
-| **OFF** | The feature is off. For **Sound**, it can also mean that no keys are set. | Turn the feature on. **Theme** and **Picker** need the setting that is only in Windhawk. **Wheel** is on the **START** tab. **Sound** needs **Clock, idle screen, popups** on the **THEME** tab and keys on the **POPUPS** tab. |
-| **TAKEN BY ANOTHER APP** | Another program uses the same keys. | Choose other keys. **Theme** and **Picker** keys are on the **PICKER** tab, **Wheel** keys on **START**, **Sound** keys on **POPUPS**. |
+| **OFF** | The feature is off. For **Sound** and **Microphone**, it can also mean that no keys are set. | Turn the feature on. **Theme** and **Picker** need the setting that is only in Windhawk. **Wheel** is on the **START** tab. **Sound** needs **Clock, idle screen, popups** on the **THEME** tab and keys on the **POPUPS** tab. **Microphone** also needs **Microphone popup** on the **POPUPS** tab. |
+| **TAKEN BY ANOTHER APP** | Another program uses the same keys. | Choose other keys. **Theme** and **Picker** keys are on the **PICKER** tab, **Wheel** keys on **START**, **Sound** and **Microphone** keys on **POPUPS**. |
 
 ### Taskbar, Start, Explorer
 This row is about how the taskbar, the Start menu and Explorer look. The row always says **SEE WINDHAWK LOG**. This is not an error. The page cannot check the look of these parts.
@@ -595,11 +618,12 @@ The backup does not hold these things.
 * the places you dragged things to (dragged means moved with the left mouse button held)
 * the setting that is only in Windhawk
 * the picker's position
+* your profiles, which have files of their own
 
 ### Profiles
 A profile is a saved copy of your whole setup under one name. Save one before you try new things. If you do not like the result, load the profile to get your setup back. There are four profiles. All four work the same way.
 
-![The profiles page: four empty places, each with a name, LOAD and SAVE](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/profiles.jpg)
+![The profiles page: four empty places, each with a name, WITH, LOAD and SAVE](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/profiles.jpg)
 
 1. Set up the mod the way you like it.
 2. Open the picker, click **HEALTH**, then **PROFILES**.
@@ -616,7 +640,25 @@ A profile is a saved copy of your whole setup under one name. Save one before yo
 * Before it loads, the mod saves your current settings to `Neon Windows Styler backup (before profile).txt` in **Documents**.
 * The profiles are files in your **Documents** folder: `Neon Windows Styler profile 1.txt` to `profile 4.txt`. You can copy them to another PC.
 
-To turn profiles off, set **Profiles** to **OFF** on the **PICKER** tab. The files stay.
+#### A profile that loads by itself
+
+1. Save the profile you want for a program.
+2. On the **PROFILES** page, click **WITH: NONE** beside it.
+3. Choose the program's `.exe` file. The button then shows its name.
+4. Start the program. Its profile loads when its window comes to the front.
+5. Close the program. Your setup from before comes back.
+
+* To switch it off, click the button again. It shows **WITH: NONE**.
+* The first program wins until it ends, also when another chosen program comes to the front.
+* Settings that need a restart of Explorer stay as they are.
+* What you change while the program runs stays.
+* If you click **LOAD** or **RESTORE** while the program runs, nothing comes back when it ends.
+* If the PC or the mod restarts in between, your setup comes back at the next start, unless the program runs.
+* An empty profile never loads.
+* Some protected programs, such as games with anti-cheat, may not switch the profile.
+* The mod keeps its own files for this in **Documents**: `Neon Windows Styler backup (before automatic profile).txt`, `(automatic profile)` and `(automatic return)`.
+
+To turn profiles off, set **Profiles** to **OFF** on the **PICKER** tab. The files stay. No profile then loads by itself.
 
 ## 7. The UPDATES page
 An update is a newer version of the mod. The UPDATES page shows your version and tells you what is new. It also installs the newer version for you.
@@ -887,7 +929,7 @@ The Neon look is dark glass with a neon edge. You choose it app by app, so only 
 #### Use it
 
 * **Task Manager** with Argus: Argus is another task manager (argustask.com). Close and reopen it after you turn the switch on or change the theme. Its see-through background shows only when Argus uses its dark theme.
-* **Clock, idle screen, popups** is the main switch for the extras on the desktop. These are the clock, the idle screen, the volume popup, the lock key popup and sound switching.
+* **Clock, idle screen, popups** is the main switch for the extras on the desktop. These are the clock, the idle screen, the volume popup, the lock key popup, the microphone popup and sound switching.
 
 ### Every setting: Theme
 
@@ -931,7 +973,7 @@ The Neon look is dark glass with a neon edge. You choose it app by app, so only 
 | **Settings app** | Gives the Windows Settings app the neon look. OFF leaves it as Windows draws it. Needs **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
 | **Task Manager** | Neon look for Task Manager, the Windows list of running programs. It covers the side menu, search box, toolbar and a see-through background. If the task manager Argus is installed, this row reads **Task Manager (Argus)** and colors Argus too. Click **RESTART EXPLORER TO APPLY**, then close and reopen the task manager. | ON or OFF | ON |
 | **Notifications** | Gives notifications and Quick Settings (the network and volume panel) dark glass and a neon edge. OFF leaves them as Windows draws them. Needs **RESTART EXPLORER TO APPLY**. | ON or OFF | ON |
-| **Clock, idle screen, popups** | Main switch for the desktop clock, idle screen, volume popup, lock key popup and sound switching. OFF turns all of them off, whatever their own switches say. | ON or OFF | ON |
+| **Clock, idle screen, popups** | Main switch for the desktop clock, idle screen, volume popup, lock key popup, microphone popup and sound switching. OFF turns all of them off, whatever their own switches say. | ON or OFF | ON |
 
 ### If it does not work
 
@@ -1177,7 +1219,7 @@ The idle screen has its own clock sizes. You find them under **Idle clock size**
 
 All changes on this tab show at once. You never need **RESTART EXPLORER TO APPLY** here. The cooler screen has its own clock settings, see the **LCD** tab.
 
-![The CLOCK tab with the groups Desktop clock, Desktop and idle clock, and Desktop clock place](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-clock.jpg)
+![The CLOCK tab with the groups Desktop clock, Desktop and idle clock, Desktop clock place, and Timer](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-clock.jpg)
 
 **You need:** **Clock, idle screen, popups** on the **THEME** tab set to **ON**.
 
@@ -1221,6 +1263,16 @@ To put the clock back in its starting place:
 **Back to start** does not erase the place you dragged the clock to. If you set it to **OFF** again, the clock returns to that place. To replace the saved place, drag the clock somewhere else.
 
 The mod remembers the place as a distance from the middle of the screen. That screen is the one you choose with **Monitor**. If you choose another screen, the clock takes the same place on that screen.
+
+### See the timer on the desktop
+
+A timer of the launcher wheel can show the time left on your desktop. It is there only while a timer runs.
+
+1. Click the **CLOCK** tab.
+2. Set **Timer on the desktop** to **ON**.
+3. Start a timer with the launcher wheel. The time left counts down below the clock, with a bar that gets shorter.
+
+With the visualizer under the clock, the timer stands below the visualizer. If there is no room below, the timer stands above the clock. If **Desktop clock** is **OFF**, the timer stands alone at the clock's place. The timer needs **Clock, idle screen, popups** on the **THEME** tab.
 
 ### Pick a clock style
 
@@ -1295,6 +1347,12 @@ These settings say where the desktop clock sits and if you can move it.
 | **Layer** | **Desktop** keeps the clock on the desktop, behind your program windows. **On top** keeps it in front of your windows. | Desktop, On top | Desktop |
 | **Drag to move** | ON lets you drag the clock with the mouse, if **Back to start** is OFF. A faint dark box shows the area to drag. OFF keeps it in place, and your clicks go through it. | ON or OFF | OFF |
 | **Back to start** | **ON** holds the clock at its starting place, and you cannot drag it. **OFF** returns it to the place you last dragged it to. | ON or OFF | ON |
+
+### Every setting: Timer
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Timer on the desktop** | While a timer of the launcher wheel runs, shows the time left below the desktop clock, in the clock's style and colors. | ON or OFF | ON |
 
 ### If it does not work
 
@@ -1429,11 +1487,11 @@ The mod brings eight sounds: Neon Arcade, Drop, Glass, Ignition, Pulse, Rise, Sc
 
 ## 13. POPUPS
 
-This tab sets the small things that pop up on your screen. These are the volume popup, sound device switching, the lock key popup and the download cards. A popup is a small box that shows for a moment. What moves with your music is on the **MUSIC** tab. Every change on this tab shows at once. You do not need to restart Explorer, the part of Windows that draws the taskbar.
+This tab sets the small things that pop up on your screen. These are the volume popup, sound device switching, the lock key popup, the microphone popup and the download cards. A popup is a small box that shows for a moment. What moves with your music is on the **MUSIC** tab. Every change on this tab shows at once. You do not need to restart Explorer, the part of Windows that draws the taskbar.
 
-![The POPUPS tab: the volume popup at the left, sound devices and the lock key popup in the middle, downloads at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-popups.jpg)
+![The POPUPS tab: the volume popup at the left, sound devices and the lock key popup in the middle, downloads and the microphone at the right](https://raw.githubusercontent.com/BoostdSierra/neon-windows-styler-guide/main/tab-popups.jpg)
 
-**You need:** **Clock, idle screen, popups** set to **ON** on the **THEME** tab. This is for the volume popup, sound device switching and the lock key popup. The download watcher needs nothing else.
+**You need:** **Clock, idle screen, popups** set to **ON** on the **THEME** tab. This is for the volume popup, sound device switching, the lock key popup and the microphone popup. The download watcher needs nothing else.
 
 ### Volume popup
 
@@ -1457,7 +1515,9 @@ The picker is the neon window where you change everything.
 
 * Press the volume up, volume down or mute key. Volume up also turns mute off.
 * You can change the volume another way too, for example with a slider. The popup shows that too.
-* Keep **Volume popup** set to **ON**. Then change **Volume key step %**, **Time on screen (ms)**, **Size %**, **Position**, **Distance from edge** or **Monitor**. A preview appears, so you see how it looks.
+* Click the popup to get a slider for each program that plays sound, up to 8 of them. Those playing now come first. The volume of the whole PC stays on top.
+* Click or drag on a slider, or turn the mouse wheel over a row. Click the small speaker to mute a program. The popup closes about 2 seconds after the mouse leaves it, or when you click somewhere else.
+* Keep **Volume popup** set to **ON**. Then change **Click for each program**, **Volume key step %**, **Time on screen (ms)**, **Size %**, **Position**, **Distance from edge** or **Monitor**. A preview appears, so you see how it looks.
 
 #### Every setting: Volume popup
 
@@ -1465,7 +1525,8 @@ The picker is the neon window where you change everything.
 |---|---|---|---|
 | **Volume popup** | ON shows the neon volume popup when the volume or mute changes, from the keys or any other way. OFF leaves only the Windows popup. The lock key popup and sound device switching still work. | ON or OFF | ON |
 | **Replace Windows popup** | ON hides the Windows volume popup, and the mod handles the volume up, down and mute keys. The mod is this program, Neon Windows Styler. OFF leaves the keys to Windows, so both popups show. It only works while **Volume popup** is ON. | ON or OFF | ON |
-| **Volume key step %** | How far one press of a volume key moves the volume. Low numbers give small steps. High numbers give big jumps. It only works while **Volume popup** and **Replace Windows popup** are both ON. | 1 to 20 | 2 |
+| **Click for each program** | ON lets you click the volume popup to get a slider for each program that plays sound. OFF makes clicks go through the popup to what is behind it. It only works while **Volume popup** is ON. | ON or OFF | ON |
+| **Volume key step %** | How far one press of a volume key moves the volume. Low numbers give small steps. High numbers give big jumps. It only works while **Volume popup** and **Replace Windows popup** are both ON. It is also the step of the mouse wheel over the unfolded popup. | 1 to 20 | 2 |
 | **Time on screen (ms)** | How long the popup stays before it fades away. It counts in thousandths of a second: 1000 is one second. It also sets this time for the lock key and sound device popups. | 300 to 5000, step 100 | 1300 |
 | **Size %** | A higher number makes the popup bigger, a lower number makes it smaller. It also sizes the other small popups, such as lock keys and sound device. | 40 to 200, step 5 | 75 |
 | **Position** | **Bottom** shows the popup in the middle, at the bottom of the screen, clear of the taskbar. **Top** shows it in the middle, at the top of the screen. The other small popups follow it. | Bottom, Top | Bottom |
@@ -1536,6 +1597,35 @@ The popup uses the size, screen position and time of the volume popup above.
 |---|---|---|---|
 | **Lock key popup** | Shows a short popup when Caps Lock, Num Lock or Scroll Lock changes. Needs **Clock, idle screen, popups** on. | ON or OFF | ON |
 
+### Microphone popup
+
+One shortcut (keys pressed together) mutes your microphone, which means turns it off, and turns it on again. A popup shows **MIC OFF** or **MIC ON**.
+
+#### Set it up
+
+1. Press **Ctrl+Win+Alt+P**. Click **SETTINGS**, then **THEME**.
+2. Set **Clock, idle screen, popups** to **ON**.
+3. Click the **POPUPS** tab.
+4. Set **Microphone popup** to **ON**.
+5. Press **Ctrl+Win+Alt+M**. The popup appears.
+
+#### Use it
+
+* Press **Ctrl+Win+Alt+M**, or your own keys. It works on the microphone Windows uses by default, also the one for calls.
+* The popup also shows when the microphone is muted some other way, such as in the Windows settings or with a button on a headset.
+* After you muted it with the shortcut, a small **MIC OFF** sign stays at the top of the screen until the microphone is on again.
+* With no microphone, the popup shows **NO MICROPHONE**.
+
+The popup uses the size, screen position and time of the volume popup above.
+
+#### Every setting: Microphone
+
+| Setting | What it does | Values | Starts as |
+|---|---|---|---|
+| **Microphone popup** | ON turns on the microphone shortcut, popup and sign. Needs **Clock, idle screen, popups** on. | ON or OFF | ON |
+| **Microphone key** | The shortcut that mutes and unmutes the microphone. If you leave it empty, the shortcut is off. The popup still shows changes made elsewhere. | Keys such as `Ctrl+Win+Alt+M` | `Ctrl+Win+Alt+M` |
+| **Sign while muted** | ON keeps a small red **MIC OFF** sign at the top of the screen while the microphone is muted by the shortcut. | ON or OFF | ON |
+
 ### Download watcher
 
 A download is a file you get from the internet. Small cards above the taskbar clock show your downloads. You are also told when one finishes. If your taskbar is not at the bottom, the cards stand at the bottom right of the main screen.
@@ -1584,6 +1674,7 @@ A download is a file you get from the internet. Small cards above the taskbar cl
 * **The popup says Windows couldn't switch.** Windows refused the change. Choose the device in the Windows sound settings.
 * **No download card shows.** Save the file to your **Downloads** folder. Leave fullscreen.
 * **No notification shows.** Set **Notify when done** to **ON**. Check that Windows notifications are not turned off.
+* **The microphone shortcut does nothing.** Check **Clock, idle screen, popups**, **Microphone popup** and **Microphone key**. If the row shows **TAKEN**, type other keys.
 * **No lock key popup.** **Lock key popup** on this tab must be **ON**. **Clock, idle screen, popups** on the **THEME** tab must be **ON** too.
 
 ## 14. MUSIC
@@ -2009,7 +2100,7 @@ With **Tools slice** on, the wheel also has a **Tools** place with small helpers
 * **Quick note** opens Notepad.
 * **5 minutes**, **15 minutes** or **30 minutes** starts a timer. At the end, a **TIME'S UP** disc shows and the Windows alarm sounds.
 
-While a timer runs, the wheel offers **Stop timer** in place of the three times. Point at **Tools** to see the time left.
+While a timer runs, the wheel offers **Stop timer** in place of the three times. Point at **Tools** to see the time left. The time left also shows on the desktop, see **Timer on the desktop** in the CLOCK chapter.
 
 A short press of the mouse button still does its usual job, such as going back. In a fullscreen game or video, the button does not open the wheel. The keys still do.
 
@@ -2454,7 +2545,7 @@ These three rows turn picker tools on or off.
 | Setting | What it does | Values | Starts as |
 |---|---|---|---|
 | **Setting search** | ON shows the **SEARCH** button in the picker. OFF hides it. | ON or OFF | ON |
-| **Profiles** | ON shows the **PROFILES** button on the **HEALTH** page. OFF hides it. Your saved profiles stay on the PC, and they come back when you turn it on again. | ON or OFF | ON |
+| **Profiles** | ON shows the **PROFILES** button on the **HEALTH** page. OFF hides it and stops profiles from loading by themselves. Your saved profiles stay on the PC, and they come back when you turn it on again. | ON or OFF | ON |
 | **First-start setup** | ON shows a few questions the first time the mod runs. It also shows the button on the **HEALTH** page that opens them again. OFF turns both off. | ON or OFF | ON |
 
 ### If it does not work
@@ -3157,7 +3248,7 @@ One switch is not in the picker. It is **Theme hotkeys switch the color theme**.
 | Value | What happens |
 |---|---|
 | On | The theme switch keys change the theme. The picker keys open the picker. |
-| Off | The theme switch keys and the picker keys stop working. You cannot open the picker. The keys of the launcher wheel and the sound switcher still work. |
+| Off | The theme switch keys and the picker keys stop working. You cannot open the picker. The keys of the launcher wheel, the sound switcher and the microphone still work. |
 
 If you could turn it off in the picker, the picker would close for good.
 
@@ -3187,6 +3278,7 @@ These work in any part of Windows.
 | Hold the mouse **Back** side button | Opens the launcher wheel after a short moment, or at once when you move the mouse. A short click still goes back. The wheel does not open over a fullscreen program. | **START** tab |
 | Hold **Ctrl+Alt+Z** | Opens the launcher wheel. | **START** tab |
 | **Ctrl+Alt+S** | Switches to the next sound device. | **POPUPS** tab |
+| **Ctrl+Win+Alt+M** | Mutes and unmutes the microphone. | **POPUPS** tab |
 | Volume up, volume down and mute keys | Change the volume and show the neon volume popup, a small box on the screen. | **POPUPS** tab |
 | **Caps Lock**, **Num Lock**, **Scroll Lock** | Show a popup with the new state. | **POPUPS** tab |
 
@@ -3237,6 +3329,7 @@ The now-playing card shows the song that plays now. The visualizer is the moving
 | Right-click the Recycle Bin button | Empties the bin, after Windows asks you. | **DESKTOP** tab |
 | Click shut down or restart | Shuts down or restarts. With **Click twice** on, click a second time after a short pause, within 3 seconds. | **DESKTOP** tab |
 | Drag a power button | Moves the buttons while **Drag to move** is on. While **Drag to move** is on, the buttons do not click. | **DESKTOP** tab |
+| Click the volume popup | Shows a slider for each program that plays sound. Turn the mouse wheel over a row, or click a small speaker to mute it. | **POPUPS** tab |
 | Click the minus on a download card | Shrinks the cards to a small pill-shaped button. Click the pill to show the cards again. | **POPUPS** tab |
 | Click a download card | Opens Steam's download page, or your Downloads folder. A card marked **DONE** shows the file. | **POPUPS** tab |
 | Click the Windows notice of a finished download | Shows the file. | **POPUPS** tab |
@@ -3307,7 +3400,7 @@ Or start the program without administrator rights. A few programs, such as the C
 The mod does some work all the time, such as drawing the desktop parts you turn on. A desktop part that is off is not started. If your PC feels slower, turn off what you do not use. Turn off the visualizer, glow and light effects first.
 
 **What happens in games?**
-Game mode can hide some things while you play. These are the desktop clock, power buttons, window borders, visualizer and now-playing card. See the **GAME** tab.
+Game mode can hide some things while you play. These are the desktop clock with its timer, power buttons, window borders, visualizer and now-playing card. See the **GAME** tab.
 
 Fullscreen means that a game or video fills the whole screen. Download cards hide over fullscreen games and videos. The launcher wheel opens with a mouse button or a hotkey. In fullscreen, the mouse button keeps its own job, but the hotkey still opens the wheel. **Drag from anywhere** leaves a window that fills the screen alone. The mod's code is not loaded into games.
 
@@ -3321,7 +3414,7 @@ Yes. A monitor is a screen. These parts each have a **Monitor** setting, so you 
 * now-playing card
 * boot intro
 
-Snap zones can be different on each of up to three screens. Download cards are on the main screen.
+Snap zones can be different on each of up to three screens. Download cards are on the main screen. The microphone popup and its sign are on the volume popup's screen.
 
 **Does it send data anywhere?**
 The mod talks to SignalRGB on your own PC. It also gets some things from the website GitHub. A minute after it starts, and then once a day, it asks for the newest version number. To stop this check, turn off **Look for updates** on the UPDATES page. If **Mouse pointers** or **Mod wallpaper** is on, it also downloads theme pointers or pictures that are missing. **Mouse pointers** is on at the start. The mod downloads a new version only when you click **UPDATE TO**. It sends nothing about you or your PC. Windhawk itself downloads Windows symbols from the internet.
@@ -3378,12 +3471,21 @@ Do not install again before you restart the PC.
 | The lights effect, its macros, the cooler face and the helper task | Removed. SignalRGB goes back to the effect you used before. |
 | The eight sounds of the mod and the shortcuts in `Documents\Neon Windows Styler` | Removed |
 | Your own pictures and videos for the cooler, your own sounds, your settings backups and your profiles | Moved to the folder **Neon Windows Styler - your files** on your desktop |
+| Theme files that you shared, `*.neontheme` in **Documents** | They stay there. |
 | Windhawk | Removed only if Neon Setup installed it and no other mod is in it. Otherwise it stays. |
 | Your other mods, SignalRGB and your other effects | They stay as they are. SignalRGB closes until you restart. |
 
 Windows, Windhawk and SignalRGB keep their own history, such as recently opened folders and log files. The name can still appear there. But nothing of the mod runs any more.
 
 ## 30. What's new
+
+### 2.26.34
+* **Theme from a picture:** **FROM A PICTURE** on the CUSTOM page takes the two strongest colors of a photo. The saved theme also gets the photo as its wallpaper.
+* **Themes as one file:** **SHARE THIS THEME** and **OPEN THEME FILE** on the MY THEMES page. The file holds nothing personal.
+* **Profiles that load by themselves:** give a profile a program on the PROFILES page. It loads when the program comes to the front, and your setup comes back when the program ends.
+* **Timer on the desktop:** a timer of the launcher wheel shows its time below the clock while it runs.
+* **Microphone popup:** **Ctrl+Win+Alt+M** mutes the microphone. A popup shows it, and a small red sign stays while it is muted.
+* **Volume for each program:** click the volume popup, and it opens to a slider for each program.
 
 ### 2.26.33
 * **Less processor load:** the cooler screen runs its lights on one slow clock, which halves the load of its process. The tray, the widgets on the desktop and the picker also look for changes less often.
